@@ -10,6 +10,27 @@ TEAMS = {"Atlanta Hawks":"亚特兰大老鹰","Boston Celtics":"波士顿凯尔�
 STATUS = {"out":"缺阵","questionable":"出战成疑","doubtful":"大概率缺阵","probable":"大概率出战","day-to-day":"每日观察","active":"可出战","suspension":"禁赛"}
 POSITIONS = {"point guard":"控球后卫","shooting guard":"得分后卫","small forward":"小前锋","power forward":"大前锋","center":"中锋","guard":"后卫","forward":"前锋","guard/forward":"后卫/前锋","forward/center":"前锋/中锋","g":"后卫","f":"前锋","c":"中锋","pg":"控球后卫","sg":"得分后卫","sf":"小前锋","pf":"大前锋"}
 PLAYER_NAMES = {"CJ McCollum": "麦科勒姆"}
+COMMENT_TERMS = {
+    "Gueye": "盖耶", "Traore": "特拉奥雷", "Traoré": "特拉奥雷",
+    "Egor Demin": "叶戈尔·杰明", "Mikel Brown": "迈克尔·布朗",
+    "Keon Ellis": "基翁·埃利斯", "Lively": "莱夫利", "Furphy": "弗菲",
+    "Edwards": "爱德华兹", "Shams Charania": "沙姆斯·查拉尼亚",
+    "Sorber": "索伯", "Hukporti": "胡克波尔蒂", "Adem Bona": "阿德姆·博纳",
+    "Joel Embiid": "乔尔·恩比德", "Oso Ighodaro": "奥索·伊戈达罗",
+    "Khaman Maluach": "卡曼·马卢阿奇", "Quaintance": "奎因坦斯",
+    "Ja'Kobe Walter": "贾科比·沃尔特", "Alex Sarr": "亚历克斯·萨尔",
+    "Anthony Gill": "安东尼·吉尔", "Will Riley": "威尔·莱利",
+    "Ayton": "艾顿", "Pacers": "步行者", "G联赛": "发展联盟",
+}
+COMMENT_TERM_PATTERN = re.compile(
+    r"(?<![A-Za-zÀ-ž])(?:" + "|".join(
+        re.escape(term) for term in sorted(COMMENT_TERMS, key=len, reverse=True)
+    ) + r")(?![A-Za-zÀ-ž])"
+)
+
+
+def localize_comment(text):
+    return COMMENT_TERM_PATTERN.sub(lambda match: COMMENT_TERMS[match.group()], text)
 
 
 def is_chinese_comment(text):
@@ -25,8 +46,10 @@ def translate(text, key, cache, *, player_name=False, comment=False):
     if player_name and text in PLAYER_NAMES:
         return PLAYER_NAMES[text]
     cache_key = f"player-name:{text}" if player_name else f"comment-zh:{text}" if comment else text
-    if comment and cache_key not in cache and is_chinese_comment(cache.get(text, "")):
-        cache[cache_key] = cache[text]
+    if comment and cache_key not in cache:
+        previous = localize_comment(cache.get(text, ""))
+        if is_chinese_comment(previous):
+            cache[cache_key] = previous
     if cache_key not in cache:
         prompt = (
             "将这一个NBA球员姓名写成简体中文，优先用中文体育媒体通用译名，没有通用译名时音译。"
@@ -45,13 +68,16 @@ def translate(text, key, cache, *, player_name=False, comment=False):
         if player_name and not re.fullmatch(r"[\u3400-\u9fff]+(?:[·・\- ][\u3400-\u9fff]+)*", result):
             print(f"No usable Chinese player name for {text!r}; will retry next run.", file=sys.stderr)
             return ""
+        if comment:
+            result = localize_comment(result)
         if comment and not is_chinese_comment(result):
             body["messages"][0]["content"] += "请检查译文，除NBA以外不得含有英文字母或外文姓名。"
             request.data = json.dumps(body).encode()
             with urlopen(request, timeout=45) as response:
                 result = json.load(response)["choices"][0]["message"]["content"].strip()
+            result = localize_comment(result)
             if not is_chinese_comment(result):
-                raise ValueError("Injury comment still contains untranslated text after retry.")
+                return None
         cache[cache_key] = result
     return cache[cache_key]
 def main():
@@ -67,7 +93,11 @@ def main():
         item["position_zh"] = POSITIONS.get(row["position_en"].lower(), translate(row["position_en"], key, cache))
         item["status_zh"] = STATUS.get(row["status_en"].lower(), translate(row["status_en"], key, cache))
         item["injury_zh"] = translate(row["injury_en"], key, cache)
-        item["comment_zh"] = translate(row["long_comment_en"] or row["short_comment_en"], key, cache, comment=True)
+        comment = translate(row["long_comment_en"] or row["short_comment_en"], key, cache, comment=True)
+        if comment is None:
+            print(f"Comment for {row['player_en']!r} still contains untranslated text; will retry next run.", file=sys.stderr)
+            comment = "说明待翻译"
+        item["comment_zh"] = comment
         translated.append(item)
     OUTPUT.write_text(json.dumps({"updated_at_utc":raw.get("updated_at_utc"),"injuries":translated},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     CACHE.write_text(json.dumps(cache,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8")
