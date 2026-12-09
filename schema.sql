@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS site_stats (
+  key TEXT PRIMARY KEY,
+  value INTEGER NOT NULL
+);
