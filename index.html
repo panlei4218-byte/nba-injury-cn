@@ -1,13 +1,21 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NBA 伤停信息</title>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="自动同步的 NBA 球员伤停信息，提供中文伤病说明、出战状态与最后更新时间。">
+  <meta name="robots" content="index,follow"><title>NBA 伤停信息｜每日自动更新</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--panel:#151d35;--line:#2a3658;--text:#edf2ff;--muted:#aab6d7;--red:#ff7777;--yellow:#f9cb70}*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,"Microsoft YaHei",sans-serif;background:linear-gradient(130deg,#0b1020,#121a32);color:var(--text)}main{max-width:1120px;margin:0 auto;padding:42px 20px 64px}h1{margin:0;font-size:clamp(2rem,5vw,3.4rem)}.lead{color:var(--muted);margin:.5rem 0 1.8rem}.meta{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:24px;color:var(--muted);font-size:.92rem}.meta strong{color:var(--text)}.toolbar{margin:0 0 18px}select{min-width:180px;color:var(--text);background:var(--panel);border:1px solid var(--line);padding:10px 12px;border-radius:8px}.card{background:rgba(21,29,53,.95);border:1px solid var(--line);border-radius:14px;overflow:hidden}table{width:100%;border-collapse:collapse}th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:.82rem}.status{font-weight:700}.out{color:var(--red)}.questionable,.doubtful{color:var(--yellow)}.probable{color:#7ee0a1}.empty,.error{padding:34px 18px;color:var(--muted);text-align:center}footer{color:var(--muted);font-size:.85rem;margin-top:22px}@media(max-width:700px){main{padding:28px 14px}table,tbody,tr,td{display:block}thead{display:none}tr{padding:8px 0;border-bottom:1px solid var(--line)}td{border:0;padding:6px 14px}td::before{content:attr(data-label);display:block;color:var(--muted);font-size:.78rem}}
+  </style>
 </head>
-<body>
-  <h1>NBA 伤停信息</h1>
-  <p>网站正在初始化，伤停数据将自动更新。</p>
-  <p>最后更新时间：等待首次数据同步</p>
-</body>
-</html>
+<body><main>
+  <h1>NBA 伤停信息</h1><p class="lead">ESPN 数据源 · 中文自动翻译 · 每 12 小时同步</p>
+  <div class="meta"><span>最后更新：<strong id="updated">正在加载</strong></span><span>伤停人数：<strong id="count">—</strong></span></div>
+  <div class="toolbar"><select id="team-filter"><option value="">全部球队</option></select></div>
+  <section class="card"><div id="content" class="empty">正在读取最新伤停数据…</div></section>
+  <footer>数据来源：ESPN。伤停状态可能随赛前官方公告变化，请以球队最终公布为准。</footer>
+</main><script>
+const statusClass=(v='')=>v.toLowerCase().replace(/\s+/g,'-');const fmt=v=>v?new Intl.DateTimeFormat('zh-CN',{dateStyle:'medium',timeStyle:'short',timeZone:'Asia/Shanghai'}).format(new Date(v)):'等待首次同步';let injuries=[];const content=document.querySelector('#content'),filter=document.querySelector('#team-filter');
+function render(){const rows=injuries.filter(x=>!filter.value||x.team===filter.value);document.querySelector('#count').textContent=rows.length;if(!rows.length){content.className='empty';content.textContent='当前没有符合条件的伤停记录。';return}content.className='';content.innerHTML=`<table><thead><tr><th>球队</th><th>球员</th><th>状态</th><th>伤病说明</th></tr></thead><tbody>${rows.map(x=>`<tr><td data-label="球队">${x.team||'—'}</td><td data-label="球员">${x.player||'—'}</td><td data-label="状态"><span class="status ${statusClass(x.status_en)}">${x.status_zh||x.status_en||'—'}</span></td><td data-label="伤病说明">${x.detail_zh||x.detail_en||'—'}</td></tr>`).join('')}</tbody></table>`}
+fetch('./data/injuries.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{injuries=data.injuries||[];document.querySelector('#updated').textContent=fmt(data.updated_at_utc);[...new Set(injuries.map(x=>x.team).filter(Boolean))].sort().forEach(team=>filter.insertAdjacentHTML('beforeend',`<option value="${team}">${team}</option>`));render()}).catch(()=>{content.className='error';content.textContent='尚未取得伤停数据。首次本地同步完成后将自动显示。';document.querySelector('#updated').textContent='等待首次同步'});filter.addEventListener('change',render);
+</script></body></html>
