@@ -1,1 +1,966 @@
-{"source":"ESPN","updated_at_utc":null,"injuries":[]}
+{
+  "source": "ESPN",
+  "updated_at_utc": "2026-12-09T15:40:45.280609+00:00",
+  "injuries": [
+    {
+      "id": "948d44a31893457e",
+      "team": "Atlanta Hawks",
+      "player": "Asa Newell",
+      "status_en": "Out",
+      "detail_en": "Toe",
+      "reported_at": "2026-11-17T21:16Z",
+      "status_zh": "缺阵",
+      "detail_zh": "脚趾"
+    },
+    {
+      "id": "c4b3f99617434b70",
+      "team": "Atlanta Hawks",
+      "player": "CJ McCollum",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-11-17T21:08Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "3ab3fb10e2957a37",
+      "team": "Atlanta Hawks",
+      "player": "Henri Veesaar",
+      "status_en": "Out",
+      "detail_en": "Knee",
+      "reported_at": "2026-09-21T19:50Z",
+      "status_zh": "缺阵",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "3bbae8ac34a3bf0f",
+      "team": "Atlanta Hawks",
+      "player": "Luguentz Dort",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-07T16:08Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "6381e344fe23bab8",
+      "team": "Atlanta Hawks",
+      "player": "Mouhamed Gueye",
+      "status_en": "Out",
+      "detail_en": "Fracture",
+      "reported_at": "2026-11-13T00:06Z",
+      "status_zh": "缺阵",
+      "detail_zh": "骨折"
+    },
+    {
+      "id": "ef62fedc3d528ea6",
+      "team": "Brooklyn Nets",
+      "player": "Moritz Wagner",
+      "status_en": "Out",
+      "detail_en": "Soreness",
+      "reported_at": "2026-12-06T20:36Z",
+      "status_zh": "缺阵",
+      "detail_zh": "酸痛"
+    },
+    {
+      "id": "1a331ab5d5fe2056",
+      "team": "Brooklyn Nets",
+      "player": "Nolan Traore",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-11-23T15:22Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "224c9c5ca6745849",
+      "team": "Charlotte Hornets",
+      "player": "Kon Knueppel",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-12-08T20:35Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "d2162e2a15a7b2c8",
+      "team": "Chicago Bulls",
+      "player": "Caleb Wilson",
+      "status_en": "Out",
+      "detail_en": "Hand",
+      "reported_at": "2026-11-12T21:35Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手"
+    },
+    {
+      "id": "16bb7e7e1dc8270a",
+      "team": "Chicago Bulls",
+      "player": "Josh Giddey",
+      "status_en": "Day-To-Day",
+      "detail_en": "Hamstring",
+      "reported_at": "2026-12-08T06:48Z",
+      "status_zh": "每日观察",
+      "detail_zh": "腿筋"
+    },
+    {
+      "id": "415a790332d655d0",
+      "team": "Chicago Bulls",
+      "player": "Norman Powell",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-12-07T17:36Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "b99a19d5965cc4e5",
+      "team": "Cleveland Cavaliers",
+      "player": "Evan Mobley",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-11-30T18:11Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "fc22212c53d8cb64",
+      "team": "Cleveland Cavaliers",
+      "player": "Meleek Thomas",
+      "status_en": "Day-To-Day",
+      "detail_en": "Illness",
+      "reported_at": "2026-12-07T03:09Z",
+      "status_zh": "每日观察",
+      "detail_zh": "生病"
+    },
+    {
+      "id": "398f03459c3f1b67",
+      "team": "Cleveland Cavaliers",
+      "player": "Nae'Qwan Tomlin",
+      "status_en": "Out",
+      "detail_en": "Back",
+      "reported_at": "2026-11-30T18:16Z",
+      "status_zh": "缺阵",
+      "detail_zh": "背部"
+    },
+    {
+      "id": "75318515f0666a7b",
+      "team": "Cleveland Cavaliers",
+      "player": "Norchad Omier",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-12-01T19:07Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "541db4caa54bb4f9",
+      "team": "Dallas Mavericks",
+      "player": "Caleb Martin",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-05T01:43Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "9acd44fba8fd3ce1",
+      "team": "Dallas Mavericks",
+      "player": "Dereck Lively II",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-12-07T15:11Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "333f407175ba8787",
+      "team": "Dallas Mavericks",
+      "player": "Marcus Sasser",
+      "status_en": "Day-To-Day",
+      "detail_en": "Leg",
+      "reported_at": "2026-12-06T19:01Z",
+      "status_zh": "每日观察",
+      "detail_zh": "腿部"
+    },
+    {
+      "id": "47d9adc541ae210e",
+      "team": "Dallas Mavericks",
+      "player": "Sergio de Larrea",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-11-26T23:59Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "eb6447a81cbdced4",
+      "team": "Dallas Mavericks",
+      "player": "Tarik Biberovic",
+      "status_en": "Out",
+      "detail_en": "Inflammation",
+      "reported_at": "2026-12-01T23:22Z",
+      "status_zh": "缺阵",
+      "detail_zh": "炎症"
+    },
+    {
+      "id": "ca035e265e938bcd",
+      "team": "Denver Nuggets",
+      "player": "Jamal Murray",
+      "status_en": "Day-To-Day",
+      "detail_en": "Ankle",
+      "reported_at": "2026-12-08T19:45Z",
+      "status_zh": "每日观察",
+      "detail_zh": "脚踝"
+    },
+    {
+      "id": "14d19203d0a13c84",
+      "team": "Denver Nuggets",
+      "player": "Spencer Jones",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-02T22:45Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "29177d37489c4c57",
+      "team": "Detroit Pistons",
+      "player": "Cade Cunningham",
+      "status_en": "Out",
+      "detail_en": "Knee",
+      "reported_at": "2026-12-04T22:19Z",
+      "status_zh": "缺阵",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "94e32b1c84fd3dd6",
+      "team": "Detroit Pistons",
+      "player": "Jalen Duren",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-02T20:03Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "91c0ad0e46c42751",
+      "team": "Detroit Pistons",
+      "player": "Javonte Green",
+      "status_en": "Day-To-Day",
+      "detail_en": "Groin",
+      "reported_at": "2026-12-06T14:59Z",
+      "status_zh": "每日观察",
+      "detail_zh": "腹股沟"
+    },
+    {
+      "id": "3dafc8162769e912",
+      "team": "Detroit Pistons",
+      "player": "Paul Reed",
+      "status_en": "Day-To-Day",
+      "detail_en": "Ankle",
+      "reported_at": "2026-12-06T04:12Z",
+      "status_zh": "每日观察",
+      "detail_zh": "脚踝"
+    },
+    {
+      "id": "92f9ff7d49499c3e",
+      "team": "Detroit Pistons",
+      "player": "Taurean Prince",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-11-24T18:33Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "ead4d64fc187de77",
+      "team": "Golden State Warriors",
+      "player": "Gary Payton II",
+      "status_en": "Day-To-Day",
+      "detail_en": "Knee",
+      "reported_at": "2026-12-08T15:41Z",
+      "status_zh": "每日观察",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "37462179d3f83579",
+      "team": "Golden State Warriors",
+      "player": "Jimmy Butler III",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-10-16T16:11Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "9a6e412130f16152",
+      "team": "Golden State Warriors",
+      "player": "Kristaps Porzingis",
+      "status_en": "Out",
+      "detail_en": "Illness",
+      "reported_at": "2026-11-06T21:26Z",
+      "status_zh": "缺阵",
+      "detail_zh": "生病"
+    },
+    {
+      "id": "8abba3a59cd3aeaf",
+      "team": "Golden State Warriors",
+      "player": "Moses Moody",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-10-16T16:14Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "07899dba3fdd08c1",
+      "team": "Indiana Pacers",
+      "player": "Ben Sheppard",
+      "status_en": "Out",
+      "detail_en": "Knee",
+      "reported_at": "2026-10-28T21:41Z",
+      "status_zh": "缺阵",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "7d652cf116588936",
+      "team": "Indiana Pacers",
+      "player": "Johnny Furphy",
+      "status_en": "Out",
+      "detail_en": "Knee",
+      "reported_at": "2026-12-06T22:20Z",
+      "status_zh": "缺阵",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "9c12a080bf86aeed",
+      "team": "Indiana Pacers",
+      "player": "Quenton Jackson",
+      "status_en": "Out",
+      "detail_en": "Fracture",
+      "reported_at": "2026-12-04T18:42Z",
+      "status_zh": "缺阵",
+      "detail_zh": "骨折"
+    },
+    {
+      "id": "88183623e6c5f1e5",
+      "team": "LA Clippers",
+      "player": "Bradley Beal",
+      "status_en": "Out",
+      "detail_en": "Inflammation",
+      "reported_at": "2026-10-15T01:03Z",
+      "status_zh": "缺阵",
+      "detail_zh": "炎症"
+    },
+    {
+      "id": "8070532f7d6e4982",
+      "team": "LA Clippers",
+      "player": "Jordan Miller",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-08-26T20:04Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "e90cd7f129b88efe",
+      "team": "LA Clippers",
+      "player": "Yanic Konan Niederhauser",
+      "status_en": "Out",
+      "detail_en": "Soreness",
+      "reported_at": "2026-12-04T20:51Z",
+      "status_zh": "缺阵",
+      "detail_zh": "酸痛"
+    },
+    {
+      "id": "fccdf03f85a4a194",
+      "team": "Los Angeles Lakers",
+      "player": "Austin Reaves",
+      "status_en": "Day-To-Day",
+      "detail_en": "Heel",
+      "reported_at": "2026-12-08T20:43Z",
+      "status_zh": "每日观察",
+      "detail_zh": "脚跟"
+    },
+    {
+      "id": "e3fb27fa2ba82808",
+      "team": "Los Angeles Lakers",
+      "player": "Luka Doncic",
+      "status_en": "Day-To-Day",
+      "detail_en": "Calf",
+      "reported_at": "2026-12-08T20:48Z",
+      "status_zh": "每日观察",
+      "detail_zh": "小腿"
+    },
+    {
+      "id": "43a7fc2a817e78b5",
+      "team": "Memphis Grizzlies",
+      "player": "Cameron Boozer",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-11-23T23:07Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "846cf4e3ea70d9f8",
+      "team": "Memphis Grizzlies",
+      "player": "GG Jackson",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-11-17T23:18Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "5ac8737ca13cb866",
+      "team": "Memphis Grizzlies",
+      "player": "Jerami Grant",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-12-09T01:36Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "493f84513fa02e42",
+      "team": "Memphis Grizzlies",
+      "player": "Richie Saunders",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-11-07T17:24Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "cfcfe0ce596d896d",
+      "team": "Memphis Grizzlies",
+      "player": "Ty Jerome",
+      "status_en": "Day-To-Day",
+      "detail_en": "Strain",
+      "reported_at": "2026-12-09T05:33Z",
+      "status_zh": "每日观察",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "b6ace70849e2e800",
+      "team": "Miami Heat",
+      "player": "Giannis Antetokounmpo",
+      "status_en": "Day-To-Day",
+      "detail_en": "Soreness",
+      "reported_at": "2026-12-08T02:33Z",
+      "status_zh": "每日观察",
+      "detail_zh": "酸痛"
+    },
+    {
+      "id": "e672273b4eb3dd10",
+      "team": "Miami Heat",
+      "player": "Klay Thompson",
+      "status_en": "Day-To-Day",
+      "detail_en": "Ankle",
+      "reported_at": "2026-12-08T02:21Z",
+      "status_zh": "每日观察",
+      "detail_zh": "脚踝"
+    },
+    {
+      "id": "dc73e89b18858a66",
+      "team": "Milwaukee Bucks",
+      "player": "Myles Turner",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-11-30T19:18Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "e927aed5b64e4888",
+      "team": "Minnesota Timberwolves",
+      "player": "Anthony Edwards",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-10-29T18:33Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "475b69607069b552",
+      "team": "Minnesota Timberwolves",
+      "player": "Donte DiVincenzo",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-12-07T20:00Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "58c3b865bdc74d29",
+      "team": "Minnesota Timberwolves",
+      "player": "Jaden McDaniels",
+      "status_en": "Day-To-Day",
+      "detail_en": "Illness",
+      "reported_at": "2026-12-07T03:11Z",
+      "status_zh": "每日观察",
+      "detail_zh": "生病"
+    },
+    {
+      "id": "3085d3b8938aa6d5",
+      "team": "Minnesota Timberwolves",
+      "player": "Jaylen Clark",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-12-07T19:55Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "19588446eb16cf42",
+      "team": "Minnesota Timberwolves",
+      "player": "LaMelo Ball",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-05T22:10Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "698a5f2cd3dbd955",
+      "team": "New Orleans Pelicans",
+      "player": "Bennedict Mathurin",
+      "status_en": "Day-To-Day",
+      "detail_en": "Foot",
+      "reported_at": "2026-12-08T15:13Z",
+      "status_zh": "每日观察",
+      "detail_zh": "足部"
+    },
+    {
+      "id": "05ab6a8c3f45fab2",
+      "team": "New Orleans Pelicans",
+      "player": "Julian Reese",
+      "status_en": "Day-To-Day",
+      "detail_en": "Knee",
+      "reported_at": "2026-11-25T16:11Z",
+      "status_zh": "每日观察",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "bb777801c304ae33",
+      "team": "New Orleans Pelicans",
+      "player": "Karlo Matkovic",
+      "status_en": "Day-To-Day",
+      "detail_en": "Soreness",
+      "reported_at": "2026-12-08T15:13Z",
+      "status_zh": "每日观察",
+      "detail_zh": "酸痛"
+    },
+    {
+      "id": "9ef7af2943d6cd1b",
+      "team": "New York Knicks",
+      "player": "Dalton Knecht",
+      "status_en": "Day-To-Day",
+      "detail_en": "Knee",
+      "reported_at": "2026-12-07T16:31Z",
+      "status_zh": "每日观察",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "c3b87769420b29a9",
+      "team": "New York Knicks",
+      "player": "Jordan Clarkson",
+      "status_en": "Out",
+      "detail_en": "Plantar Fasciitis",
+      "reported_at": "2026-12-05T22:13Z",
+      "status_zh": "缺阵",
+      "detail_zh": "足底筋膜炎"
+    },
+    {
+      "id": "c57f28c60aca0dab",
+      "team": "New York Knicks",
+      "player": "OG Anunoby",
+      "status_en": "Day-To-Day",
+      "detail_en": "Soreness",
+      "reported_at": "2026-12-08T19:45Z",
+      "status_zh": "每日观察",
+      "detail_zh": "酸痛"
+    },
+    {
+      "id": "21cdc8f362f0bc09",
+      "team": "Oklahoma City Thunder",
+      "player": "Cason Wallace",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-10-31T01:16Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "639487a84861abbe",
+      "team": "Oklahoma City Thunder",
+      "player": "Chet Holmgren",
+      "status_en": "Out",
+      "detail_en": "Knee",
+      "reported_at": "2026-10-31T01:02Z",
+      "status_zh": "缺阵",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "e5bde2aec0d46e44",
+      "team": "Oklahoma City Thunder",
+      "player": "Jalen Williams",
+      "status_en": "Out",
+      "detail_en": "Fracture",
+      "reported_at": "2026-11-23T18:43Z",
+      "status_zh": "缺阵",
+      "detail_zh": "骨折"
+    },
+    {
+      "id": "af8aa4f4b5fd3748",
+      "team": "Oklahoma City Thunder",
+      "player": "Jaylin Williams",
+      "status_en": "Out",
+      "detail_en": "Spasms",
+      "reported_at": "2026-12-01T23:35Z",
+      "status_zh": "缺阵",
+      "detail_zh": "痉挛"
+    },
+    {
+      "id": "50345d5f7dd3dacb",
+      "team": "Oklahoma City Thunder",
+      "player": "Thomas Sorber",
+      "status_en": "Out",
+      "detail_en": "Knee",
+      "reported_at": "2026-11-18T00:01Z",
+      "status_zh": "缺阵",
+      "detail_zh": "膝盖"
+    },
+    {
+      "id": "0fc03b763a6f9b77",
+      "team": "Orlando Magic",
+      "player": "Izaiyah Nelson",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-12-05T17:16Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "b66e1867ffdf32ff",
+      "team": "Orlando Magic",
+      "player": "Jonathan Isaac",
+      "status_en": "Out",
+      "detail_en": "Not Specified",
+      "reported_at": "2026-12-05T17:14Z",
+      "status_zh": "缺阵",
+      "detail_zh": "未指定"
+    },
+    {
+      "id": "1d82cdc00a358404",
+      "team": "Orlando Magic",
+      "player": "Noah Penda",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-12-05T17:15Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "59cbce90df353a74",
+      "team": "Orlando Magic",
+      "player": "Paolo Banchero",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-04T17:10Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "25277c5fb25a8337",
+      "team": "Philadelphia 76ers",
+      "player": "Ariel Hukporti",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-10-06T19:17Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "e71d024dd072f40f",
+      "team": "Philadelphia 76ers",
+      "player": "Dean Wade",
+      "status_en": "Out",
+      "detail_en": "Hamstring",
+      "reported_at": "2026-12-08T17:50Z",
+      "status_zh": "缺阵",
+      "detail_zh": "腿筋"
+    },
+    {
+      "id": "28c769d0d02457e1",
+      "team": "Philadelphia 76ers",
+      "player": "Jaylen Brown",
+      "status_en": "Out",
+      "detail_en": "Hamstring",
+      "reported_at": "2026-12-08T17:45Z",
+      "status_zh": "缺阵",
+      "detail_zh": "腿筋"
+    },
+    {
+      "id": "f65d841788d46ede",
+      "team": "Phoenix Suns",
+      "player": "Dejounte Murray",
+      "status_en": "Out",
+      "detail_en": "Not Injury Related",
+      "reported_at": "2026-12-08T21:00Z",
+      "status_zh": "缺阵",
+      "detail_zh": "与伤病无关"
+    },
+    {
+      "id": "c338bb59374c93a0",
+      "team": "Phoenix Suns",
+      "player": "Mark Williams",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-09-11T16:03Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "42cba46f34164e44",
+      "team": "Portland Trail Blazers",
+      "player": "Damian Lillard",
+      "status_en": "Out",
+      "detail_en": "Soreness",
+      "reported_at": "2026-12-05T01:06Z",
+      "status_zh": "缺阵",
+      "detail_zh": "酸痛"
+    },
+    {
+      "id": "1fe684fe958d5dc7",
+      "team": "Portland Trail Blazers",
+      "player": "Jrue Holiday",
+      "status_en": "Day-To-Day",
+      "detail_en": "Soreness",
+      "reported_at": "2026-12-06T15:16Z",
+      "status_zh": "每日观察",
+      "detail_zh": "酸痛"
+    },
+    {
+      "id": "edac74ac394ee977",
+      "team": "Portland Trail Blazers",
+      "player": "Shaedon Sharpe",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-08-24T20:23Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "b1170b248cc22771",
+      "team": "Portland Trail Blazers",
+      "player": "Vit Krejci",
+      "status_en": "Out",
+      "detail_en": "Ankle",
+      "reported_at": "2026-11-11T19:56Z",
+      "status_zh": "缺阵",
+      "detail_zh": "脚踝"
+    },
+    {
+      "id": "5fe16251e7c0dcb3",
+      "team": "Portland Trail Blazers",
+      "player": "Yang Hansen",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-05T01:11Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "0ae56273267a0278",
+      "team": "Sacramento Kings",
+      "player": "Ben Simmons",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-10-21T04:22Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "13cc9478982773ff",
+      "team": "Sacramento Kings",
+      "player": "Zach LaVine",
+      "status_en": "Out",
+      "detail_en": "Soreness",
+      "reported_at": "2026-12-02T22:46Z",
+      "status_zh": "缺阵",
+      "detail_zh": "酸痛"
+    },
+    {
+      "id": "31206f018057e1f7",
+      "team": "San Antonio Spurs",
+      "player": "Dylan Harper",
+      "status_en": "Day-To-Day",
+      "detail_en": "Ankle",
+      "reported_at": "2026-12-09T03:43Z",
+      "status_zh": "每日观察",
+      "detail_zh": "脚踝"
+    },
+    {
+      "id": "61252dfa85d897a3",
+      "team": "San Antonio Spurs",
+      "player": "Jayden Quaintance",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-12-03T23:20Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "adcaf4d6ef27b921",
+      "team": "San Antonio Spurs",
+      "player": "Keldon Johnson",
+      "status_en": "Day-To-Day",
+      "detail_en": "Hamstring",
+      "reported_at": "2026-12-09T05:03Z",
+      "status_zh": "每日观察",
+      "detail_zh": "腿筋"
+    },
+    {
+      "id": "a7848c025e0c2797",
+      "team": "San Antonio Spurs",
+      "player": "Luke Kornet",
+      "status_en": "Day-To-Day",
+      "detail_en": "Personal",
+      "reported_at": "2026-12-09T05:33Z",
+      "status_zh": "每日观察",
+      "detail_zh": "个人原因"
+    },
+    {
+      "id": "f1bad7e9ee30a923",
+      "team": "San Antonio Spurs",
+      "player": "Tobias Harris",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-12-07T22:59Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "7c781c604b5fd0fa",
+      "team": "Toronto Raptors",
+      "player": "Kawhi Leonard",
+      "status_en": "Out",
+      "detail_en": "Inflammation",
+      "reported_at": "2026-12-04T20:43Z",
+      "status_zh": "缺阵",
+      "detail_zh": "炎症"
+    },
+    {
+      "id": "d857e34fd44b8a10",
+      "team": "Toronto Raptors",
+      "player": "RJ Barrett",
+      "status_en": "Out",
+      "detail_en": "Hamstring",
+      "reported_at": "2026-12-07T22:57Z",
+      "status_zh": "缺阵",
+      "detail_zh": "腿筋"
+    },
+    {
+      "id": "d2ed76bd79601fc0",
+      "team": "Toronto Raptors",
+      "player": "Trayce Jackson-Davis",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-07T15:38Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "6720a2d1af92b886",
+      "team": "Utah Jazz",
+      "player": "Jaren Jackson Jr.",
+      "status_en": "Out",
+      "detail_en": "Not Specified",
+      "reported_at": "2026-12-08T19:08Z",
+      "status_zh": "缺阵",
+      "detail_zh": "未指定"
+    },
+    {
+      "id": "cd52e74a83079052",
+      "team": "Utah Jazz",
+      "player": "Josh Green",
+      "status_en": "Out",
+      "detail_en": "Sprain",
+      "reported_at": "2026-12-05T21:34Z",
+      "status_zh": "缺阵",
+      "detail_zh": "扭伤"
+    },
+    {
+      "id": "7214a10f764df177",
+      "team": "Utah Jazz",
+      "player": "Lauri Markkanen",
+      "status_en": "Out",
+      "detail_en": "Fracture",
+      "reported_at": "2026-12-08T19:12Z",
+      "status_zh": "缺阵",
+      "detail_zh": "骨折"
+    },
+    {
+      "id": "2f7e88e77ef0998f",
+      "team": "Utah Jazz",
+      "player": "Svi Mykhailiuk",
+      "status_en": "Out",
+      "detail_en": "Strain",
+      "reported_at": "2026-12-06T00:07Z",
+      "status_zh": "缺阵",
+      "detail_zh": "拉伤"
+    },
+    {
+      "id": "7c0ebfe4db16f300",
+      "team": "Washington Wizards",
+      "player": "Deandre Ayton",
+      "status_en": "Day-To-Day",
+      "detail_en": "Illness",
+      "reported_at": "2026-12-07T03:10Z",
+      "status_zh": "每日观察",
+      "detail_zh": "生病"
+    },
+    {
+      "id": "690e401a3058b29b",
+      "team": "Washington Wizards",
+      "player": "Felix Okpara",
+      "status_en": "Suspension",
+      "detail_en": "Suspension",
+      "reported_at": "2026-11-29T22:24Z",
+      "status_zh": "Suspension",
+      "detail_zh": "禁赛"
+    },
+    {
+      "id": "3deb111128f7120d",
+      "team": "Washington Wizards",
+      "player": "Jamir Watkins",
+      "status_en": "Out",
+      "detail_en": "Surgery",
+      "reported_at": "2026-07-30T20:11Z",
+      "status_zh": "缺阵",
+      "detail_zh": "手术"
+    },
+    {
+      "id": "b063106b502b0ef1",
+      "team": "Washington Wizards",
+      "player": "Justin Champagnie",
+      "status_en": "Out",
+      "detail_en": "Not Specified",
+      "reported_at": "2026-10-28T18:38Z",
+      "status_zh": "缺阵",
+      "detail_zh": "未指定"
+    },
+    {
+      "id": "9c91cd2aee6b4899",
+      "team": "Washington Wizards",
+      "player": "Tristan Vukcevic",
+      "status_en": "Out",
+      "detail_en": "Pinched Nerve",
+      "reported_at": "2026-12-02T20:48Z",
+      "status_zh": "缺阵",
+      "detail_zh": "神经受压"
+    }
+  ]
+}
