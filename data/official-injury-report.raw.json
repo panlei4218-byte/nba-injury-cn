@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T16:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_15PM.pdf",
-  "requested_at": "2026-12-10T21:22:00.207285+00:00",
+  "reported_at": "2026-12-10T16:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_30PM.pdf",
+  "requested_at": "2026-12-10T21:33:18.975465+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -904,7 +904,7 @@
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
+          "state": "not_listed",
           "players": [],
           "name_zh": "波士顿凯尔特人"
         }
