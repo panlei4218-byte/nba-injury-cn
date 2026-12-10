@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T14:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_45PM.pdf",
+  "reported_at": "2026-12-10T15:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -1028,7 +1028,7 @@
             },
             {
               "player_en": "Adou Thiero",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "阿杜·蒂耶罗",
               "reason_zh": "生病"
