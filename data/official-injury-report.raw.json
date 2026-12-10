@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_15PM.pdf",
-  "requested_at": "2026-12-10T23:18:22.963579+00:00",
+  "reported_at": "2026-12-10T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
+  "requested_at": "2026-12-10T23:36:16.802490+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -320,7 +320,7 @@
           "players": [
             {
               "player_en": "Giannis Antetokounmpo",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Left Toe Soreness"
             },
             {
@@ -364,17 +364,17 @@
             },
             {
               "player_en": "DeAndre Jordan",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
               "player_en": "Bennedict Mathurin",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Plantar Fasciitis"
             },
             {
               "player_en": "Karlo Matkovic",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Achilles Soreness"
             },
             {
