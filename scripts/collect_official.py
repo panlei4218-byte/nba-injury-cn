@@ -5,7 +5,7 @@ import argparse
 import io
 import json
 import re
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -13,7 +13,8 @@ from zoneinfo import ZoneInfo
 import pdfplumber
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data" / "official-injury-report.json"
+RAW = ROOT / "data" / "official-injury-report.raw.json"
+PUBLISHED = ROOT / "data" / "official-injury-report.json"
 INDEX = "https://www.nba.com/players/injury-report"
 PDF_LINK = re.compile(
     r"https://(?:ak-static\.cms\.nba\.com|official\.nba\.com)/referee/injury/"
@@ -138,22 +139,31 @@ def main():
         reported, url = locate_latest(args.source_url)
     else:
         reported, url = locate_latest(fetch(INDEX).decode())
-    old = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {}
-    cache_file = ROOT / "data" / "translation-cache.json"
-    names = json.loads(cache_file.read_text(encoding="utf-8")) if cache_file.exists() else {}
+    now = datetime.now(timezone.utc)
+    old = json.loads(RAW.read_text(encoding="utf-8")) if RAW.exists() else {}
+    published = json.loads(PUBLISHED.read_text(encoding="utf-8")) if PUBLISHED.exists() else {}
+    if old and reported < datetime.fromisoformat(old["reported_at"]):
+        print(f"Official index returned an older report; keeping {old['reported_at']}")
+        return
     if old.get("pdf_url") == url and not args.pdf:
-        print("Report already published")
+        complete = published.get("pdf_url") == url and published.get("translations_pending") == 0
+        if complete:
+            print(f"Latest report already published: {reported.isoformat()}")
+            return
+        queued = datetime.fromisoformat(old["requested_at"])
+        if now - queued < timedelta(minutes=14):
+            print("Waiting for the previous translation run")
+            return
+        old["requested_at"] = now.isoformat()
+        RAW.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("Queued automatic retry for unresolved translations")
         return
     games = parse(args.pdf.read_bytes() if args.pdf else fetch(url))
-    for game in games:
-        for team in game["teams"]:
-            for player in team["players"]:
-                chinese = names.get(f"player-name:{player['player_en']}")
-                if chinese:
-                    player["player_zh"] = chinese
-    DATA.write_text(json.dumps({"reported_at": reported.isoformat(), "pdf_url": url, "games": games},
-                              ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Parsed {len(games)} games")
+    report = {"reported_at": reported.isoformat(), "pdf_url": url,
+              "requested_at": now.isoformat(), "games": games}
+    RAW.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Latest report {reported.isoformat()}: parsed {len(games)} games")
+
 
 if __name__ == "__main__":
     main()

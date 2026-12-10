@@ -1,7 +1,12 @@
-name: Update NBA official injury report
+name: Translate NBA official injury report
 on:
-  schedule:
-    - cron: '7,37 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'data/official-injury-report.raw.json'
+      - 'scripts/translate_official.py'
+      - 'scripts/official-glossary.json'
+      - '.github/workflows/official-injuries.yml'
   workflow_dispatch:
 
 permissions:
@@ -12,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  collect:
+  translate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,14 +26,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install 'pdfplumber>=0.11,<0.12'
-      - run: python scripts/collect_official.py
+      - name: Translate uncached names and injury reasons
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python scripts/translate_official.py
       - name: Publish changed report
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- data/official-injury-report.json
+          if test -f data/official-translation-cache.json; then
+            git add -- data/official-translation-cache.json
+          fi
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'data: update NBA official injury report'
-          git pull --rebase origin main
-          git push origin HEAD:main
+          git commit -m 'data: publish Chinese NBA official injury report'
+          raw=data/official-injury-report.raw.json
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if [ "$(git rev-parse "HEAD:$raw")" != "$(git rev-parse "origin/main:$raw")" ]; then
+              echo 'A newer report was queued. Let its workflow publish.'
+              exit 0
+            fi
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
