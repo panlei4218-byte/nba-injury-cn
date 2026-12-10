@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T15:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_00PM.pdf",
-  "requested_at": "2026-12-10T20:03:17.843296+00:00",
+  "reported_at": "2026-12-10T15:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_15PM.pdf",
+  "requested_at": "2026-12-10T20:22:02.939687+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -597,6 +597,11 @@
           "name_en": "Phoenix Suns",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Luke Kennard",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Cervical Thoracic Soreness"
+            },
             {
               "player_en": "Mark Williams",
               "status_en": "Out",
