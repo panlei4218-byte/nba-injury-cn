@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T12:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_00PM.pdf",
+  "reported_at": "2026-12-10T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -1079,8 +1079,51 @@
       "teams": [
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dylan Harper",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "迪伦·哈珀",
+              "reason_zh": "右侧脚踝扭伤"
+            },
+            {
+              "player_en": "Tobias Harris",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "托拜厄斯·哈里斯",
+              "reason_zh": "左侧小腿拉伤"
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "凯尔登·约翰逊",
+              "reason_zh": "右侧腘绳肌拉伤"
+            },
+            {
+              "player_en": "Luke Kornet",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons",
+              "player_zh": "卢克·科内特",
+              "reason_zh": "个人原因"
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "杰登·昆坦斯",
+              "reason_zh": "右侧膝盖手术"
+            },
+            {
+              "player_en": "Victor Wembanyama",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Contusion",
+              "player_zh": "维克托·文班亚马",
+              "reason_zh": "左侧膝盖挫伤"
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         },
         {
