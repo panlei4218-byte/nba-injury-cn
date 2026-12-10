@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T12:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_00PM.pdf",
-  "requested_at": "2026-12-10T17:04:51.730752+00:00",
+  "reported_at": "2026-12-10T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_15PM.pdf",
+  "requested_at": "2026-12-10T17:18:12.869299+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -852,8 +852,39 @@
       "teams": [
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dylan Harper",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Tobias Harris",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Luke Kornet",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons"
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "player_en": "Victor Wembanyama",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Contusion"
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         },
         {
