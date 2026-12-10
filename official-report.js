@@ -2,6 +2,15 @@ const statuses = {
   Out: '缺阵', Doubtful: '大概率缺阵', Questionable: '出战成疑',
   Probable: '大概率出战', Available: '可出战'
 };
+const teamIds = new Map(Object.entries({
+  ATL:1610612737, BOS:1610612738, CLE:1610612739, NOP:1610612740, CHI:1610612741,
+  DAL:1610612742, DEN:1610612743, GSW:1610612744, HOU:1610612745, LAC:1610612746,
+  LAL:1610612747, MIA:1610612748, MIL:1610612749, MIN:1610612750, BKN:1610612751,
+  NYK:1610612752, ORL:1610612753, IND:1610612754, PHI:1610612755, PHX:1610612756,
+  POR:1610612757, SAC:1610612758, SAS:1610612759, OKC:1610612760, TOR:1610612761,
+  UTA:1610612762, MEM:1610612763, WAS:1610612764, DET:1610612765, CHA:1610612766
+}));
+const teamAliases = new Map(Object.entries({BRK:'BKN', PHO:'PHX', NOL:'NOP', UTH:'UTA'}));
 const dateChoice = document.querySelector('#official-date');
 const gameChoice = document.querySelector('#official-game');
 const reportTable = document.querySelector('#official-content');
@@ -15,13 +24,21 @@ function showGame() {
   if (!game) return;
   reportTable.className = 'official-teams';
   const teamStates = {pending:'尚未提交',clear:'球队报告无伤停条目',not_listed:'本版报告未列出该队'};
-  reportTable.innerHTML = game.teams.map(team => {
+  const codes = (game.matchup || '').split('@').map(code => code.trim().toUpperCase());
+  reportTable.innerHTML = game.teams.map((team, index) => {
+    const code = codes[index];
+    const id = teamIds.get(teamAliases.get(code) || code);
+    const logo = id ? `<img class="team-logo" src="https://cdn.nba.com/logos/nba/${id}/primary/L/logo.svg" alt="" width="30" height="30" decoding="async">` : '';
     const rows = team.players.map(player => {
       const name = player.player_zh || player.player_en;
       return `<tr><td data-label="球员">${esc(name)}</td><td data-label="出战状态"><span class="status ${esc(statusClass(player.status_en))}">${esc(statuses[player.status_en] || player.status_en)}</span></td><td data-label="原因">${esc(player.reason_zh || player.reason_en)}</td></tr>`;
     }).join('');
-    return `<section class="team"><h2>${esc(team.name_zh || team.name_en)}</h2>${rows ? '<table><thead><tr><th>球员</th><th>出战状态</th><th>原因</th></tr></thead><tbody>' + rows + '</tbody></table>' : '<p class="report-state">' + esc(teamStates[team.state] || '本版报告没有伤停条目') + '</p>'}</section>`;
+    return `<section class="team"><h2>${logo}<span>${esc(team.name_zh || team.name_en)}</span></h2>${rows ? '<table><thead><tr><th>球员</th><th>出战状态</th><th>原因</th></tr></thead><tbody>' + rows + '</tbody></table>' : '<p class="report-state">' + esc(teamStates[team.state] || '本版报告没有伤停条目') + '</p>'}</section>`;
   }).join('');
+  for (const logo of reportTable.querySelectorAll('.team-logo')) {
+    logo.addEventListener('error', () => logo.remove(), {once:true});
+    if (logo.complete && logo.naturalWidth === 0) logo.remove();
+  }
 }
 function updateGames() {
   gameChoice.replaceChildren();
