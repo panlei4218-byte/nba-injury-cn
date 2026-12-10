@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_15PM.pdf",
+  "reported_at": "2026-12-10T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -405,7 +405,7 @@
           "players": [
             {
               "player_en": "Giannis Antetokounmpo",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Left Toe Soreness",
               "player_zh": "扬尼斯·阿德托昆博",
               "reason_zh": "左侧脚趾酸痛"
@@ -461,21 +461,21 @@
             },
             {
               "player_en": "DeAndre Jordan",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "德安德烈·乔丹",
               "reason_zh": "生病"
             },
             {
               "player_en": "Bennedict Mathurin",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Plantar Fasciitis",
               "player_zh": "本内迪克特·马图林",
               "reason_zh": "左侧足底筋膜炎"
             },
             {
               "player_en": "Karlo Matkovic",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Achilles Soreness",
               "player_zh": "卡尔洛·马特科维奇",
               "reason_zh": "左侧跟腱酸痛"
