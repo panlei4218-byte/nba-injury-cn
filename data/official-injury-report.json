@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T16:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_30PM.pdf",
+  "reported_at": "2026-12-10T16:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -279,7 +279,7 @@
           "players": [
             {
               "player_en": "OG Anunoby",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Tightness",
               "player_zh": "OG·阿努诺比",
               "reason_zh": "右侧腘绳肌紧绷"
