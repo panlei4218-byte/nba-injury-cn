@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_45PM.pdf",
+  "reported_at": "2026-12-10T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -201,6 +201,13 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Kobe Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "科比·布朗",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
               "player_en": "Johnny Furphy",
               "status_en": "Out",
               "reason_en": "Return to Competition Reconditioning",
@@ -237,7 +244,7 @@
             },
             {
               "player_en": "AJ Dybantsa",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "AJ·迪班察",
               "reason_zh": "生病"
