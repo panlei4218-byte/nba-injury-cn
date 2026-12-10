@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T12:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_15PM.pdf",
-  "requested_at": "2026-12-10T17:18:12.869299+00:00",
+  "reported_at": "2026-12-10T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_45PM.pdf",
+  "requested_at": "2026-12-10T17:51:56.358347+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -185,6 +185,11 @@
               "player_en": "Justin Champagnie",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Foot Surgery"
+            },
+            {
+              "player_en": "AJ Dybantsa",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
             },
             {
               "player_en": "Felix Okpara",
