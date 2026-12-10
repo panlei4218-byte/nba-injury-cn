@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T11:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_11_30AM.pdf",
-  "requested_at": "2026-12-10T16:33:12.004762+00:00",
+  "reported_at": "2026-12-10T12:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_00PM.pdf",
+  "requested_at": "2026-12-10T17:04:51.730752+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -19,8 +19,8 @@
             },
             {
               "player_en": "Josh Giddey",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Jaylin Sellers",
