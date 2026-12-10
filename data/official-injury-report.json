@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T12:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_15PM.pdf",
+  "reported_at": "2026-12-10T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -234,6 +234,13 @@
               "reason_en": "Injury/Illness - Right Foot Surgery",
               "player_zh": "贾斯汀·尚帕尼",
               "reason_zh": "右侧脚部手术"
+            },
+            {
+              "player_en": "AJ Dybantsa",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "AJ·迪班察",
+              "reason_zh": "生病"
             },
             {
               "player_en": "Felix Okpara",
