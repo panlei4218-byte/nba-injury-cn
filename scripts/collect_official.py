@@ -5,8 +5,10 @@ import argparse
 import io
 import json
 import re
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.error import URLError
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
@@ -29,8 +31,15 @@ CODES.update(BRK=CODES["BKN"], PHO=CODES["PHX"], NOL=CODES["NOP"], UTH=CODES["UT
 
 def fetch(url):
     req = Request(url, headers={"User-Agent": "Mozilla/5.0", "Accept": "*/*"})
-    with urlopen(req, timeout=30) as response:
-        return response.read()
+    for retry_delay in (5, 10, None):
+        try:
+            with urlopen(req, timeout=30) as response:
+                return response.read()
+        except (TimeoutError, ConnectionResetError, URLError) as exc:
+            reason = exc.reason if isinstance(exc, URLError) else exc
+            if retry_delay is None or not isinstance(reason, (TimeoutError, ConnectionResetError)):
+                raise
+        time.sleep(retry_delay)
 
 def locate_latest(html):
     links = [(datetime.strptime(m[1].upper(), "%Y-%m-%d_%I_%M%p").replace(tzinfo=ET), m[0])
