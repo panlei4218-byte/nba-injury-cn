@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
-  "requested_at": "2026-12-10T23:36:16.802490+00:00",
+  "reported_at": "2026-12-10T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
+  "requested_at": "2026-12-10T23:49:32.926074+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -293,7 +293,7 @@
             },
             {
               "player_en": "Evan Mobley",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Great Toe Sprain"
             },
             {
@@ -303,13 +303,18 @@
             },
             {
               "player_en": "Meleek Thomas",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness"
             },
             {
               "player_en": "Nae'Qwan Tomlin",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Stress Reaction"
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             }
           ],
           "name_zh": "克利夫兰骑士"
@@ -516,7 +521,7 @@
           "players": [
             {
               "player_en": "RJ Barrett",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Return to Competition Reconditioning"
             },
             {
