@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
+  "reported_at": "2026-12-10T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -370,7 +370,7 @@
             },
             {
               "player_en": "Evan Mobley",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Great Toe Sprain",
               "player_zh": "埃文·莫布利",
               "reason_zh": "左侧大脚趾扭伤"
@@ -384,7 +384,7 @@
             },
             {
               "player_en": "Meleek Thomas",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "梅利克·托马斯",
               "reason_zh": "生病"
@@ -395,6 +395,13 @@
               "reason_en": "Injury/Illness - Low Back Stress Reaction",
               "player_zh": "纳奎万·汤姆林",
               "reason_zh": "下背部应力反应"
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小欧内斯特·乌德",
+              "reason_zh": "双向合同（发展联盟）"
             }
           ],
           "name_zh": "克利夫兰骑士"
@@ -657,7 +664,7 @@
           "players": [
             {
               "player_en": "RJ Barrett",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Return to Competition Reconditioning",
               "player_zh": "RJ·巴雷特",
               "reason_zh": "复出前恢复训练"
