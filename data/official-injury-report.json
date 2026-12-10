@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T14:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_30PM.pdf",
+  "reported_at": "2026-12-10T14:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -867,7 +867,7 @@
             },
             {
               "player_en": "Joan Beringer",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Soreness",
               "player_zh": "琼·贝林格",
               "reason_zh": "左侧膝盖酸痛"
@@ -895,7 +895,7 @@
             },
             {
               "player_en": "Terrence Shannon Jr",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Contusion / Bone Bruise",
               "player_zh": "小特伦斯·香农",
               "reason_zh": "左侧膝盖挫伤 / 骨挫伤"
