@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T15:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_30PM.pdf",
+  "reported_at": "2026-12-10T15:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -697,6 +697,13 @@
           "name_en": "Milwaukee Bucks",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Gary Trent Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Adductor soreness",
+              "player_zh": "小加里·特伦特",
+              "reason_zh": "左侧内收肌酸痛"
+            },
             {
               "player_en": "Myles Turner",
               "status_en": "Out",
