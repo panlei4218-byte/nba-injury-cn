@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45PM.pdf",
-  "requested_at": "2026-12-10T22:03:20.418499+00:00",
+  "reported_at": "2026-12-10T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_45PM.pdf",
+  "requested_at": "2026-12-10T22:55:21.239319+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -127,7 +127,7 @@
           "players": [
             {
               "player_en": "Adem Bona",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Cervical Spine Soreness"
             },
             {
