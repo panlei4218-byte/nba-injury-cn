@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_45PM.pdf",
-  "requested_at": "2026-12-10T17:51:56.358347+00:00",
+  "reported_at": "2026-12-10T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_01_00PM.pdf",
+  "requested_at": "2026-12-10T18:03:14.185401+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -298,7 +298,7 @@
             },
             {
               "player_en": "Meleek Thomas",
-              "status_en": "Questionable",
+              "status_en": "Doubtful",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -330,7 +330,7 @@
             },
             {
               "player_en": "Klay Thompson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             }
           ],
