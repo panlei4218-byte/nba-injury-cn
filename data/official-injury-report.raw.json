@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_00PM.pdf",
-  "requested_at": "2026-12-11T22:04:20.295654+00:00",
+  "reported_at": "2026-12-11T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_15PM.pdf",
+  "requested_at": "2026-12-11T22:34:20.644490+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -110,8 +110,39 @@
       "teams": [
         {
           "name_en": "Charlotte Hornets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Michael Ajayi",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kylan Boswell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "PJ Hall",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kon Knueppel",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain"
+            },
+            {
+              "player_en": "Liam McNeeley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Hannes Steinbach",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            }
+          ],
           "name_zh": "夏洛特黄蜂"
         },
         {
@@ -161,6 +192,11 @@
               "player_en": "Jonathan Isaac",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Alex Morales",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Thumb Sprain"
             },
             {
               "player_en": "Izaiyah Nelson",
