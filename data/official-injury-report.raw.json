@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T13:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_15PM.pdf",
-  "requested_at": "2026-12-11T18:34:14.484961+00:00",
+  "reported_at": "2026-12-11T13:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_45PM.pdf",
+  "requested_at": "2026-12-11T18:49:14.371508+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -117,8 +117,39 @@
       "teams": [
         {
           "name_en": "Golden State Warriors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Charles Bassey",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Quadriceps Soreness"
+            },
+            {
+              "player_en": "Jimmy Butler III",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
+            },
+            {
+              "player_en": "Draymond Green",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Neck Stiffness / Soreness"
+            },
+            {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Low Back Tightness"
+            },
+            {
+              "player_en": "Moses Moody",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery"
+            },
+            {
+              "player_en": "Kristaps Porzingis",
+              "status_en": "Out",
+              "reason_en": "Not With Team"
+            }
+          ],
           "name_zh": "金州勇士"
         },
         {
