@@ -17,6 +17,7 @@
     .official-teams h4{display:flex;align-items:center;gap:10px}
     .team-logo{flex:none;width:30px;height:30px;object-fit:contain;background:#f1f5f9;border-radius:6px;padding:2px}
     .official-teams .team{margin:0}.report-state{padding:4px 16px;color:var(--muted)}
+    .important-player{color:#92c6ff;font-size:.85em;font-weight:600;white-space:nowrap}
     @media(max-width:760px){.official-teams{grid-template-columns:1fr}.report-controls label{width:100%}}
   </style>
 </head>
@@ -42,4 +43,4 @@ fetch('/api/visits',{cache:'no-store'})
   .then(r=>r.ok?r.json():null)
   .then(stats=>{document.querySelector('#visits').textContent=stats?.visits?.toLocaleString?.()??'—'})
   .catch(()=>{});
-</script><script src="./official-report.js" defer></script></body></html>
+</script><script src="./official-report.js?v=20261212" defer></script></body></html>
