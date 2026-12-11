@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T16:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_04_15PM.pdf",
+  "reported_at": "2026-12-11T16:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_04_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -71,8 +71,51 @@
       "teams": [
         {
           "name_en": "Milwaukee Bucks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Kasparas Jakucionis",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "卡斯帕拉斯·雅库乔尼斯",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Kam Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·琼斯",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Kyle Kuzma",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Adductor soreness",
+              "player_zh": "凯尔·库兹马",
+              "reason_zh": "右侧内收肌酸痛"
+            },
+            {
+              "player_en": "Bogoljub Markovic",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "博戈柳布·马尔科维奇",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Gary Trent Jr.",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Adductor soreness",
+              "player_zh": "小加里·特伦特",
+              "reason_zh": "左侧内收肌酸痛"
+            },
+            {
+              "player_en": "Myles Turner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right MCL Sprain",
+              "player_zh": "迈尔斯·特纳",
+              "reason_zh": "右侧内侧副韧带扭伤"
+            }
+          ],
           "name_zh": "密尔沃基雄鹿"
         },
         {
@@ -96,8 +139,30 @@
         },
         {
           "name_en": "Washington Wizards",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Justin Champagnie",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery",
+              "player_zh": "贾斯汀·尚帕尼",
+              "reason_zh": "右侧脚部手术"
+            },
+            {
+              "player_en": "Tristan Vukcevic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hip Impingement",
+              "player_zh": "特里斯坦·武克切维奇",
+              "reason_zh": "左侧髋部撞击"
+            },
+            {
+              "player_en": "Jamir Watkins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left ACL Repair / Surgery",
+              "player_zh": "贾米尔·沃特金斯",
+              "reason_zh": "左侧前交叉韧带修复手术"
+            }
+          ],
           "name_zh": "华盛顿奇才"
         }
       ]
@@ -333,5 +398,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-11T21:38:13+00:00"
+  "website_updated_at": "2026-12-11T21:49:31+00:00"
 }
