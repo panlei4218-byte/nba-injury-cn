@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T14:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_02_30PM.pdf",
-  "requested_at": "2026-12-11T19:50:34.018152+00:00",
+  "reported_at": "2026-12-11T14:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_02_45PM.pdf",
+  "requested_at": "2026-12-11T20:04:39.153076+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -98,8 +98,34 @@
       "teams": [
         {
           "name_en": "Orlando Magic",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Paolo Banchero",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right High Ankle Sprain"
+            },
+            {
+              "player_en": "Colin Castleton",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Jonathan Isaac",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Izaiyah Nelson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle injury recovery"
+            },
+            {
+              "player_en": "Noah Penda",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Partially torn hamstring"
+            }
+          ],
           "name_zh": "奥兰多魔术"
         },
         {
@@ -154,8 +180,34 @@
         },
         {
           "name_en": "Cleveland Cavaliers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Khalifa Diop",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Craig Porter Jr.",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Meleek Thomas",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Nae'Qwan Tomlin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Low Back Stress Reaction"
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "克利夫兰骑士"
         }
       ]
