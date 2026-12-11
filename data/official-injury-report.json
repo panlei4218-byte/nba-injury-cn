@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
+  "reported_at": "2026-12-10T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -412,7 +412,7 @@
           "players": [
             {
               "player_en": "Giannis Antetokounmpo",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Toe Soreness",
               "player_zh": "扬尼斯·阿德托昆博",
               "reason_zh": "左侧脚趾酸痛"
@@ -615,7 +615,7 @@
             },
             {
               "player_en": "Walter Clayton Jr.",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Sprain",
               "player_zh": "沃尔特·克莱顿",
               "reason_zh": "左侧膝盖扭伤"
@@ -643,7 +643,7 @@
             },
             {
               "player_en": "P.J. Washington",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "PJ·华盛顿",
               "reason_zh": "生病"
