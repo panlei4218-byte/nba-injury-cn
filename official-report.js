@@ -58,7 +58,8 @@ function openReport() {
     return r.json();
   }).then(report => {
     reportData = report;
-    document.querySelector('#official-updated').textContent = formatDate(report.reported_at);
+    document.querySelector('#official-updated').textContent =
+      report.website_updated_at ? formatDate(report.website_updated_at) : '—';
     const days = [...new Set(report.games.map(game => game.game_date))];
     dateChoice.replaceChildren(...days.map(day => new Option(day, day)));
     updateGames();

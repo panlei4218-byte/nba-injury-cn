@@ -5,6 +5,7 @@ import json
 import os
 import re
 import unicodedata
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -96,6 +97,14 @@ def main():
         player["player_zh"] = names.get(nk) or cache.get(f"name:{nk}", "")
         player["reason_zh"] = glossary_reason(raw_reason) or cache.get(f"reason:{raw_reason}", "")
     report["translations_pending"] = sum(k not in cache for k in pending)
+    previous = read(PUBLISHED, {})
+    previous_update = previous.pop("website_updated_at", None)
+    if previous_update and previous == report:
+        report["website_updated_at"] = previous_update
+        print(f"Website report unchanged; keeping update time {previous_update}")
+    else:
+        report["website_updated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        print(f"Website report prepared for publishing at {report['website_updated_at']}")
     save(PUBLISHED, report)
     if cache:
         save(CACHE, dict(sorted(cache.items())))
