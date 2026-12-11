@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T21:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_15PM.pdf",
+  "reported_at": "2026-12-10T21:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -878,6 +878,13 @@
               "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
               "player_zh": "吉米·巴特勒",
               "reason_zh": "右侧前交叉韧带修复手术"
+            },
+            {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Low Back Spasms",
+              "player_zh": "德安东尼·梅尔顿",
+              "reason_zh": "右侧下背部痉挛"
             },
             {
               "player_en": "Moses Moody",
