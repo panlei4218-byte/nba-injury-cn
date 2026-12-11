@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T20:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_08_15PM.pdf",
+  "reported_at": "2026-12-10T21:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -1049,7 +1049,7 @@
             },
             {
               "player_en": "Lauri Markkanen",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Hand Fracture",
               "player_zh": "劳里·马尔卡宁",
               "reason_zh": "右侧手部骨折"
@@ -1117,6 +1117,20 @@
               "reason_zh": "右侧膝盖伤势管理"
             },
             {
+              "player_en": "Cam Christie",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·克里斯蒂",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Nick Martinelli",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "尼克·马丁内利",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
               "player_en": "Jordan Miller",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Rotator Cuff Surgery",
@@ -1125,7 +1139,7 @@
             },
             {
               "player_en": "Yanic Konan Niederhauser",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Toe Injury Management",
               "player_zh": "亚尼克·科南·尼德豪泽",
               "reason_zh": "右侧脚趾伤势管理"
