@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T16:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_04_30PM.pdf",
-  "requested_at": "2026-12-11T21:49:20.093320+00:00",
+  "reported_at": "2026-12-11T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_00PM.pdf",
+  "requested_at": "2026-12-11T22:04:20.295654+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -177,8 +177,29 @@
         },
         {
           "name_en": "Philadelphia 76ers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jaylen Brown",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management"
+            },
+            {
+              "player_en": "Justin Edwards",
+              "status_en": "Questionable",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Ariel Hukporti",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Rupture / Tear"
+            },
+            {
+              "player_en": "Dean Wade",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management; Illness"
+            }
+          ],
           "name_zh": "费城76人"
         }
       ]
@@ -266,14 +287,46 @@
       "teams": [
         {
           "name_en": "New York Knicks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "OG Anunoby",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Jordan Clarkson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Plantar Fasciitis"
+            },
+            {
+              "player_en": "Miles McBride",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Athletic Pubalgia"
+            }
+          ],
           "name_zh": "纽约尼克斯"
         },
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Giannis Antetokounmpo",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Left Toe Soreness"
+            },
+            {
+              "player_en": "Pelle Larsson",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Klay Thompson",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            }
+          ],
           "name_zh": "迈阿密热火"
         }
       ]
