@@ -15,40 +15,57 @@ const dateChoice = document.querySelector('#official-date');
 const gameChoice = document.querySelector('#official-game');
 const reportTable = document.querySelector('#official-content');
 let reportData;
-function reportError() {
+function reportError(error) {
+  console.error('伤停比赛资料读取或显示失败', error);
   reportTable.className = 'error';
   reportTable.textContent = '暂时无法读取官方伤停报告。';
 }
-function showGame() {
-  const game = reportData?.games[Number(gameChoice.value)];
-  if (!game) return;
-  reportTable.className = 'official-teams';
+function gameLabel(game) {
+  const teams = game.teams.map(team => team.name_zh || team.name_en).join(' @ ');
+  return teams + (game.time_et ? ' · ' + game.time_et : '');
+}
+function renderTeams(game) {
   const teamStates = {pending:'尚未提交',clear:'球队报告无伤停条目',not_listed:'本版报告未列出该队'};
   const codes = (game.matchup || '').split('@').map(code => code.trim().toUpperCase());
-  reportTable.innerHTML = game.teams.map((team, index) => {
+  return game.teams.map((team, index) => {
     const code = codes[index];
     const id = teamIds.get(teamAliases.get(code) || code);
-    const logo = id ? `<img class="team-logo" src="https://cdn.nba.com/logos/nba/${id}/primary/L/logo.svg" alt="" width="30" height="30" decoding="async">` : '';
+    const logo = id ? `<img class="team-logo" src="https://cdn.nba.com/logos/nba/${id}/primary/L/logo.svg" alt="" width="30" height="30" decoding="async" loading="lazy">` : '';
     const rows = team.players.map(player => {
       const name = player.player_zh || player.player_en;
       return `<tr><td data-label="球员">${esc(name)}</td><td data-label="出战状态"><span class="status ${esc(statusClass(player.status_en))}">${esc(statuses[player.status_en] || player.status_en)}</span></td><td data-label="原因">${esc(player.reason_zh || player.reason_en)}</td></tr>`;
     }).join('');
-    return `<section class="team"><h2>${logo}<span>${esc(team.name_zh || team.name_en)}</span></h2>${rows ? '<table><thead><tr><th>球员</th><th>出战状态</th><th>原因</th></tr></thead><tbody>' + rows + '</tbody></table>' : '<p class="report-state">' + esc(teamStates[team.state] || '本版报告没有伤停条目') + '</p>'}</section>`;
+    return `<section class="team"><h4>${logo}<span>${esc(team.name_zh || team.name_en)}</span></h4>${rows ? '<table><thead><tr><th>球员</th><th>出战状态</th><th>原因</th></tr></thead><tbody>' + rows + '</tbody></table>' : '<p class="report-state">' + esc(teamStates[team.state] || '本版报告没有伤停条目') + '</p>'}</section>`;
   }).join('');
+}
+function showGames() {
+  const selected = gameChoice.value;
+  const games = reportData.games.filter((game, index) =>
+    game.game_date === dateChoice.value && (selected === 'all' || String(index) === selected)
+  );
+  if (!games.length) {
+    reportTable.className = 'empty';
+    reportTable.textContent = '本版报告没有所选比赛日的对阵。';
+    return;
+  }
+  reportTable.className = 'official-games';
+  reportTable.innerHTML = games.map(game => `<section class="official-game">
+    <h3>${esc(gameLabel(game))}</h3>
+    <div class="official-teams">${renderTeams(game)}</div>
+  </section>`).join('');
   for (const logo of reportTable.querySelectorAll('.team-logo')) {
     logo.addEventListener('error', () => logo.remove(), {once:true});
     if (logo.complete && logo.naturalWidth === 0) logo.remove();
   }
 }
 function updateGames() {
-  gameChoice.replaceChildren();
-  reportData.games.forEach((game,index) => {
+  gameChoice.replaceChildren(new Option('全部比赛', 'all'));
+  reportData.games.forEach((game, index) => {
     if (game.game_date === dateChoice.value) {
-      const label = game.teams.map(team => team.name_zh || team.name_en).join(' @ ');
-      gameChoice.add(new Option(label + (game.time_et ? ' · ' + game.time_et : ''), index));
+      gameChoice.add(new Option(gameLabel(game), index));
     }
   });
-  showGame();
+  showGames();
 }
 function openReport() {
   reportTable.className = 'empty';
@@ -66,5 +83,5 @@ function openReport() {
   }).catch(reportError);
 }
 dateChoice.addEventListener('change', updateGames);
-gameChoice.addEventListener('change', showGame);
+gameChoice.addEventListener('change', showGames);
 openReport();
