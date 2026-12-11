@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T16:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_04_30PM.pdf",
+  "reported_at": "2026-12-11T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -216,8 +216,37 @@
         },
         {
           "name_en": "Philadelphia 76ers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jaylen Brown",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management",
+              "player_zh": "杰伦·布朗",
+              "reason_zh": "左侧腘绳肌伤势管理"
+            },
+            {
+              "player_en": "Justin Edwards",
+              "status_en": "Questionable",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "贾斯汀·爱德华兹",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Ariel Hukporti",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+              "player_zh": "阿里尔·胡克波尔蒂",
+              "reason_zh": "右侧跟腱断裂 / 撕裂"
+            },
+            {
+              "player_en": "Dean Wade",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management; Illness",
+              "player_zh": "迪恩·韦德",
+              "reason_zh": "左侧腘绳肌伤势管理；生病"
+            }
+          ],
           "name_zh": "费城76人"
         }
       ]
@@ -327,14 +356,58 @@
       "teams": [
         {
           "name_en": "New York Knicks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "OG Anunoby",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "OG·阿努诺比",
+              "reason_zh": "右侧腘绳肌拉伤"
+            },
+            {
+              "player_en": "Jordan Clarkson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Plantar Fasciitis",
+              "player_zh": "乔丹·克拉克森",
+              "reason_zh": "右侧足底筋膜炎"
+            },
+            {
+              "player_en": "Miles McBride",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Athletic Pubalgia",
+              "player_zh": "迈尔斯·麦克布莱德",
+              "reason_zh": "伤病/疾病 - 左侧运动性耻骨痛"
+            }
+          ],
           "name_zh": "纽约尼克斯"
         },
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Giannis Antetokounmpo",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Left Toe Soreness",
+              "player_zh": "扬尼斯·阿德托昆博",
+              "reason_zh": "左侧脚趾酸痛"
+            },
+            {
+              "player_en": "Pelle Larsson",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "佩勒·拉尔松",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Klay Thompson",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "克莱·汤普森",
+              "reason_zh": "左侧脚踝扭伤"
+            }
+          ],
           "name_zh": "迈阿密热火"
         }
       ]
@@ -398,5 +471,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-11T21:49:31+00:00"
+  "website_updated_at": "2026-12-11T22:04:31+00:00"
 }
