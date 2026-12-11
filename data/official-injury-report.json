@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_00PM.pdf",
+  "reported_at": "2026-12-11T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -133,8 +133,51 @@
       "teams": [
         {
           "name_en": "Charlotte Hornets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Michael Ajayi",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "迈克尔·阿贾伊",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Kylan Boswell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "凯兰·博斯韦尔",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "PJ Hall",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "PJ·霍尔",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Kon Knueppel",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain",
+              "player_zh": "康·克努佩尔",
+              "reason_zh": "左侧腘绳肌拉伤"
+            },
+            {
+              "player_en": "Liam McNeeley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "利亚姆·麦克尼利",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Hannes Steinbach",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "汉内斯·施泰因巴赫",
+              "reason_zh": "下放发展联盟"
+            }
+          ],
           "name_zh": "夏洛特黄蜂"
         },
         {
@@ -196,6 +239,13 @@
               "reason_en": "Injury/Illness - Left Knee Injury Management",
               "player_zh": "乔纳森·艾萨克",
               "reason_zh": "左侧膝盖伤势管理"
+            },
+            {
+              "player_en": "Alex Morales",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Thumb Sprain",
+              "player_zh": "亚历克斯·莫拉莱斯",
+              "reason_zh": "左侧拇指扭伤"
             },
             {
               "player_en": "Izaiyah Nelson",
@@ -471,5 +521,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-11T22:04:31+00:00"
+  "website_updated_at": "2026-12-11T22:34:30+00:00"
 }
