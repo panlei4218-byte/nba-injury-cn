@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T20:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_08_15PM.pdf",
-  "requested_at": "2026-12-11T01:26:22.534847+00:00",
+  "reported_at": "2026-12-10T21:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_15PM.pdf",
+  "requested_at": "2026-12-11T02:26:13.865988+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -820,7 +820,7 @@
             },
             {
               "player_en": "Lauri Markkanen",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Hand Fracture"
             },
             {
@@ -876,13 +876,23 @@
               "reason_en": "Injury/Illness - Right Knee Injury Management"
             },
             {
+              "player_en": "Cam Christie",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Nick Martinelli",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
               "player_en": "Jordan Miller",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Rotator Cuff Surgery"
             },
             {
               "player_en": "Yanic Konan Niederhauser",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Toe Injury Management"
             }
           ],
