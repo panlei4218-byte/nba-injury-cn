@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_00PM.pdf",
+  "reported_at": "2026-12-10T19:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -712,6 +712,20 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Kam Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·琼斯",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Cormac Ryan",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "科马克·瑞安",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
               "player_en": "Gary Trent Jr.",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Adductor soreness",
@@ -783,7 +797,7 @@
           "players": [
             {
               "player_en": "Luke Kennard",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Cervical Thoracic Soreness",
               "player_zh": "卢克·肯纳德",
               "reason_zh": "伤病/疾病 - 颈胸段酸痛"
