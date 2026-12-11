@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T13:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_15PM.pdf",
+  "reported_at": "2026-12-11T13:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_01_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -128,8 +128,51 @@
       "teams": [
         {
           "name_en": "Golden State Warriors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Charles Bassey",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Quadriceps Soreness",
+              "player_zh": "查尔斯·巴锡",
+              "reason_zh": "伤病/疾病 - 左股四头肌酸痛"
+            },
+            {
+              "player_en": "Jimmy Butler III",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
+              "player_zh": "吉米·巴特勒",
+              "reason_zh": "右侧前交叉韧带修复手术"
+            },
+            {
+              "player_en": "Draymond Green",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Neck Stiffness / Soreness",
+              "player_zh": "德雷蒙德·格林",
+              "reason_zh": "伤病/疾病 - 右侧颈部僵硬/酸痛"
+            },
+            {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Low Back Tightness",
+              "player_zh": "德安东尼·梅尔顿",
+              "reason_zh": "右侧下背部紧绷"
+            },
+            {
+              "player_en": "Moses Moody",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
+              "player_zh": "摩西·穆迪",
+              "reason_zh": "左侧髌腱修复 / 手术"
+            },
+            {
+              "player_en": "Kristaps Porzingis",
+              "status_en": "Out",
+              "reason_en": "Not With Team",
+              "player_zh": "克里斯塔普斯·波尔津吉斯",
+              "reason_zh": "未随队"
+            }
+          ],
           "name_zh": "金州勇士"
         },
         {
@@ -218,5 +261,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-11T18:34:25+00:00"
+  "website_updated_at": "2026-12-11T18:49:26+00:00"
 }
