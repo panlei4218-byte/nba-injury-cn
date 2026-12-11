@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-10T21:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_15PM.pdf",
-  "requested_at": "2026-12-11T02:26:13.865988+00:00",
+  "reported_at": "2026-12-10T21:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf",
+  "requested_at": "2026-12-11T02:33:41.316486+00:00",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -687,6 +687,11 @@
               "player_en": "Jimmy Butler III",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
+            },
+            {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Low Back Spasms"
             },
             {
               "player_en": "Moses Moody",
