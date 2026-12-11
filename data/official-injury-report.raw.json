@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_30PM.pdf",
-  "requested_at": "2026-12-11T22:49:21.679799+00:00",
+  "reported_at": "2026-12-11T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_00PM.pdf",
+  "requested_at": "2026-12-11T23:06:23.595552+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -97,8 +97,34 @@
         },
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cameron Boozer",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Medial Ankle Sprain"
+            },
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture"
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         }
       ]
