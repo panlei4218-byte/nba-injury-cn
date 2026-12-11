@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-10T21:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf",
+  "reported_at": "2026-12-10T22:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-10",
@@ -878,6 +878,13 @@
               "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
               "player_zh": "吉米·巴特勒",
               "reason_zh": "右侧前交叉韧带修复手术"
+            },
+            {
+              "player_en": "Draymond Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Neck Stiffness / Soreness",
+              "player_zh": "德雷蒙德·格林",
+              "reason_zh": "伤病/疾病 - 右侧颈部僵硬/酸痛"
             },
             {
               "player_en": "De'Anthony Melton",
