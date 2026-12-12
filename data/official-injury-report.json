@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_15PM.pdf",
+  "reported_at": "2026-12-12T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -384,7 +384,7 @@
             },
             {
               "player_en": "Craig Porter Jr.",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "小克雷格·波特",
               "reason_zh": "生病",
@@ -392,7 +392,7 @@
             },
             {
               "player_en": "Meleek Thomas",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "梅利克·托马斯",
               "reason_zh": "生病",
@@ -536,7 +536,7 @@
             },
             {
               "player_en": "Terrence Shannon Jr",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Wrist Contusion",
               "player_zh": "小特伦斯·香农",
               "reason_zh": "左侧手腕挫伤",
@@ -959,8 +959,40 @@
         },
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee/ Injury Recovery",
+              "player_zh": "切特·霍姆格伦",
+              "reason_zh": "右侧膝盖/ 伤势恢复",
+              "important": true
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "托马斯·索伯",
+              "reason_zh": "右侧膝盖手术"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "卡森·华莱士",
+              "reason_zh": "左侧肩部手术",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery",
+              "player_zh": "杰伦·威廉姆斯",
+              "reason_zh": "左侧脚踝手术",
+              "important": true
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         }
       ]
@@ -1255,5 +1287,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T23:25:48+00:00"
+  "website_updated_at": "2026-12-12T23:40:47+00:00"
 }

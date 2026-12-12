@@ -399,6 +399,26 @@
     "important": true,
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
+  "OKC:cason wallace": {
+    "important": true,
+    "checked_at": "2026-12-12T23:40:45.054721+00:00",
+    "web_searched": false
+  },
+  "OKC:chet holmgren": {
+    "important": true,
+    "checked_at": "2026-12-12T23:40:45.054721+00:00",
+    "web_searched": false
+  },
+  "OKC:jalen williams": {
+    "important": true,
+    "checked_at": "2026-12-12T23:40:45.054721+00:00",
+    "web_searched": false
+  },
+  "OKC:thomas sorber": {
+    "important": null,
+    "checked_at": "2026-12-12T23:40:45.054721+00:00",
+    "web_searched": true
+  },
   "ORL:alex morales": {
     "important": false,
     "checked_at": "2026-12-12T01:19:47.357831+00:00",
