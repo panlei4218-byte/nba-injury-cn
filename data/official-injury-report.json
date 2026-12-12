@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_00PM.pdf",
+  "reported_at": "2026-12-12T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -906,8 +906,55 @@
       "teams": [
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "杰登·布拉德利",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "特雷斯·杰克逊-戴维斯",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management",
+              "player_zh": "科怀·伦纳德",
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Kevin McCullar Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小凯文·麦卡勒",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Collin Murray-Boyles",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Shin / Tibia Contusion",
+              "player_zh": "科林·默里-博伊尔斯",
+              "reason_zh": "伤病/疾病 - 左小腿/胫骨挫伤",
+              "important": true
+            },
+            {
+              "player_en": "Malachi Smith",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "马拉基·史密斯",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         },
         {
@@ -1119,5 +1166,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T22:14:47+00:00"
+  "website_updated_at": "2026-12-12T22:33:50+00:00"
 }
