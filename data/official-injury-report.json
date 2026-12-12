@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T20:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_30PM.pdf",
+  "reported_at": "2026-12-11T20:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -423,7 +423,8 @@
               "status_en": "Out",
               "reason_en": "Not With Team",
               "player_zh": "克里斯塔普斯·波尔津吉斯",
-              "reason_zh": "未随队"
+              "reason_zh": "未随队",
+              "important": false
             }
           ],
           "name_zh": "金州勇士"
@@ -437,21 +438,24 @@
               "status_en": "Out",
               "reason_en": "G League - On Assignment",
               "player_zh": "哈利法·迪奥普",
-              "reason_zh": "下放发展联盟"
+              "reason_zh": "下放发展联盟",
+              "important": false
             },
             {
               "player_en": "Craig Porter Jr.",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "小克雷格·波特",
-              "reason_zh": "生病"
+              "reason_zh": "生病",
+              "important": false
             },
             {
               "player_en": "Meleek Thomas",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "梅利克·托马斯",
-              "reason_zh": "生病"
+              "reason_zh": "生病",
+              "important": true
             },
             {
               "player_en": "Nae'Qwan Tomlin",
@@ -465,7 +469,8 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "小欧内斯特·乌德",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             }
           ],
           "name_zh": "克利夫兰骑士"
@@ -820,5 +825,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T01:38:31+00:00"
+  "website_updated_at": "2026-12-12T01:52:23+00:00"
 }

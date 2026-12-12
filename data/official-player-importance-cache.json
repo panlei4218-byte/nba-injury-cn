@@ -65,24 +65,29 @@
     "web_searched": true
   },
   "CLE:craig porter jr": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:52:21.466550+00:00",
+    "web_searched": true
   },
   "CLE:ernest udeh jr": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:52:21.466550+00:00",
+    "web_searched": true
   },
   "CLE:khalifa diop": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:52:21.466550+00:00",
+    "web_searched": true
   },
   "CLE:meleek thomas": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T01:52:21.466550+00:00",
+    "web_searched": true
   },
   "CLE:naeqwan tomlin": {
     "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-12T01:52:21.466550+00:00",
+    "web_searched": true
   },
   "DEN:bryce hopkins": {
     "important": null,
@@ -119,8 +124,9 @@
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "GSW:kristaps porzingis": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:52:21.466550+00:00",
+    "web_searched": true
   },
   "GSW:moses moody": {
     "important": true,
