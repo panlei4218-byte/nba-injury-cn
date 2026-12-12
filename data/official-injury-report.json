@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_45PM.pdf",
+  "reported_at": "2026-12-11T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -253,14 +253,16 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Hip Impingement",
               "player_zh": "特里斯坦·武克切维奇",
-              "reason_zh": "左侧髋部撞击"
+              "reason_zh": "左侧髋部撞击",
+              "important": false
             },
             {
               "player_en": "Jamir Watkins",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left ACL Repair / Surgery",
               "player_zh": "贾米尔·沃特金斯",
-              "reason_zh": "左侧前交叉韧带修复手术"
+              "reason_zh": "左侧前交叉韧带修复手术",
+              "important": false
             }
           ],
           "name_zh": "华盛顿奇才"
@@ -289,7 +291,8 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "科林·卡斯尔顿",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Jonathan Isaac",
@@ -304,7 +307,8 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Thumb Sprain",
               "player_zh": "亚历克斯·莫拉莱斯",
-              "reason_zh": "左侧拇指扭伤"
+              "reason_zh": "左侧拇指扭伤",
+              "important": false
             },
             {
               "player_en": "Izaiyah Nelson",
@@ -318,7 +322,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Partially torn hamstring",
               "player_zh": "诺亚·彭达",
-              "reason_zh": "右侧腘绳肌部分撕裂"
+              "reason_zh": "右侧腘绳肌部分撕裂",
+              "important": false
             }
           ],
           "name_zh": "奥兰多魔术"
@@ -709,8 +714,58 @@
       "teams": [
         {
           "name_en": "Atlanta Hawks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Rafael Castro",
+              "status_en": "Doubtful",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "拉斐尔·卡斯特罗",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Luguentz Dort",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder AC joint sprain",
+              "player_zh": "吕冈茨·多尔特",
+              "reason_zh": "伤病/疾病 - 左肩肩锁关节扭伤"
+            },
+            {
+              "player_en": "Mouhamed Gueye",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Foot Fracture",
+              "player_zh": "穆罕默德·盖耶",
+              "reason_zh": "左侧脚部骨折"
+            },
+            {
+              "player_en": "CJ McCollum",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "CJ·麦科勒姆",
+              "reason_zh": "左侧小腿拉伤"
+            },
+            {
+              "player_en": "Asa Newell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Great toe surgery",
+              "player_zh": "阿萨·纽厄尔",
+              "reason_zh": "左侧大脚趾手术"
+            },
+            {
+              "player_en": "Henri Veesaar",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
+              "player_zh": "亨利·维萨尔",
+              "reason_zh": "右侧前交叉韧带修复手术"
+            },
+            {
+              "player_en": "Jalen Wilson",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "杰伦·威尔逊",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "亚特兰大老鹰"
         },
         {
@@ -723,5 +778,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T01:08:50+00:00"
+  "website_updated_at": "2026-12-12T01:19:49+00:00"
 }

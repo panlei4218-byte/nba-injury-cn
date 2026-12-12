@@ -1,4 +1,39 @@
 {
+  "ATL:asa newell": {
+    "important": null,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": false
+  },
+  "ATL:cj mccollum": {
+    "important": null,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": false
+  },
+  "ATL:henri veesaar": {
+    "important": null,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": false
+  },
+  "ATL:jalen wilson": {
+    "important": null,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": false
+  },
+  "ATL:luguentz dort": {
+    "important": null,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": false
+  },
+  "ATL:mouhamed gueye": {
+    "important": null,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": false
+  },
+  "ATL:rafael castro": {
+    "important": null,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": false
+  },
   "CHA:hannes steinbach": {
     "important": false,
     "checked_at": "2026-12-12T01:08:48.716424+00:00",
@@ -189,24 +224,28 @@
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "ORL:alex morales": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": true
   },
   "ORL:colin castleton": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": true
   },
   "ORL:izaiyah nelson": {
     "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": true
   },
   "ORL:jonathan isaac": {
     "important": true,
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "ORL:noah penda": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": true
   },
   "ORL:paolo banchero": {
     "important": true,
@@ -293,8 +332,9 @@
     "checked_at": "2026-12-12T00:12:33.219719+00:00"
   },
   "WAS:jamir watkins": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": true
   },
   "WAS:justin champagnie": {
     "important": false,
@@ -302,7 +342,8 @@
     "web_searched": true
   },
   "WAS:tristan vukcevic": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:19:47.357831+00:00",
+    "web_searched": true
   }
 }
