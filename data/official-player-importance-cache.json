@@ -34,6 +34,46 @@
     "checked_at": "2026-12-12T02:59:04.284195+00:00",
     "web_searched": true
   },
+  "BKN:ben saraf": {
+    "important": false,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": true
+  },
+  "BKN:drake powell": {
+    "important": false,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": true
+  },
+  "BKN:grant nelson": {
+    "important": false,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": true
+  },
+  "BKN:jordan poole": {
+    "important": true,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": true
+  },
+  "BKN:joshua jefferson": {
+    "important": false,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": true
+  },
+  "BKN:moritz wagner": {
+    "important": null,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": false
+  },
+  "BKN:nolan traore": {
+    "important": null,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": false
+  },
+  "BKN:trey murphy iii": {
+    "important": true,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": true
+  },
   "BOS:neemias queta": {
     "important": true,
     "checked_at": "2026-12-12T21:31:15.269430+00:00",
@@ -143,6 +183,36 @@
     "important": false,
     "checked_at": "2026-12-12T02:44:03.504638+00:00",
     "web_searched": true
+  },
+  "DET:cade cunningham": {
+    "important": true,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": false
+  },
+  "DET:jalen duren": {
+    "important": true,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": false
+  },
+  "DET:javonte green": {
+    "important": false,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": false
+  },
+  "DET:paul reed": {
+    "important": false,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": false
+  },
+  "DET:taurean prince": {
+    "important": false,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": false
+  },
+  "DET:ugonna onyenso": {
+    "important": null,
+    "checked_at": "2026-12-12T21:59:20.714864+00:00",
+    "web_searched": false
   },
   "GSW:charles bassey": {
     "important": true,
