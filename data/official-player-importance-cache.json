@@ -303,14 +303,14 @@
     "web_searched": true
   },
   "POR:damian lillard": {
-    "important": null,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": false
+    "important": true,
+    "checked_at": "2026-12-12T03:29:10.331417+00:00",
+    "web_searched": true
   },
   "POR:hansen yang": {
-    "important": null,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": false
+    "important": false,
+    "checked_at": "2026-12-12T03:29:10.331417+00:00",
+    "web_searched": true
   },
   "POR:jrue holiday": {
     "important": true,
@@ -318,14 +318,14 @@
     "web_searched": true
   },
   "POR:shaedon sharpe": {
-    "important": null,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": false
+    "important": false,
+    "checked_at": "2026-12-12T03:29:10.331417+00:00",
+    "web_searched": true
   },
   "POR:vit krejci": {
-    "important": null,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": false
+    "important": false,
+    "checked_at": "2026-12-12T03:29:10.331417+00:00",
+    "web_searched": true
   },
   "SAS:dylan harper": {
     "important": true,

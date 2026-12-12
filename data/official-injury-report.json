@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T21:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_09_45PM.pdf",
+  "reported_at": "2026-12-11T22:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_10_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -817,28 +817,32 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Fracture",
               "player_zh": "维特·克雷伊奇",
-              "reason_zh": "左侧脚踝骨折"
+              "reason_zh": "左侧脚踝骨折",
+              "important": false
             },
             {
               "player_en": "Damian Lillard",
               "status_en": "Doubtful",
               "reason_en": "Injury/Illness - Right Calf Injury Management",
               "player_zh": "达米安·利拉德",
-              "reason_zh": "右侧小腿伤势管理"
+              "reason_zh": "右侧小腿伤势管理",
+              "important": true
             },
             {
               "player_en": "Shaedon Sharpe",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Meniscus Surgery",
               "player_zh": "谢登·夏普",
-              "reason_zh": "右侧半月板手术"
+              "reason_zh": "右侧半月板手术",
+              "important": false
             },
             {
               "player_en": "Hansen Yang",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "杨瀚森",
-              "reason_zh": "左侧脚踝扭伤"
+              "reason_zh": "左侧脚踝扭伤",
+              "important": false
             }
           ],
           "name_zh": "波特兰开拓者"
@@ -847,5 +851,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T03:20:29+00:00"
+  "website_updated_at": "2026-12-12T03:29:12+00:00"
 }
