@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_45PM.pdf",
-  "requested_at": "2026-12-11T23:49:24.028857+00:00",
+  "reported_at": "2026-12-11T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_00PM.pdf",
+  "requested_at": "2026-12-12T00:09:19.361190+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -400,8 +400,39 @@
       "teams": [
         {
           "name_en": "Minnesota Timberwolves",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "LaMelo Ball",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Joan Beringer",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Soreness"
+            },
+            {
+              "player_en": "Jaylen Clark",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Donte DiVincenzo",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
+            },
+            {
+              "player_en": "Anthony Edwards",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy"
+            },
+            {
+              "player_en": "Rocco Zikarsky",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "明尼苏达森林狼"
         },
         {
@@ -419,14 +450,71 @@
       "teams": [
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bryce Hopkins",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Spencer Jones",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Thumb Sprain"
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "丹佛掘金"
         },
         {
           "name_en": "Utah Jazz",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jonas Aidoo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kobe Bufkin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Josh Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Harrison Ingram",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Jaren Jackson Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right MCL Tear"
+            },
+            {
+              "player_en": "Svi Mykhailiuk",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Jusuf Nurkic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            }
+          ],
           "name_zh": "犹他爵士"
         }
       ]
