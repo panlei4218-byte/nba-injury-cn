@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T15:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_00PM.pdf",
-  "requested_at": "2026-12-12T20:24:01.455417+00:00",
+  "reported_at": "2026-12-12T15:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_15PM.pdf",
+  "requested_at": "2026-12-12T20:36:53.975828+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -531,7 +531,7 @@
             },
             {
               "player_en": "Jalen Wilson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
             }
           ],
@@ -635,7 +635,7 @@
       "teams": [
         {
           "name_en": "Houston Rockets",
-          "state": "pending",
+          "state": "not_listed",
           "players": [],
           "name_zh": "休斯顿火箭"
         },
