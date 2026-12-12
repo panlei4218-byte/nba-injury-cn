@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_30PM.pdf",
-  "requested_at": "2026-12-12T22:40:32.185947+00:00",
+  "reported_at": "2026-12-12T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_45PM.pdf",
+  "requested_at": "2026-12-12T22:55:33.374962+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -214,7 +214,7 @@
             {
               "player_en": "Dean Wade",
               "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Hamstring Injury Management; Illness"
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management"
             }
           ],
           "name_zh": "费城76人"
