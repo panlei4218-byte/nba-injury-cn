@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_00PM.pdf",
-  "requested_at": "2026-12-12T22:13:36.762736+00:00",
+  "reported_at": "2026-12-12T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_15PM.pdf",
+  "requested_at": "2026-12-12T22:25:51.684864+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -649,8 +649,39 @@
       "teams": [
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Kevin McCullar Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Collin Murray-Boyles",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Shin / Tibia Contusion"
+            },
+            {
+              "player_en": "Malachi Smith",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         },
         {
