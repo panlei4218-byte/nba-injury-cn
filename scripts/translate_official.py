@@ -1,11 +1,11 @@
-"""Fill missing Chinese player names and injury reasons for the official report."""
+"""Translate the official injury report and attach cached AI player decisions."""
 from __future__ import annotations
 
 import json
 import os
 import re
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -14,6 +14,9 @@ DATA = ROOT / "data"
 RAW = DATA / "official-injury-report.raw.json"
 PUBLISHED = DATA / "official-injury-report.json"
 CACHE = DATA / "official-translation-cache.json"
+IMPORTANCE_CACHE = DATA / "official-player-importance-cache.json"
+IMPORTANCE_TTL = timedelta(days=7)
+TEAM_ALIASES = {"BRK": "BKN", "PHO": "PHX", "NOL": "NOP", "UTH": "UTA"}
 COMMON_NAMES = {"hansen yang": "杨瀚森", "pj washington": "PJ·华盛顿", "goga bitadze": "戈加·比塔泽"}
 GLOSSARY = json.loads(Path(__file__).with_name("official-glossary.json").read_text(encoding="utf-8"))
 TERMS = re.compile(r"(?<![a-z0-9])(?:" + "|".join(re.escape(x) for x in sorted(GLOSSARY, key=len, reverse=True)) + r")(?![a-z0-9])", re.I)
@@ -45,17 +48,98 @@ def request_batch(tasks, key):
         "reason 准确翻译成简体中文，保留左右侧、部位、手术、恢复和不确定性。"
         "只返回 JSON 对象，键是原始 id，值是对应中文译文。不得省略或添加条目。"
     )
+    result = request_json(tasks, key, instructions, timeout=90)
+    if not isinstance(result, dict):
+        return {}
+    return {k: v.strip() for k,v in result.items() if isinstance(v, str) and HAN.search(v) and len(v) <= 150}
+
+
+def request_json(tasks, key, instructions, *, timeout):
     packet = {"model": "deepseek-chat", "temperature": 0, "response_format": {"type": "json_object"},
               "messages": [{"role":"system","content": instructions},
                            {"role":"user","content": json.dumps(tasks, ensure_ascii=False)}]}
     req = Request("https://api.deepseek.com/chat/completions", data=json.dumps(packet).encode(),
                   headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
-    with urlopen(req, timeout=90) as response:
+    with urlopen(req, timeout=timeout) as response:
         content = json.load(response)["choices"][0]["message"]["content"]
-    result = json.loads(content)
-    if not isinstance(result, dict):
-        return {}
-    return {k: v.strip() for k,v in result.items() if isinstance(v, str) and HAN.search(v) and len(v) <= 150}
+    return json.loads(content)
+
+
+def importance_entry(cache, player_key):
+    item = cache.get(player_key)
+    if not isinstance(item, dict) or "important" not in item:
+        return None, None
+    value = item["important"]
+    if value is not None and type(value) is not bool:
+        return None, None
+    try:
+        checked = datetime.fromisoformat(item["checked_at"])
+    except (KeyError, ValueError, TypeError):
+        return None, None
+    return (value, checked) if checked.tzinfo is not None else (None, None)
+
+
+def apply_player_importance(report, cache, key, now):
+    players = []
+    pending = {}
+    seen = set()
+    for game in report["games"]:
+        teams = game["matchup"].upper().split("@")
+        if len(teams) != len(game["teams"]):
+            print(f"Player importance skipped: unexpected team order for {game['matchup']!r}")
+            continue
+        for raw_code, team in zip(teams, game["teams"]):
+            code = raw_code.strip()
+            code = TEAM_ALIASES.get(code, code)
+            for player in team["players"]:
+                normalized_name = name_key(player["player_en"])
+                if not code or not normalized_name:
+                    continue
+                player_key = f"{code}:{normalized_name}"
+                players.append((player, player_key))
+                if player_key in seen:
+                    continue
+                seen.add(player_key)
+                _, checked = importance_entry(cache, player_key)
+                if checked is None or not now - IMPORTANCE_TTL <= checked <= now:
+                    pending[player_key] = {
+                        "name": player["player_en"],
+                        "team": team["name_en"],
+                        "game_date": game["game_date"],
+                    }
+
+    accepted = 0
+    if pending and key:
+        instructions = (
+            "判断这些NBA球员对所列球队在比赛日期前后的重要性。输入每项含id、name、team、game_date。"
+            "只依据该球员在这支球队的实际角色；核心球员、主要得分点、组织或防守支柱、重要轮换，返回true。"
+            "边缘轮换返回false。如果不了解这支球队当时的角色，或只有过去效力球队的资料，返回null，勿猜测。"
+            "勿根据名气、是否在伤病报告内或该场能否出战得出结论。"
+            "只返回JSON对象，键是输入id，值严格为true、false或null。"
+        )
+        player_keys = list(pending)
+        tasks = [{"id": str(index), **pending[player_key]} for index, player_key in enumerate(player_keys)]
+        try:
+            result = request_json(tasks, key, instructions, timeout=30)
+            if not isinstance(result, dict):
+                raise ValueError("Expected a JSON object from DeepSeek")
+            for index, player_key in enumerate(player_keys):
+                identifier = str(index)
+                if identifier in result and (type(result[identifier]) is bool or result[identifier] is None):
+                    cache[player_key] = {"important": result[identifier], "checked_at": now.isoformat()}
+                    accepted += 1
+        except (ValueError, OSError, TypeError, KeyError, IndexError) as exc:
+            detail = f", HTTP {exc.code}" if hasattr(exc, "code") else ""
+            print(f"Player importance request failed ({type(exc).__name__}{detail}); using cached decisions")
+    elif pending:
+        print("Player importance request skipped: DeepSeek key unavailable")
+
+    for player, player_key in players:
+        value, _ = importance_entry(cache, player_key)
+        if value is not None:
+            player["important"] = value
+    print(f"Player importance: {len(seen) - len(pending)} cache hits, "
+          f"{len(pending)} candidates, {accepted} accepted, {len(pending) - accepted} deferred")
 
 def main():
     report = read(RAW, {})
@@ -97,6 +181,14 @@ def main():
         player["player_zh"] = names.get(nk) or cache.get(f"name:{nk}", "")
         player["reason_zh"] = glossary_reason(raw_reason) or cache.get(f"reason:{raw_reason}", "")
     report["translations_pending"] = sum(k not in cache for k in pending)
+    try:
+        importance_cache = read(IMPORTANCE_CACHE, {})
+        if not isinstance(importance_cache, dict):
+            raise ValueError("Expected an object")
+    except (OSError, ValueError) as exc:
+        print(f"Player importance cache unavailable ({type(exc).__name__}); rebuilding on successful responses")
+        importance_cache = {}
+    apply_player_importance(report, importance_cache, key, datetime.now(timezone.utc))
     previous = read(PUBLISHED, {})
     previous_update = previous.pop("website_updated_at", None)
     if previous_update and previous == report:
@@ -108,6 +200,8 @@ def main():
     save(PUBLISHED, report)
     if cache:
         save(CACHE, dict(sorted(cache.items())))
+    if importance_cache:
+        save(IMPORTANCE_CACHE, dict(sorted(importance_cache.items())))
     print(f"Prepared Chinese report: {len(players)} player rows, {report['translations_pending']} still pending")
 
 if __name__ == "__main__":

@@ -26,7 +26,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Translate uncached names and injury reasons
+      - name: Translate injury report and update AI player importance
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: python scripts/translate_official.py
@@ -37,6 +37,9 @@ jobs:
           git add -- data/official-injury-report.json
           if test -f data/official-translation-cache.json; then
             git add -- data/official-translation-cache.json
+          fi
+          if test -f data/official-player-importance-cache.json; then
+            git add -- data/official-player-importance-cache.json
           fi
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'data: publish Chinese NBA official injury report'
