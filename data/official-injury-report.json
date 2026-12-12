@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T22:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_10_30PM.pdf",
+  "reported_at": "2026-12-11T23:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_11_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -342,10 +342,10 @@
             },
             {
               "player_en": "Justin Edwards",
-              "status_en": "Questionable",
-              "reason_en": "G League - On Assignment",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "贾斯汀·爱德华兹",
-              "reason_zh": "下放发展联盟",
+              "reason_zh": "",
               "important": false
             },
             {
@@ -851,5 +851,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T03:59:04+00:00"
+  "website_updated_at": "2026-12-12T04:14:07+00:00"
 }
