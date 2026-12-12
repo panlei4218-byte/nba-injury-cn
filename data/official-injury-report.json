@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_45PM.pdf",
+  "reported_at": "2026-12-12T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -883,14 +883,16 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "诺兰·特拉奥雷",
-              "reason_zh": "右侧腘绳肌拉伤"
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
             },
             {
               "player_en": "Moritz Wagner",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Injury Management",
               "player_zh": "莫里茨·瓦格纳",
-              "reason_zh": "左侧膝盖伤势管理"
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": true
             }
           ],
           "name_zh": "布鲁克林篮网"
@@ -954,7 +956,8 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "乌戈纳·奥涅恩索",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Taurean Prince",
@@ -977,8 +980,41 @@
         },
         {
           "name_en": "Indiana Pacers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Johnny Furphy",
+              "status_en": "Out",
+              "reason_en": "Return to Competition Reconditioning",
+              "player_zh": "约翰尼·弗菲",
+              "reason_zh": "复出前恢复训练",
+              "important": false
+            },
+            {
+              "player_en": "Tyrese Haliburton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Calf Tightness / Soreness",
+              "player_zh": "泰瑞斯·哈利伯顿",
+              "reason_zh": "右侧小腿紧绷 / 酸痛",
+              "important": true
+            },
+            {
+              "player_en": "Quenton Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)",
+              "player_zh": "昆顿·杰克逊",
+              "reason_zh": "左侧第五跖骨骨折（琼斯骨折）",
+              "important": true
+            },
+            {
+              "player_en": "Ben Sheppard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Meniscus Surgery",
+              "player_zh": "本·谢泼德",
+              "reason_zh": "左侧半月板手术",
+              "important": false
+            }
+          ],
           "name_zh": "印第安纳步行者"
         }
       ]
@@ -1083,5 +1119,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T21:59:23+00:00"
+  "website_updated_at": "2026-12-12T22:14:47+00:00"
 }

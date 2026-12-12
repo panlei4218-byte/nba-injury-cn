@@ -60,14 +60,14 @@
     "web_searched": true
   },
   "BKN:moritz wagner": {
-    "important": null,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": false
+    "important": true,
+    "checked_at": "2026-12-12T22:14:45.366611+00:00",
+    "web_searched": true
   },
   "BKN:nolan traore": {
-    "important": null,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": false
+    "important": true,
+    "checked_at": "2026-12-12T22:14:45.366611+00:00",
+    "web_searched": true
   },
   "BKN:trey murphy iii": {
     "important": true,
@@ -210,9 +210,9 @@
     "web_searched": false
   },
   "DET:ugonna onyenso": {
-    "important": null,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": false
+    "important": false,
+    "checked_at": "2026-12-12T22:14:45.366611+00:00",
+    "web_searched": true
   },
   "GSW:charles bassey": {
     "important": true,
@@ -240,6 +240,26 @@
   "GSW:moses moody": {
     "important": true,
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "IND:ben sheppard": {
+    "important": false,
+    "checked_at": "2026-12-12T22:14:45.366611+00:00",
+    "web_searched": true
+  },
+  "IND:johnny furphy": {
+    "important": false,
+    "checked_at": "2026-12-12T22:14:45.366611+00:00",
+    "web_searched": true
+  },
+  "IND:quenton jackson": {
+    "important": true,
+    "checked_at": "2026-12-12T22:14:45.366611+00:00",
+    "web_searched": true
+  },
+  "IND:tyrese haliburton": {
+    "important": true,
+    "checked_at": "2026-12-12T22:14:45.366611+00:00",
+    "web_searched": false
   },
   "MEM:cameron boozer": {
     "important": true,
