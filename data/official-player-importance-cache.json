@@ -261,6 +261,31 @@
     "checked_at": "2026-12-12T22:14:45.366611+00:00",
     "web_searched": false
   },
+  "LAC:bradley beal": {
+    "important": true,
+    "checked_at": "2026-12-12T23:25:45.894594+00:00",
+    "web_searched": false
+  },
+  "LAC:cam christie": {
+    "important": false,
+    "checked_at": "2026-12-12T23:25:45.894594+00:00",
+    "web_searched": true
+  },
+  "LAC:jordan miller": {
+    "important": false,
+    "checked_at": "2026-12-12T23:25:45.894594+00:00",
+    "web_searched": true
+  },
+  "LAC:nick martinelli": {
+    "important": false,
+    "checked_at": "2026-12-12T23:25:45.894594+00:00",
+    "web_searched": true
+  },
+  "LAC:yanic konan niederhauser": {
+    "important": false,
+    "checked_at": "2026-12-12T23:25:45.894594+00:00",
+    "web_searched": true
+  },
   "MEM:cameron boozer": {
     "important": true,
     "checked_at": "2026-12-12T00:57:01.952084+00:00",
@@ -456,6 +481,11 @@
     "important": false,
     "checked_at": "2026-12-12T03:29:10.331417+00:00",
     "web_searched": true
+  },
+  "SAS:deaaron fox": {
+    "important": true,
+    "checked_at": "2026-12-12T23:25:45.894594+00:00",
+    "web_searched": false
   },
   "SAS:dylan harper": {
     "important": true,

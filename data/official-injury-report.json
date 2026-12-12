@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_00PM.pdf",
+  "reported_at": "2026-12-12T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -1133,14 +1133,103 @@
       "teams": [
         {
           "name_en": "LA Clippers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Bradley Beal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management",
+              "player_zh": "布拉德利·比尔",
+              "reason_zh": "右侧膝盖伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Cam Christie",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·克里斯蒂",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Nick Martinelli",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "尼克·马丁内利",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Jordan Miller",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Rotator Cuff Surgery",
+              "player_zh": "乔丹·米勒",
+              "reason_zh": "左侧肩袖手术",
+              "important": false
+            },
+            {
+              "player_en": "Yanic Konan Niederhauser",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "亚尼克·科南·尼德豪泽",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            }
+          ],
           "name_zh": "洛杉矶快船"
         },
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Soreness",
+              "player_zh": "达龙·福克斯",
+              "reason_zh": "右侧腘绳肌酸痛",
+              "important": true
+            },
+            {
+              "player_en": "Dylan Harper",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Soreness",
+              "player_zh": "迪伦·哈珀",
+              "reason_zh": "右侧脚踝酸痛",
+              "important": true
+            },
+            {
+              "player_en": "Tobias Harris",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "托拜厄斯·哈里斯",
+              "reason_zh": "左侧小腿拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "凯尔登·约翰逊",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "杰登·昆坦斯",
+              "reason_zh": "右侧膝盖手术"
+            },
+            {
+              "player_en": "Victor Wembanyama",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Hip Contusion",
+              "player_zh": "维克托·文班亚马",
+              "reason_zh": "左侧髋部挫伤",
+              "important": true
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         }
       ]
@@ -1166,5 +1255,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T23:12:40+00:00"
+  "website_updated_at": "2026-12-12T23:25:48+00:00"
 }
