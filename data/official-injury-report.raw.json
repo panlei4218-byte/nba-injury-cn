@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T15:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_15PM.pdf",
-  "requested_at": "2026-12-12T20:36:53.975828+00:00",
+  "reported_at": "2026-12-12T15:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_30PM.pdf",
+  "requested_at": "2026-12-12T20:46:30.418102+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -641,8 +641,34 @@
         },
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Leonard Miller",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Norman Powell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Injury Management"
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture"
+            }
+          ],
           "name_zh": "芝加哥公牛"
         }
       ]
