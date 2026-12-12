@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_45PM.pdf",
-  "requested_at": "2026-12-12T01:08:38.239548+00:00",
+  "reported_at": "2026-12-11T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_00PM.pdf",
+  "requested_at": "2026-12-12T01:19:27.574813+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -537,8 +537,44 @@
       "teams": [
         {
           "name_en": "Atlanta Hawks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Rafael Castro",
+              "status_en": "Doubtful",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Luguentz Dort",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder AC joint sprain"
+            },
+            {
+              "player_en": "Mouhamed Gueye",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Foot Fracture"
+            },
+            {
+              "player_en": "CJ McCollum",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Asa Newell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Great toe surgery"
+            },
+            {
+              "player_en": "Henri Veesaar",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
+            },
+            {
+              "player_en": "Jalen Wilson",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "亚特兰大老鹰"
         },
         {
