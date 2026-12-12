@@ -125,11 +125,13 @@
   },
   "MIL:kam jones": {
     "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-12T00:50:59.665252+00:00",
+    "web_searched": true
   },
   "MIL:kasparas jakucionis": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T00:50:59.665252+00:00",
+    "web_searched": true
   },
   "MIL:kyle kuzma": {
     "important": true,
@@ -224,24 +226,28 @@
     "checked_at": "2026-12-12T00:34:35.930585+00:00"
   },
   "SAS:dylan harper": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T00:50:59.665252+00:00",
+    "web_searched": true
   },
   "SAS:jayden quaintance": {
     "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-12T00:50:59.665252+00:00",
+    "web_searched": true
   },
   "SAS:keldon johnson": {
     "important": true,
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "SAS:luke kornet": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T00:50:59.665252+00:00",
+    "web_searched": true
   },
   "SAS:tobias harris": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T00:50:59.665252+00:00",
+    "web_searched": true
   },
   "SAS:victor wembanyama": {
     "important": true,

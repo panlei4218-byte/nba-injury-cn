@@ -16,14 +16,16 @@
               "status_en": "Available",
               "reason_en": "-",
               "player_zh": "迪伦·哈珀",
-              "reason_zh": ""
+              "reason_zh": "",
+              "important": true
             },
             {
               "player_en": "Tobias Harris",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Calf Strain",
               "player_zh": "托拜厄斯·哈里斯",
-              "reason_zh": "左侧小腿拉伤"
+              "reason_zh": "左侧小腿拉伤",
+              "important": false
             },
             {
               "player_en": "Keldon Johnson",
@@ -38,7 +40,8 @@
               "status_en": "Out",
               "reason_en": "Personal Reasons",
               "player_zh": "卢克·科内特",
-              "reason_zh": "个人原因"
+              "reason_zh": "个人原因",
+              "important": false
             },
             {
               "player_en": "Jayden Quaintance",
@@ -80,7 +83,8 @@
               "status_en": "Out",
               "reason_en": "G League - On Assignment",
               "player_zh": "卡斯帕拉斯·雅库乔尼斯",
-              "reason_zh": "下放发展联盟"
+              "reason_zh": "下放发展联盟",
+              "important": true
             },
             {
               "player_en": "Kam Jones",
@@ -708,5 +712,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T00:34:36+00:00"
+  "website_updated_at": "2026-12-12T00:51:01+00:00"
 }
