@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T15:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_45PM.pdf",
-  "requested_at": "2026-12-12T21:01:04.712431+00:00",
+  "reported_at": "2026-12-12T16:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_00PM.pdf",
+  "requested_at": "2026-12-12T21:16:04.890126+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -34,7 +34,7 @@
             },
             {
               "player_en": "Gary Trent Jr.",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Adductor soreness"
             },
             {
