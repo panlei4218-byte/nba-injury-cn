@@ -1,0 +1,214 @@
+{
+  "CHA:hannes steinbach": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CHA:kon knueppel": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CHA:kylan boswell": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CHA:liam mcneeley": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CHA:michael ajayi": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CHA:pj hall": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CLE:craig porter jr": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CLE:ernest udeh jr": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CLE:khalifa diop": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CLE:meleek thomas": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "CLE:naeqwan tomlin": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "GSW:charles bassey": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "GSW:deanthony melton": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "GSW:draymond green": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "GSW:jimmy butler iii": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "GSW:kristaps porzingis": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "GSW:moses moody": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MEM:cameron boozer": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MEM:gg jackson": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MEM:karim lopez": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MEM:richie saunders": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MEM:ty jerome": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIA:giannis antetokounmpo": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIA:klay thompson": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIA:pelle larsson": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIL:bogoljub markovic": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIL:gary trent jr": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIL:kam jones": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIL:kasparas jakucionis": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIL:kyle kuzma": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "MIL:myles turner": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "NYK:jordan clarkson": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "NYK:miles mcbride": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "NYK:og anunoby": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "ORL:alex morales": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "ORL:colin castleton": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "ORL:izaiyah nelson": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "ORL:jonathan isaac": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "ORL:noah penda": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "ORL:paolo banchero": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "PHI:ariel hukporti": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "PHI:dean wade": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "PHI:jaylen brown": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "PHI:justin edwards": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "SAS:dylan harper": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "SAS:jayden quaintance": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "SAS:keldon johnson": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "SAS:luke kornet": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "SAS:tobias harris": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "SAS:victor wembanyama": {
+    "important": true,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "WAS:jamir watkins": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "WAS:justin champagnie": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  },
+  "WAS:tristan vukcevic": {
+    "important": null,
+    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+  }
+}

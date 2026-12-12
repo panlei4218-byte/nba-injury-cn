@@ -30,7 +30,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "凯尔登·约翰逊",
-              "reason_zh": "右侧腘绳肌拉伤"
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
             },
             {
               "player_en": "Luke Kornet",
@@ -51,7 +52,8 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Knee Contusion",
               "player_zh": "维克托·文班亚马",
-              "reason_zh": "左侧膝盖挫伤"
+              "reason_zh": "左侧膝盖挫伤",
+              "important": true
             }
           ],
           "name_zh": "圣安东尼奥马刺"
@@ -92,7 +94,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Adductor soreness",
               "player_zh": "凯尔·库兹马",
-              "reason_zh": "右侧内收肌酸痛"
+              "reason_zh": "右侧内收肌酸痛",
+              "important": true
             },
             {
               "player_en": "Bogoljub Markovic",
@@ -106,14 +109,16 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Adductor soreness",
               "player_zh": "小加里·特伦特",
-              "reason_zh": "左侧内收肌酸痛"
+              "reason_zh": "左侧内收肌酸痛",
+              "important": true
             },
             {
               "player_en": "Myles Turner",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right MCL Sprain",
               "player_zh": "迈尔斯·特纳",
-              "reason_zh": "右侧内侧副韧带扭伤"
+              "reason_zh": "右侧内侧副韧带扭伤",
+              "important": true
             }
           ],
           "name_zh": "密尔沃基雄鹿"
@@ -134,7 +139,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture",
               "player_zh": "GG·杰克逊",
-              "reason_zh": "伤病/疾病 - 左侧第五跖骨骨折"
+              "reason_zh": "伤病/疾病 - 左侧第五跖骨骨折",
+              "important": true
             },
             {
               "player_en": "Ty Jerome",
@@ -260,7 +266,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right High Ankle Sprain",
               "player_zh": "保罗·班凯罗",
-              "reason_zh": "右侧高位踝关节扭伤"
+              "reason_zh": "右侧高位踝关节扭伤",
+              "important": true
             },
             {
               "player_en": "Colin Castleton",
@@ -274,7 +281,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Injury Management",
               "player_zh": "乔纳森·艾萨克",
-              "reason_zh": "左侧膝盖伤势管理"
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": true
             },
             {
               "player_en": "Alex Morales",
@@ -358,14 +366,16 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
               "player_zh": "吉米·巴特勒",
-              "reason_zh": "右侧前交叉韧带修复手术"
+              "reason_zh": "右侧前交叉韧带修复手术",
+              "important": true
             },
             {
               "player_en": "Draymond Green",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Right Neck Stiffness / Soreness",
               "player_zh": "德雷蒙德·格林",
-              "reason_zh": "伤病/疾病 - 右侧颈部僵硬/酸痛"
+              "reason_zh": "伤病/疾病 - 右侧颈部僵硬/酸痛",
+              "important": true
             },
             {
               "player_en": "De'Anthony Melton",
@@ -379,7 +389,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
               "player_zh": "摩西·穆迪",
-              "reason_zh": "左侧髌腱修复 / 手术"
+              "reason_zh": "左侧髌腱修复 / 手术",
+              "important": true
             },
             {
               "player_en": "Kristaps Porzingis",
@@ -449,21 +460,24 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "OG·阿努诺比",
-              "reason_zh": "右侧腘绳肌拉伤"
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
             },
             {
               "player_en": "Jordan Clarkson",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Plantar Fasciitis",
               "player_zh": "乔丹·克拉克森",
-              "reason_zh": "右侧足底筋膜炎"
+              "reason_zh": "右侧足底筋膜炎",
+              "important": true
             },
             {
               "player_en": "Miles McBride",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Athletic Pubalgia",
               "player_zh": "迈尔斯·麦克布莱德",
-              "reason_zh": "伤病/疾病 - 左侧运动性耻骨痛"
+              "reason_zh": "伤病/疾病 - 左侧运动性耻骨痛",
+              "important": true
             }
           ],
           "name_zh": "纽约尼克斯"
@@ -557,5 +571,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-11T23:49:33+00:00"
+  "website_updated_at": "2026-12-12T00:07:48+00:00"
 }
