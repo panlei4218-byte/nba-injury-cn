@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_00PM.pdf",
+  "reported_at": "2026-12-12T16:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -805,8 +805,25 @@
       "teams": [
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Paul George",
+              "status_en": "Questionable",
+              "reason_en": "Rest",
+              "player_zh": "保罗·乔治",
+              "reason_zh": "轮休",
+              "important": false
+            },
+            {
+              "player_en": "Neemias Queta",
+              "status_en": "Questionable",
+              "reason_en": "Rest",
+              "player_zh": "内米亚斯·奎塔",
+              "reason_zh": "轮休",
+              "important": true
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         },
         {
@@ -955,5 +972,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T21:16:15+00:00"
+  "website_updated_at": "2026-12-12T21:31:17+00:00"
 }
