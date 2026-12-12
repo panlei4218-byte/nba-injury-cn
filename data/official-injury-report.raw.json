@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_45PM.pdf",
-  "requested_at": "2026-12-12T21:59:09.415450+00:00",
+  "reported_at": "2026-12-12T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_00PM.pdf",
+  "requested_at": "2026-12-12T22:13:36.762736+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -705,8 +705,29 @@
         },
         {
           "name_en": "Indiana Pacers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Johnny Furphy",
+              "status_en": "Out",
+              "reason_en": "Return to Competition Reconditioning"
+            },
+            {
+              "player_en": "Tyrese Haliburton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Calf Tightness / Soreness"
+            },
+            {
+              "player_en": "Quenton Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)"
+            },
+            {
+              "player_en": "Ben Sheppard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Meniscus Surgery"
+            }
+          ],
           "name_zh": "印第安纳步行者"
         }
       ]
