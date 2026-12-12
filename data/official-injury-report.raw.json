@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T12:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_15PM.pdf",
-  "requested_at": "2026-12-12T17:31:23.983732+00:00",
+  "reported_at": "2026-12-12T12:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf",
+  "requested_at": "2026-12-12T17:50:10.927356+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -242,12 +242,12 @@
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Right Neck Stiffness / Soreness"
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Shoulder Impingement"
             },
             {
               "player_en": "De'Anthony Melton",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Right Low Back Tightness"
             },
             {
