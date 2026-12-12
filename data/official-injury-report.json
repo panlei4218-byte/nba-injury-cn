@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T19:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_30PM.pdf",
+  "reported_at": "2026-12-11T19:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -198,35 +198,40 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "凯兰·博斯韦尔",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "PJ Hall",
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "PJ·霍尔",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Kon Knueppel",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Hamstring Strain",
               "player_zh": "康·克努佩尔",
-              "reason_zh": "左侧腘绳肌拉伤"
+              "reason_zh": "左侧腘绳肌拉伤",
+              "important": true
             },
             {
               "player_en": "Liam McNeeley",
               "status_en": "Out",
               "reason_en": "G League - On Assignment",
               "player_zh": "利亚姆·麦克尼利",
-              "reason_zh": "下放发展联盟"
+              "reason_zh": "下放发展联盟",
+              "important": false
             },
             {
               "player_en": "Hannes Steinbach",
               "status_en": "Out",
               "reason_en": "G League - On Assignment",
               "player_zh": "汉内斯·施泰因巴赫",
-              "reason_zh": "下放发展联盟"
+              "reason_zh": "下放发展联盟",
+              "important": false
             }
           ],
           "name_zh": "夏洛特黄蜂"
@@ -240,7 +245,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Foot Surgery",
               "player_zh": "贾斯汀·尚帕尼",
-              "reason_zh": "右侧脚部手术"
+              "reason_zh": "右侧脚部手术",
+              "important": false
             },
             {
               "player_en": "Tristan Vukcevic",
@@ -717,5 +723,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T00:57:03+00:00"
+  "website_updated_at": "2026-12-12T01:08:50+00:00"
 }

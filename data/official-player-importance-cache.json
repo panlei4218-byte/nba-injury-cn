@@ -1,19 +1,23 @@
 {
   "CHA:hannes steinbach": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:08:48.716424+00:00",
+    "web_searched": true
   },
   "CHA:kon knueppel": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T01:08:48.716424+00:00",
+    "web_searched": true
   },
   "CHA:kylan boswell": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:08:48.716424+00:00",
+    "web_searched": true
   },
   "CHA:liam mcneeley": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:08:48.716424+00:00",
+    "web_searched": true
   },
   "CHA:michael ajayi": {
     "important": false,
@@ -21,8 +25,9 @@
     "web_searched": true
   },
   "CHA:pj hall": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:08:48.716424+00:00",
+    "web_searched": true
   },
   "CLE:craig porter jr": {
     "important": null,
@@ -292,8 +297,9 @@
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "WAS:justin champagnie": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:08:48.716424+00:00",
+    "web_searched": true
   },
   "WAS:tristan vukcevic": {
     "important": null,
