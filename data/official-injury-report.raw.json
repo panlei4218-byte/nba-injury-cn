@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T16:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_15PM.pdf",
-  "requested_at": "2026-12-12T21:31:04.907116+00:00",
+  "reported_at": "2026-12-12T16:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_45PM.pdf",
+  "requested_at": "2026-12-12T21:59:09.415450+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -595,8 +595,49 @@
         },
         {
           "name_en": "Brooklyn Nets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joshua Jefferson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Trey Murphy III",
+              "status_en": "Questionable",
+              "reason_en": "Trade Pending"
+            },
+            {
+              "player_en": "Grant Nelson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Jordan Poole",
+              "status_en": "Questionable",
+              "reason_en": "Trade Pending"
+            },
+            {
+              "player_en": "Drake Powell",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Ben Saraf",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Nolan Traore",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Moritz Wagner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            }
+          ],
           "name_zh": "布鲁克林篮网"
         }
       ]
@@ -627,8 +668,39 @@
       "teams": [
         {
           "name_en": "Detroit Pistons",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cade Cunningham",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Tendinopathy"
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain"
+            },
+            {
+              "player_en": "Javonte Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Adductor Strain"
+            },
+            {
+              "player_en": "Ugonna Onyenso",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Taurean Prince",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy"
+            },
+            {
+              "player_en": "Paul Reed",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            }
+          ],
           "name_zh": "底特律活塞"
         },
         {
