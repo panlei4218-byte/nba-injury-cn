@@ -5,7 +5,7 @@ import json
 import os
 import re
 import unicodedata
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -15,7 +15,7 @@ RAW = DATA / "official-injury-report.raw.json"
 PUBLISHED = DATA / "official-injury-report.json"
 CACHE = DATA / "official-translation-cache.json"
 IMPORTANCE_CACHE = DATA / "official-player-importance-cache.json"
-IMPORTANCE_TTL = timedelta(days=7)
+IMPORTANCE_WEB_BATCH_SIZE = 6
 TEAM_ALIASES = {"BRK": "BKN", "PHO": "PHX", "NOL": "NOP", "UTH": "UTA"}
 COMMON_NAMES = {"hansen yang": "杨瀚森", "pj washington": "PJ·华盛顿", "goga bitadze": "戈加·比塔泽"}
 GLOSSARY = json.loads(Path(__file__).with_name("official-glossary.json").read_text(encoding="utf-8"))
@@ -54,14 +54,35 @@ def request_batch(tasks, key):
     return {k: v.strip() for k,v in result.items() if isinstance(v, str) and HAN.search(v) and len(v) <= 150}
 
 
-def request_json(tasks, key, instructions, *, timeout):
+def request_json(tasks, key, instructions, *, timeout, web_search=False):
     packet = {"model": "deepseek-chat", "temperature": 0, "response_format": {"type": "json_object"},
               "messages": [{"role":"system","content": instructions},
                            {"role":"user","content": json.dumps(tasks, ensure_ascii=False)}]}
+    if web_search:
+        packet.update(model="deepseek-flash", tools=[{"type": "deepseek_web_search"}],
+                      thinking={"type": "disabled"})
+        # DeepSeek web tools support text responses. The prompt requests JSON text.
+        del packet["response_format"]
     req = Request("https://api.deepseek.com/chat/completions", data=json.dumps(packet).encode(),
                   headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
     with urlopen(req, timeout=timeout) as response:
-        content = json.load(response)["choices"][0]["message"]["content"]
+        reply = json.load(response)
+    if "error" in reply:
+        raise ValueError("DeepSeek returned an API error")
+    message = reply["choices"][0]["message"]
+    content = message["content"]
+    if web_search:
+        searches = sum(
+            call.get("type") == "deepseek_web_search" and call.get("status") == "completed"
+            for step in message.get("server_tool_calls", [])
+            for call in step.get("calls", [])
+        )
+        if not searches:
+            raise ValueError("DeepSeek completed no web search")
+        print(f"Player importance web search: {searches} completed search calls")
+        fenced = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", content.strip(), re.I | re.S)
+        if fenced:
+            content = fenced[1]
     return json.loads(content)
 
 
@@ -81,8 +102,7 @@ def importance_entry(cache, player_key):
 
 def apply_player_importance(report, cache, key, now):
     players = []
-    pending = {}
-    seen = set()
+    candidates = {}
     for game in report["games"]:
         teams = game["matchup"].upper().split("@")
         if len(teams) != len(game["teams"]):
@@ -97,49 +117,67 @@ def apply_player_importance(report, cache, key, now):
                     continue
                 player_key = f"{code}:{normalized_name}"
                 players.append((player, player_key))
-                if player_key in seen:
-                    continue
-                seen.add(player_key)
-                _, checked = importance_entry(cache, player_key)
-                if checked is None or not now - IMPORTANCE_TTL <= checked <= now:
-                    pending[player_key] = {
+                if player_key not in candidates:
+                    candidates[player_key] = {
                         "name": player["player_en"],
                         "team": team["name_en"],
                         "game_date": game["game_date"],
                     }
 
-    accepted = 0
-    if pending and key:
-        instructions = (
-            "判断这些NBA球员对所列球队在比赛日期前后的重要性。输入每项含id、name、team、game_date。"
-            "只依据该球员在这支球队的实际角色；核心球员、主要得分点、组织或防守支柱、重要轮换，返回true。"
-            "边缘轮换返回false。如果不了解这支球队当时的角色，或只有过去效力球队的资料，返回null，勿猜测。"
-            "勿根据名气、是否在伤病报告内或该场能否出战得出结论。"
-            "只返回JSON对象，键是输入id，值严格为true、false或null。"
-        )
-        player_keys = list(pending)
-        tasks = [{"id": str(index), **pending[player_key]} for index, player_key in enumerate(player_keys)]
-        try:
-            result = request_json(tasks, key, instructions, timeout=30)
-            if not isinstance(result, dict):
-                raise ValueError("Expected a JSON object from DeepSeek")
-            for index, player_key in enumerate(player_keys):
-                identifier = str(index)
-                if identifier in result and (type(result[identifier]) is bool or result[identifier] is None):
-                    cache[player_key] = {"important": result[identifier], "checked_at": now.isoformat()}
-                    accepted += 1
-        except (ValueError, OSError, TypeError, KeyError, IndexError) as exc:
-            detail = f", HTTP {exc.code}" if hasattr(exc, "code") else ""
-            print(f"Player importance request failed ({type(exc).__name__}{detail}); using cached decisions")
-    elif pending:
-        print("Player importance request skipped: DeepSeek key unavailable")
+    offline = [player_key for player_key in candidates if importance_entry(cache, player_key)[1] is None]
+    if key:
+        assess_importance(offline, candidates, cache, key, now, web_search=False)
+        web = [
+            player_key for player_key in candidates
+            if importance_entry(cache, player_key)[0] is None
+            and importance_entry(cache, player_key)[1] is not None
+            and cache[player_key].get("web_searched") is not True
+        ]
+        assess_importance(web[:IMPORTANCE_WEB_BATCH_SIZE], candidates, cache, key, now, web_search=True)
+        if len(web) > IMPORTANCE_WEB_BATCH_SIZE:
+            print(f"Player importance: {len(web) - IMPORTANCE_WEB_BATCH_SIZE} web candidates deferred")
+    else:
+        print("Player importance: AI key unavailable; using cached decisions")
 
     for player, player_key in players:
         value, _ = importance_entry(cache, player_key)
         if value is not None:
             player["important"] = value
-    print(f"Player importance: {len(seen) - len(pending)} cache hits, "
-          f"{len(pending)} candidates, {accepted} accepted, {len(pending) - accepted} deferred")
+
+
+def assess_importance(player_keys, candidates, cache, key, now, *, web_search):
+    if not player_keys:
+        return
+    mode = "web" if web_search else "offline"
+    instructions = (
+        ("请联网查询每位球员在所列球队的当季表现，自行判断他是否是球队的重要球员。"
+         if web_search else
+         "根据你的知识判断每位球员对所列球队是否重要。")
+        + "查不清或无法判断就返回null。只返回JSON对象，键是输入id，值为true、false或null。"
+    )
+    tasks = [{"id": str(index), **candidates[player_key]} for index, player_key in enumerate(player_keys)]
+    try:
+        result = request_json(tasks, key, instructions, timeout=60 if web_search else 30, web_search=web_search)
+        if not isinstance(result, dict):
+            raise ValueError("Expected a JSON object from DeepSeek")
+    except (ValueError, OSError, TypeError, KeyError, IndexError, AttributeError) as exc:
+        detail = ""
+        if hasattr(exc, "code"):
+            detail = f", HTTP {exc.code}"
+        elif type(exc) is ValueError:
+            detail = f", {exc}"
+        print(f"Player importance {mode}: {len(tasks)} candidates failed ({type(exc).__name__}{detail}); cache retained")
+        return
+    accepted = 0
+    for index, player_key in enumerate(player_keys):
+        identifier = str(index)
+        value = result.get(identifier)
+        valid = identifier in result and (type(value) is bool or value is None)
+        if valid or not web_search:
+            cache[player_key] = {"important": value if valid else None, "checked_at": now.isoformat(),
+                                 "web_searched": web_search}
+            accepted += valid
+    print(f"Player importance {mode}: {len(tasks)} candidates, {accepted} accepted")
 
 def main():
     report = read(RAW, {})
