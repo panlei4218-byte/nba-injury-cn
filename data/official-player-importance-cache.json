@@ -1,23 +1,23 @@
 {
   "ATL:asa newell": {
-    "important": null,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": false
+    "important": false,
+    "checked_at": "2026-12-12T03:20:27.996323+00:00",
+    "web_searched": true
   },
   "ATL:cj mccollum": {
-    "important": null,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": false
+    "important": true,
+    "checked_at": "2026-12-12T03:20:27.996323+00:00",
+    "web_searched": true
   },
   "ATL:henri veesaar": {
     "important": null,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-12T03:20:27.996323+00:00",
+    "web_searched": true
   },
   "ATL:jalen wilson": {
     "important": null,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-12T03:20:27.996323+00:00",
+    "web_searched": true
   },
   "ATL:luguentz dort": {
     "important": null,
@@ -25,9 +25,9 @@
     "web_searched": true
   },
   "ATL:mouhamed gueye": {
-    "important": null,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": false
+    "important": false,
+    "checked_at": "2026-12-12T03:20:27.996323+00:00",
+    "web_searched": true
   },
   "ATL:rafael castro": {
     "important": null,
@@ -313,9 +313,9 @@
     "web_searched": false
   },
   "POR:jrue holiday": {
-    "important": null,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": false
+    "important": true,
+    "checked_at": "2026-12-12T03:20:27.996323+00:00",
+    "web_searched": true
   },
   "POR:shaedon sharpe": {
     "important": null,
