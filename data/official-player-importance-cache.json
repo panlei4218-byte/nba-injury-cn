@@ -157,16 +157,19 @@
     "web_searched": true
   },
   "MIA:giannis antetokounmpo": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T02:09:07.659526+00:00",
+    "web_searched": true
   },
   "MIA:klay thompson": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T02:09:07.659526+00:00",
+    "web_searched": true
   },
   "MIA:pelle larsson": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T02:09:07.659526+00:00",
+    "web_searched": true
   },
   "MIL:bogoljub markovic": {
     "important": false,
@@ -205,15 +208,18 @@
   },
   "MIN:jaylen clark": {
     "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "checked_at": "2026-12-12T02:09:07.659526+00:00",
+    "web_searched": true
   },
   "MIN:joan beringer": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:09:07.659526+00:00",
+    "web_searched": true
   },
   "MIN:lamelo ball": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T02:09:07.659526+00:00",
+    "web_searched": true
   },
   "MIN:rocco zikarsky": {
     "important": null,

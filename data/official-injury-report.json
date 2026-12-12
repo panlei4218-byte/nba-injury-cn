@@ -522,21 +522,24 @@
               "status_en": "Available",
               "reason_en": "Injury/Illness - Left Toe Soreness",
               "player_zh": "扬尼斯·阿德托昆博",
-              "reason_zh": "左侧脚趾酸痛"
+              "reason_zh": "左侧脚趾酸痛",
+              "important": true
             },
             {
               "player_en": "Pelle Larsson",
               "status_en": "Doubtful",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "佩勒·拉尔松",
-              "reason_zh": "左侧脚踝扭伤"
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
             },
             {
               "player_en": "Klay Thompson",
               "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "克莱·汤普森",
-              "reason_zh": "左侧脚踝扭伤"
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
             }
           ],
           "name_zh": "迈阿密热火"
@@ -557,14 +560,16 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "拉梅洛·鲍尔",
-              "reason_zh": "左侧脚踝扭伤"
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
             },
             {
               "player_en": "Joan Beringer",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Knee Soreness",
               "player_zh": "琼·贝林格",
-              "reason_zh": "左侧膝盖酸痛"
+              "reason_zh": "左侧膝盖酸痛",
+              "important": false
             },
             {
               "player_en": "Jaylen Clark",
@@ -825,5 +830,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T01:52:23+00:00"
+  "website_updated_at": "2026-12-12T02:09:09+00:00"
 }
