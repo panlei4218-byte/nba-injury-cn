@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T15:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_00PM.pdf",
+  "reported_at": "2026-12-12T15:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_03_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -741,7 +741,7 @@
             },
             {
               "player_en": "Jalen Wilson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "杰伦·威尔逊",
               "reason_zh": "双向合同（发展联盟）"
@@ -862,14 +862,55 @@
       "teams": [
         {
           "name_en": "Houston Rockets",
-          "state": "pending",
+          "state": "not_listed",
           "players": [],
           "name_zh": "休斯顿火箭"
         },
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "托贝·阿瓦卡",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Leonard Miller",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "伦纳德·米勒",
+              "reason_zh": "生病",
+              "important": true
+            },
+            {
+              "player_en": "Norman Powell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Injury Management",
+              "player_zh": "诺曼·鲍威尔",
+              "reason_zh": "右侧腘绳肌伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "杰林·塞勒斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture",
+              "player_zh": "凯莱布·威尔逊",
+              "reason_zh": "右侧掌骨骨折",
+              "important": true
+            }
+          ],
           "name_zh": "芝加哥公牛"
         }
       ]
@@ -914,5 +955,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T20:24:12+00:00"
+  "website_updated_at": "2026-12-12T20:47:09+00:00"
 }
