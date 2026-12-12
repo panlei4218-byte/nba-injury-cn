@@ -21,8 +21,8 @@
   },
   "ATL:luguentz dort": {
     "important": null,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-12T02:59:04.284195+00:00",
+    "web_searched": true
   },
   "ATL:mouhamed gueye": {
     "important": null,
@@ -31,8 +31,8 @@
   },
   "ATL:rafael castro": {
     "important": null,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-12T02:59:04.284195+00:00",
+    "web_searched": true
   },
   "CHA:hannes steinbach": {
     "important": false,
@@ -357,11 +357,13 @@
   },
   "UTA:harrison ingram": {
     "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "checked_at": "2026-12-12T02:59:04.284195+00:00",
+    "web_searched": true
   },
   "UTA:jaren jackson jr": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T02:59:04.284195+00:00",
+    "web_searched": true
   },
   "UTA:jonas aidoo": {
     "important": false,
@@ -374,8 +376,9 @@
     "web_searched": true
   },
   "UTA:jusuf nurkic": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T02:59:04.284195+00:00",
+    "web_searched": true
   },
   "UTA:kobe bufkin": {
     "important": false,
@@ -383,8 +386,9 @@
     "web_searched": true
   },
   "UTA:svi mykhailiuk": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:59:04.284195+00:00",
+    "web_searched": true
   },
   "WAS:jamir watkins": {
     "important": false,

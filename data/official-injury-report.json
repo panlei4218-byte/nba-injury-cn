@@ -712,21 +712,24 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right MCL Tear",
               "player_zh": "小贾伦·杰克逊",
-              "reason_zh": "右侧内侧副韧带撕裂"
+              "reason_zh": "右侧内侧副韧带撕裂",
+              "important": true
             },
             {
               "player_en": "Svi Mykhailiuk",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Calf Strain",
               "player_zh": "斯维亚托斯拉夫·米哈伊柳克",
-              "reason_zh": "左侧小腿拉伤"
+              "reason_zh": "左侧小腿拉伤",
+              "important": false
             },
             {
               "player_en": "Jusuf Nurkic",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "优素福·努尔基奇",
-              "reason_zh": "生病"
+              "reason_zh": "生病",
+              "important": true
             }
           ],
           "name_zh": "犹他爵士"
@@ -840,5 +843,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T02:44:09+00:00"
+  "website_updated_at": "2026-12-12T02:59:06+00:00"
 }
