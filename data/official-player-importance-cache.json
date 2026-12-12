@@ -90,12 +90,14 @@
     "web_searched": true
   },
   "DEN:bryce hopkins": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:44:03.504638+00:00",
+    "web_searched": true
   },
   "DEN:cam whitmore": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:44:03.504638+00:00",
+    "web_searched": true
   },
   "DEN:daron holmes ii": {
     "important": false,
@@ -103,8 +105,9 @@
     "web_searched": true
   },
   "DEN:spencer jones": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:44:03.504638+00:00",
+    "web_searched": true
   },
   "GSW:charles bassey": {
     "important": true,
@@ -361,20 +364,23 @@
     "checked_at": "2026-12-12T00:12:33.219719+00:00"
   },
   "UTA:jonas aidoo": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:44:03.504638+00:00",
+    "web_searched": true
   },
   "UTA:josh green": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:44:03.504638+00:00",
+    "web_searched": true
   },
   "UTA:jusuf nurkic": {
     "important": null,
     "checked_at": "2026-12-12T00:12:33.219719+00:00"
   },
   "UTA:kobe bufkin": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:44:03.504638+00:00",
+    "web_searched": true
   },
   "UTA:svi mykhailiuk": {
     "important": null,

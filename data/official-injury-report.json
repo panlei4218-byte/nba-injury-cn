@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T21:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_09_15PM.pdf",
+  "reported_at": "2026-12-11T21:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_09_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -650,21 +650,24 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "布莱斯·霍普金斯",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Spencer Jones",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Thumb Sprain",
               "player_zh": "斯宾塞·琼斯",
-              "reason_zh": "左侧拇指扭伤"
+              "reason_zh": "左侧拇指扭伤",
+              "important": false
             },
             {
               "player_en": "Cam Whitmore",
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "卡姆·惠特莫尔",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             }
           ],
           "name_zh": "丹佛掘金"
@@ -678,21 +681,24 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "乔纳斯·艾杜",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Kobe Bufkin",
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "科比·巴夫金",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Josh Green",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Sprain",
               "player_zh": "约什·格林",
-              "reason_zh": "右侧脚踝扭伤"
+              "reason_zh": "右侧脚踝扭伤",
+              "important": false
             },
             {
               "player_en": "Harrison Ingram",
@@ -834,5 +840,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T02:29:12+00:00"
+  "website_updated_at": "2026-12-12T02:44:09+00:00"
 }
