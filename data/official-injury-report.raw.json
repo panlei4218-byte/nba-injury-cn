@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_00PM.pdf",
-  "requested_at": "2026-12-12T00:09:19.361190+00:00",
+  "reported_at": "2026-12-11T19:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_30PM.pdf",
+  "requested_at": "2026-12-12T00:34:25.029535+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -14,8 +14,8 @@
           "players": [
             {
               "player_en": "Dylan Harper",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Right Ankle Sprain"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Tobias Harris",
@@ -39,8 +39,8 @@
             },
             {
               "player_en": "Victor Wembanyama",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Knee Contusion"
+              "status_en": "Available",
+              "reason_en": "-"
             }
           ],
           "name_zh": "圣安东尼奥马刺"
@@ -437,8 +437,19 @@
         },
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Luke Kennard",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Cervical Thoracic Soreness"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery"
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         }
       ]
