@@ -1,58 +1,8 @@
 {
-  "reported_at": "2026-12-11T23:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_11_45PM.pdf",
-  "requested_at": "2026-12-12T04:58:57.819671+00:00",
+  "reported_at": "2026-12-12T00:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_00AM.pdf",
+  "requested_at": "2026-12-12T05:13:58.549054+00:00",
   "games": [
-    {
-      "game_date": "2026-12-11",
-      "matchup": "SAS@BOS",
-      "time_et": "08:00 (ET)",
-      "teams": [
-        {
-          "name_en": "San Antonio Spurs",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Dylan Harper",
-              "status_en": "Available",
-              "reason_en": "-"
-            },
-            {
-              "player_en": "Tobias Harris",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Calf Strain"
-            },
-            {
-              "player_en": "Keldon Johnson",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Hamstring Strain"
-            },
-            {
-              "player_en": "Luke Kornet",
-              "status_en": "Out",
-              "reason_en": "Personal Reasons"
-            },
-            {
-              "player_en": "Jayden Quaintance",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Knee Surgery"
-            },
-            {
-              "player_en": "Victor Wembanyama",
-              "status_en": "Available",
-              "reason_en": "-"
-            }
-          ],
-          "name_zh": "圣安东尼奥马刺"
-        },
-        {
-          "name_en": "Boston Celtics",
-          "state": "not_listed",
-          "players": [],
-          "name_zh": "波士顿凯尔特人"
-        }
-      ]
-    },
     {
       "game_date": "2026-12-12",
       "matchup": "MIL@MEM",
@@ -608,6 +558,120 @@
             }
           ],
           "name_zh": "波特兰开拓者"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-13",
+      "matchup": "BOS@BKN",
+      "time_et": "03:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Boston Celtics",
+          "state": "pending",
+          "players": [],
+          "name_zh": "波士顿凯尔特人"
+        },
+        {
+          "name_en": "Brooklyn Nets",
+          "state": "pending",
+          "players": [],
+          "name_zh": "布鲁克林篮网"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-13",
+      "matchup": "TOR@OKC",
+      "time_et": "03:30 (ET)",
+      "teams": [
+        {
+          "name_en": "Toronto Raptors",
+          "state": "pending",
+          "players": [],
+          "name_zh": "多伦多猛龙"
+        },
+        {
+          "name_en": "Oklahoma City Thunder",
+          "state": "pending",
+          "players": [],
+          "name_zh": "俄克拉荷马城雷霆"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-13",
+      "matchup": "DET@IND",
+      "time_et": "05:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Detroit Pistons",
+          "state": "pending",
+          "players": [],
+          "name_zh": "底特律活塞"
+        },
+        {
+          "name_en": "Indiana Pacers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "印第安纳步行者"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-13",
+      "matchup": "HOU@CHI",
+      "time_et": "06:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Houston Rockets",
+          "state": "pending",
+          "players": [],
+          "name_zh": "休斯顿火箭"
+        },
+        {
+          "name_en": "Chicago Bulls",
+          "state": "pending",
+          "players": [],
+          "name_zh": "芝加哥公牛"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-13",
+      "matchup": "LAC@SAS",
+      "time_et": "07:00 (ET)",
+      "teams": [
+        {
+          "name_en": "LA Clippers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "洛杉矶快船"
+        },
+        {
+          "name_en": "San Antonio Spurs",
+          "state": "pending",
+          "players": [],
+          "name_zh": "圣安东尼奥马刺"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-13",
+      "matchup": "NOP@SAC",
+      "time_et": "09:00 (ET)",
+      "teams": [
+        {
+          "name_en": "New Orleans Pelicans",
+          "state": "pending",
+          "players": [],
+          "name_zh": "新奥尔良鹈鹕"
+        },
+        {
+          "name_en": "Sacramento Kings",
+          "state": "pending",
+          "players": [],
+          "name_zh": "萨克拉门托国王"
         }
       ]
     }
