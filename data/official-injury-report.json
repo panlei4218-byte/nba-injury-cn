@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_00PM.pdf",
+  "reported_at": "2026-12-11T20:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -337,28 +337,32 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management",
               "player_zh": "杰伦·布朗",
-              "reason_zh": "左侧腘绳肌伤势管理"
+              "reason_zh": "左侧腘绳肌伤势管理",
+              "important": true
             },
             {
               "player_en": "Justin Edwards",
               "status_en": "Questionable",
               "reason_en": "G League - On Assignment",
               "player_zh": "贾斯汀·爱德华兹",
-              "reason_zh": "下放发展联盟"
+              "reason_zh": "下放发展联盟",
+              "important": false
             },
             {
               "player_en": "Ariel Hukporti",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
               "player_zh": "阿里尔·胡克波尔蒂",
-              "reason_zh": "右侧跟腱断裂 / 撕裂"
+              "reason_zh": "右侧跟腱断裂 / 撕裂",
+              "important": false
             },
             {
               "player_en": "Dean Wade",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management; Illness",
               "player_zh": "迪恩·韦德",
-              "reason_zh": "左侧腘绳肌伤势管理；生病"
+              "reason_zh": "左侧腘绳肌伤势管理；生病",
+              "important": false
             }
           ],
           "name_zh": "费城76人"
@@ -379,7 +383,8 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Quadriceps Soreness",
               "player_zh": "查尔斯·巴锡",
-              "reason_zh": "伤病/疾病 - 左股四头肌酸痛"
+              "reason_zh": "伤病/疾病 - 左股四头肌酸痛",
+              "important": true
             },
             {
               "player_en": "Jimmy Butler III",
@@ -402,7 +407,8 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Right Low Back Tightness",
               "player_zh": "德安东尼·梅尔顿",
-              "reason_zh": "右侧下背部紧绷"
+              "reason_zh": "右侧下背部紧绷",
+              "important": true
             },
             {
               "player_en": "Moses Moody",
@@ -770,13 +776,49 @@
         },
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jrue Holiday",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Strain",
+              "player_zh": "朱·霍勒迪",
+              "reason_zh": "左侧肩部拉伤"
+            },
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture",
+              "player_zh": "维特·克雷伊奇",
+              "reason_zh": "左侧脚踝骨折"
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Calf Injury Management",
+              "player_zh": "达米安·利拉德",
+              "reason_zh": "右侧小腿伤势管理"
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery",
+              "player_zh": "谢登·夏普",
+              "reason_zh": "右侧半月板手术"
+            },
+            {
+              "player_en": "Hansen Yang",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "杨瀚森",
+              "reason_zh": "左侧脚踝扭伤"
+            }
+          ],
           "name_zh": "波特兰开拓者"
         }
       ]
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T01:19:49+00:00"
+  "website_updated_at": "2026-12-12T01:38:31+00:00"
 }

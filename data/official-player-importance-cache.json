@@ -101,12 +101,14 @@
     "checked_at": "2026-12-12T00:12:33.219719+00:00"
   },
   "GSW:charles bassey": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": true
   },
   "GSW:deanthony melton": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": true
   },
   "GSW:draymond green": {
     "important": true,
@@ -252,20 +254,24 @@
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "PHI:ariel hukporti": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": true
   },
   "PHI:dean wade": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": true
   },
   "PHI:jaylen brown": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": true
   },
   "PHI:justin edwards": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": true
   },
   "PHX:luke kennard": {
     "important": null,
@@ -274,6 +280,31 @@
   "PHX:mark williams": {
     "important": null,
     "checked_at": "2026-12-12T00:34:35.930585+00:00"
+  },
+  "POR:damian lillard": {
+    "important": null,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": false
+  },
+  "POR:hansen yang": {
+    "important": null,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": false
+  },
+  "POR:jrue holiday": {
+    "important": null,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": false
+  },
+  "POR:shaedon sharpe": {
+    "important": null,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": false
+  },
+  "POR:vit krejci": {
+    "important": null,
+    "checked_at": "2026-12-12T01:38:29.059452+00:00",
+    "web_searched": false
   },
   "SAS:dylan harper": {
     "important": true,
