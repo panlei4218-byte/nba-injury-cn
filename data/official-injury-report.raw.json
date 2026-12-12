@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_00PM.pdf",
-  "requested_at": "2026-12-12T01:19:27.574813+00:00",
+  "reported_at": "2026-12-11T20:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_30PM.pdf",
+  "requested_at": "2026-12-12T01:38:17.803955+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -579,8 +579,34 @@
         },
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jrue Holiday",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Strain"
+            },
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture"
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Calf Injury Management"
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery"
+            },
+            {
+              "player_en": "Hansen Yang",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            }
+          ],
           "name_zh": "波特兰开拓者"
         }
       ]
