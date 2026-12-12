@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_45PM.pdf",
-  "requested_at": "2026-12-12T22:55:33.374962+00:00",
+  "reported_at": "2026-12-12T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_00PM.pdf",
+  "requested_at": "2026-12-12T23:10:53.090843+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -127,7 +127,7 @@
           "players": [
             {
               "player_en": "Deandre Ayton",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -176,7 +176,7 @@
             },
             {
               "player_en": "Alex Morales",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Thumb Sprain"
             },
             {
