@@ -106,7 +106,8 @@
               "status_en": "Out",
               "reason_en": "G League - On Assignment",
               "player_zh": "博戈柳布·马尔科维奇",
-              "reason_zh": "下放发展联盟"
+              "reason_zh": "下放发展联盟",
+              "important": false
             },
             {
               "player_en": "Gary Trent Jr.",
@@ -136,7 +137,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Medial Ankle Sprain",
               "player_zh": "卡梅伦·布泽尔",
-              "reason_zh": "伤病/疾病 - 右脚踝内侧扭伤"
+              "reason_zh": "伤病/疾病 - 右脚踝内侧扭伤",
+              "important": true
             },
             {
               "player_en": "GG Jackson",
@@ -151,14 +153,16 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "泰·杰罗姆",
-              "reason_zh": "右侧腘绳肌拉伤"
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
             },
             {
               "player_en": "Karim Lopez",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "卡里姆·洛佩斯",
-              "reason_zh": "右侧腘绳肌拉伤"
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
             },
             {
               "player_en": "Richie Saunders",
@@ -186,7 +190,8 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "迈克尔·阿贾伊",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Kylan Boswell",
@@ -712,5 +717,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T00:51:01+00:00"
+  "website_updated_at": "2026-12-12T00:57:03+00:00"
 }

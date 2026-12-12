@@ -16,8 +16,9 @@
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "CHA:michael ajayi": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T00:57:01.952084+00:00",
+    "web_searched": true
   },
   "CHA:pj hall": {
     "important": null,
@@ -84,24 +85,28 @@
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "MEM:cameron boozer": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T00:57:01.952084+00:00",
+    "web_searched": true
   },
   "MEM:gg jackson": {
     "important": true,
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "MEM:karim lopez": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T00:57:01.952084+00:00",
+    "web_searched": true
   },
   "MEM:richie saunders": {
     "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-12T00:57:01.952084+00:00",
+    "web_searched": true
   },
   "MEM:ty jerome": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T00:57:01.952084+00:00",
+    "web_searched": true
   },
   "MIA:giannis antetokounmpo": {
     "important": null,
@@ -116,8 +121,9 @@
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "MIL:bogoljub markovic": {
-    "important": null,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T00:57:01.952084+00:00",
+    "web_searched": true
   },
   "MIL:gary trent jr": {
     "important": true,
