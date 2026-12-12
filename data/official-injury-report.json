@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T12:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_00PM.pdf",
+  "reported_at": "2026-12-12T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -173,6 +173,14 @@
           "name_en": "Washington Wizards",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Deandre Ayton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "德安德烈·艾顿",
+              "reason_zh": "生病",
+              "important": false
+            },
             {
               "player_en": "Justin Champagnie",
               "status_en": "Out",
@@ -898,5 +906,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T17:16:33+00:00"
+  "website_updated_at": "2026-12-12T17:31:39+00:00"
 }
