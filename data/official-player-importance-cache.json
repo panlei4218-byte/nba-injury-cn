@@ -98,8 +98,9 @@
     "checked_at": "2026-12-12T00:12:33.219719+00:00"
   },
   "DEN:daron holmes ii": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:29:09.491107+00:00",
+    "web_searched": true
   },
   "DEN:spencer jones": {
     "important": null,
@@ -199,12 +200,14 @@
     "checked_at": "2026-12-12T00:07:47.216742+00:00"
   },
   "MIN:anthony edwards": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": true,
+    "checked_at": "2026-12-12T02:29:09.491107+00:00",
+    "web_searched": true
   },
   "MIN:donte divincenzo": {
     "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "checked_at": "2026-12-12T02:29:09.491107+00:00",
+    "web_searched": true
   },
   "MIN:jaylen clark": {
     "important": null,
@@ -222,8 +225,9 @@
     "web_searched": true
   },
   "MIN:rocco zikarsky": {
-    "important": null,
-    "checked_at": "2026-12-12T00:12:33.219719+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:29:09.491107+00:00",
+    "web_searched": true
   },
   "NYK:jordan clarkson": {
     "important": true,
@@ -286,12 +290,14 @@
     "web_searched": true
   },
   "PHX:luke kennard": {
-    "important": null,
-    "checked_at": "2026-12-12T00:34:35.930585+00:00"
+    "important": false,
+    "checked_at": "2026-12-12T02:29:09.491107+00:00",
+    "web_searched": true
   },
   "PHX:mark williams": {
     "important": null,
-    "checked_at": "2026-12-12T00:34:35.930585+00:00"
+    "checked_at": "2026-12-12T02:29:09.491107+00:00",
+    "web_searched": true
   },
   "POR:damian lillard": {
     "important": null,

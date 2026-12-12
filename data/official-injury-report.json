@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-11T20:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_45PM.pdf",
+  "reported_at": "2026-12-11T21:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_09_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -590,14 +590,16 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Arthroscopy",
               "player_zh": "安东尼·爱德华兹",
-              "reason_zh": "右侧膝盖关节镜手术"
+              "reason_zh": "右侧膝盖关节镜手术",
+              "important": true
             },
             {
               "player_en": "Rocco Zikarsky",
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "罗科·齐卡尔斯基",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             }
           ],
           "name_zh": "明尼苏达森林狼"
@@ -611,7 +613,8 @@
               "status_en": "Doubtful",
               "reason_en": "Injury/Illness - Cervical Thoracic Soreness",
               "player_zh": "卢克·肯纳德",
-              "reason_zh": "伤病/疾病 - 颈胸段酸痛"
+              "reason_zh": "伤病/疾病 - 颈胸段酸痛",
+              "important": false
             },
             {
               "player_en": "Mark Williams",
@@ -639,7 +642,8 @@
               "status_en": "Out",
               "reason_en": "G League - On Assignment",
               "player_zh": "达龙·霍姆斯二世",
-              "reason_zh": "下放发展联盟"
+              "reason_zh": "下放发展联盟",
+              "important": false
             },
             {
               "player_en": "Bryce Hopkins",
@@ -830,5 +834,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T02:09:09+00:00"
+  "website_updated_at": "2026-12-12T02:29:12+00:00"
 }
