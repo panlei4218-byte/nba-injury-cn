@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-11T22:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_10_30PM.pdf",
-  "requested_at": "2026-12-12T03:58:54.472198+00:00",
+  "reported_at": "2026-12-11T23:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_11_00PM.pdf",
+  "requested_at": "2026-12-12T04:13:57.284763+00:00",
   "games": [
     {
       "game_date": "2026-12-11",
@@ -248,8 +248,8 @@
             },
             {
               "player_en": "Justin Edwards",
-              "status_en": "Questionable",
-              "reason_en": "G League - On Assignment"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Ariel Hukporti",
