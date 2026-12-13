@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf",
-  "requested_at": "2026-12-12T23:55:35.218241+00:00",
+  "reported_at": "2026-12-12T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
+  "requested_at": "2026-12-13T00:14:54.971917+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -247,7 +247,7 @@
             },
             {
               "player_en": "De'Anthony Melton",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Low Back Tightness"
             },
             {
@@ -308,7 +308,7 @@
           "players": [
             {
               "player_en": "OG Anunoby",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Hamstring Strain"
             },
             {
@@ -369,7 +369,7 @@
             },
             {
               "player_en": "Jaylen Clark",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain"
             },
             {
@@ -689,9 +689,19 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Josh Dix",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
               "player_en": "Chet Holmgren",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee/ Injury Recovery"
+            },
+            {
+              "player_en": "Micah Peavy",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Thomas Sorber",
