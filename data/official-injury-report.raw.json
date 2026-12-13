@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-13T09:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_15AM.pdf",
-  "requested_at": "2026-12-13T14:34:59.710617+00:00",
+  "reported_at": "2026-12-13T09:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_45AM.pdf",
+  "requested_at": "2026-12-13T14:53:26.759388+00:00",
   "games": [
     {
       "game_date": "2026-12-13",
@@ -16,6 +16,11 @@
               "player_en": "Paul George",
               "status_en": "Questionable",
               "reason_en": "Rest"
+            },
+            {
+              "player_en": "Payton Pritchard",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons"
             },
             {
               "player_en": "Neemias Queta",
