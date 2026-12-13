@@ -17,7 +17,7 @@
               "reason_en": "Rest",
               "player_zh": "保罗·乔治",
               "reason_zh": "轮休",
-              "important": false
+              "important": true
             },
             {
               "player_en": "Neemias Queta",
@@ -126,7 +126,7 @@
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "特雷斯·杰克逊-戴维斯",
               "reason_zh": "左侧脚踝扭伤",
-              "important": false
+              "important": true
             },
             {
               "player_en": "Kawhi Leonard",
@@ -141,7 +141,8 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "小凯文·麦卡勒",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Collin Murray-Boyles",
@@ -156,7 +157,8 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "马拉基·史密斯",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             }
           ],
           "name_zh": "多伦多猛龙"
@@ -201,8 +203,7 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Shoulder Surgery",
               "player_zh": "卡森·华莱士",
-              "reason_zh": "左侧肩部手术",
-              "important": true
+              "reason_zh": "左侧肩部手术"
             },
             {
               "player_en": "Jalen Williams",
@@ -294,8 +295,7 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Right Calf Tightness / Soreness",
               "player_zh": "泰瑞斯·哈利伯顿",
-              "reason_zh": "右侧小腿紧绷 / 酸痛",
-              "important": true
+              "reason_zh": "右侧小腿紧绷 / 酸痛"
             },
             {
               "player_en": "Quenton Jackson",
@@ -311,7 +311,7 @@
               "reason_en": "Injury/Illness - Left Meniscus Surgery",
               "player_zh": "本·谢泼德",
               "reason_zh": "左侧半月板手术",
-              "important": false
+              "important": true
             }
           ],
           "name_zh": "印第安纳步行者"
@@ -338,8 +338,7 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "托贝·阿瓦卡",
-              "reason_zh": "双向合同（发展联盟）",
-              "important": false
+              "reason_zh": "双向合同（发展联盟）"
             },
             {
               "player_en": "Leonard Miller",
@@ -393,7 +392,7 @@
               "reason_en": "Injury/Illness - Right Knee Injury Management",
               "player_zh": "布拉德利·比尔",
               "reason_zh": "右侧膝盖伤势管理",
-              "important": true
+              "important": false
             },
             {
               "player_en": "Cam Christie",
@@ -416,8 +415,7 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Rotator Cuff Surgery",
               "player_zh": "乔丹·米勒",
-              "reason_zh": "左侧肩袖手术",
-              "important": false
+              "reason_zh": "左侧肩袖手术"
             },
             {
               "player_en": "Yanic Konan Niederhauser",
@@ -455,8 +453,7 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Calf Strain",
               "player_zh": "托拜厄斯·哈里斯",
-              "reason_zh": "左侧小腿拉伤",
-              "important": false
+              "reason_zh": "左侧小腿拉伤"
             },
             {
               "player_en": "Keldon Johnson",
@@ -464,14 +461,15 @@
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "凯尔登·约翰逊",
               "reason_zh": "右侧腘绳肌拉伤",
-              "important": true
+              "important": false
             },
             {
               "player_en": "Jayden Quaintance",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Surgery",
               "player_zh": "杰登·昆坦斯",
-              "reason_zh": "右侧膝盖手术"
+              "reason_zh": "右侧膝盖手术",
+              "important": false
             },
             {
               "player_en": "Victor Wembanyama",
@@ -525,7 +523,7 @@
               "reason_en": "Injury/Illness - Left Achilles Tendinitis",
               "player_zh": "卡尔洛·马特科维奇",
               "reason_zh": "伤病/疾病 - 左跟腱炎",
-              "important": false
+              "important": true
             },
             {
               "player_en": "Jaron Pierre Jr.",
@@ -540,8 +538,7 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "朱利安·里斯",
-              "reason_zh": "双向合同（发展联盟）",
-              "important": false
+              "reason_zh": "双向合同（发展联盟）"
             }
           ],
           "name_zh": "新奥尔良鹈鹕"
@@ -555,8 +552,7 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "乔纳森·莫格博",
-              "reason_zh": "双向合同（发展联盟）",
-              "important": false
+              "reason_zh": "双向合同（发展联盟）"
             },
             {
               "player_en": "Keegan Murray",
@@ -571,7 +567,8 @@
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "肖恩·佩杜拉",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Ben Simmons",
@@ -796,5 +793,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-13T07:51:23+00:00"
+  "website_updated_at": "2026-12-13T08:04:28+00:00"
 }
