@@ -10,94 +10,148 @@
     "web_searched": true
   },
   "ATL:henri veesaar": {
-    "important": null,
-    "checked_at": "2026-12-12T03:20:27.996323+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:21.800980+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.foxsports.com/nba/henri-veesaar-player?p=2#1",
+    "evidence": "2026年9月因右膝前十字韧带撕裂赛季报销，新秀赛季无法为老鹰出场，对2026-12-14比赛无实际贡献。"
   },
   "ATL:jalen wilson": {
-    "important": null,
-    "checked_at": "2026-12-12T03:20:27.996323+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:21.801005+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.talkbasket.net/221478-hawks-add-jalen-wilson-on-two-way-contract#1",
+    "evidence": "与老鹰签下双向合同，定位为锋线深度选项，预计大部分时间在发展联盟，难以进入常规轮换。"
   },
   "ATL:luguentz dort": {
-    "important": null,
-    "checked_at": "2026-12-12T02:59:04.284195+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:03:21.801012+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/d/dortlu01.html?__hsfp=1866830877&__hssc=213859787.1157.1742997057179&__hstc=213859787.4c27cb05cb3e26b1b912818eacc1b34b.1741847742454.1742949667571.1742997057179.20&cf=1987&cf=1987#1",
+    "evidence": "2026-27赛季为老鹰出战17场（3场首发），场均24.8分钟，是球队轮换阵容的重要成员；但2026年12月因左肩扭伤连续缺阵，该场比赛出战存疑。"
   },
   "ATL:mouhamed gueye": {
     "important": false,
-    "checked_at": "2026-12-12T03:20:27.996323+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:21.801018+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.rotoballer.com/player-news/mouhamed-gueye-set-to-be-re-evaluated-in-three-to-four-weeks/2018762",
+    "evidence": "2026年7月遭遇足部骨折，12月仍在恢复中，预计还需3-4周后重新评估，无法参加2026-12-14比赛。"
   },
   "ATL:rafael castro": {
-    "important": null,
-    "checked_at": "2026-12-12T02:59:04.284195+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:21.801023+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/hawks/news/atlanta-hawks-sign-rafael-castro-to-a-two-way-contract#1",
+    "evidence": "2026年11月与老鹰签下双向合同，此前在发展联盟效力，属于阵容深度末端，难以进入NBA常规轮换。"
   },
   "BKN:ben saraf": {
     "important": false,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:24.024540+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sports.yahoo.com/nba/articles/nets-ben-saraf-chance-rotation-180053606.html#1",
+    "evidence": "Ben Saraf本赛季主要在G联赛锻炼，NBA出场时间极少（仅2场共13分钟），虽有呼声要求给他机会，但当前并非篮网轮换的重要部分。"
   },
   "BKN:drake powell": {
     "important": false,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:24.024515+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/29559675/drake-powell/#1",
+    "evidence": "Drake Powell本赛季在篮网场均仅7.2分钟，多次被下放至G联赛，报道明确表示他不在轮换中扮演重要角色。"
   },
   "BKN:grant nelson": {
     "important": false,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:17.414125+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://gleague.nba.com/news/brooklyn-nets-sign-grant-nelson-to-two-way-contract#1",
+    "evidence": "与篮网签的是双向合同，属于边缘轮换球员，本场因脚踝扭伤缺阵。"
   },
   "BKN:jordan poole": {
     "important": true,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:17.414132+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/nets-jordan-poole-available-to-play/",
+    "evidence": "被交易至篮网，预计将进入后卫轮换，为缺乏进攻的篮网提供火力。"
   },
   "BKN:joshua jefferson": {
     "important": false,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:17.414112+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sports.yahoo.com/mens-college-basketball/articles/nets-rookie-f-jefferson-posts-014022824.html",
+    "evidence": "篮网新秀，主要在发展联盟长岛篮网队效力，在NBA母队轮换中机会有限。"
   },
   "BKN:moritz wagner": {
     "important": true,
-    "checked_at": "2026-12-12T22:14:45.366611+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:24.024552+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://m.dongqiudi.com/xinwen/392544",
+    "evidence": "Moritz Wagner是篮网休赛期的重要引援，被定位为替补席的主要内线轮换，场均出场时间稳定在17分钟左右，属于轮换阵容的重要成员。"
   },
   "BKN:nolan traore": {
     "important": true,
-    "checked_at": "2026-12-12T22:14:45.366611+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:24.024546+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://netswire.usatoday.com/story/sports/nba/nets/2026/12/04/nets-nolan-traore-provides-injury-update-on-hamstring-rehab/93091117007/#1",
+    "evidence": "Nolan Traore受伤前是篮网的首发控卫，场均12.9分，是球队重建的核心成员之一，属于重要球员；虽因伤缺阵，但其球队角色明确。"
   },
   "BKN:trey murphy iii": {
     "important": true,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:19.558285+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/nets-trey-murphy-cleared-to-make-nets-debut-on-sunday/",
+    "evidence": "2026年12月交易至篮网，交易前在鹈鹕场均32.9分钟得17.3分，预计将在篮网扮演重要角色。"
   },
   "BOS:neemias queta": {
     "important": true,
-    "checked_at": "2026-12-12T21:31:15.269430+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:19.558262+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Neemias-Queta/NBA/120369#1",
+    "evidence": "2026-27赛季为凯尔特人出战17场，其中12场首发，场均上场23.4分钟，是球队内线主要轮换/首发球员。"
   },
   "BOS:paul george": {
-    "important": false,
-    "checked_at": "2026-12-12T21:31:15.269430+00:00",
-    "web_searched": false
+    "important": true,
+    "checked_at": "2026-12-13T08:02:17.414082+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/celtics/news/celtics-announce-2026-27-training-camp-roster#1",
+    "evidence": "2026-27赛季凯尔特人训练营名单成员，且当季场均18.6分，是球队核心轮换。"
   },
   "CHA:hannes steinbach": {
     "important": false,
-    "checked_at": "2026-12-12T01:08:48.716424+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:21.801029+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.talkbasket.net/231808-hornets-assign-hannes-steinbach-to-g-league#1",
+    "evidence": "2026年12月初被下放至发展联盟，新秀赛季在黄蜂仅出场8次、场均11.6分钟，未进入常规轮换。"
   },
   "CHA:kon knueppel": {
     "important": true,
-    "checked_at": "2026-12-12T01:08:48.716424+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:25.201396+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.heraldsun.com/sports/article318493934.html",
+    "evidence": "报道称克努佩尔是黄蜂球星，上赛季最佳新秀第二名，本赛季因腿筋伤势仅打1场，球队缺阵时战绩5胜16负，属核心重要球员。"
   },
   "CHA:kylan boswell": {
     "important": false,
-    "checked_at": "2026-12-12T01:08:48.716424+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:25.201419+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/hornets/onsi/can-the-charlotte-hornets-avoid-complete-disaster-against-the-wizards-on-saturday-",
+    "evidence": "2026年12月11日黄蜂伤病报告将博斯韦尔列为G联盟缺阵，本赛季尚未出场，不在轮换中。"
   },
   "CHA:liam mcneeley": {
     "important": false,
@@ -106,8 +160,11 @@
   },
   "CHA:michael ajayi": {
     "important": false,
-    "checked_at": "2026-12-12T00:57:01.952084+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:25.201428+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/hornets/onsi/can-the-charlotte-hornets-avoid-complete-disaster-against-the-wizards-on-saturday-",
+    "evidence": "2026年12月11日黄蜂伤病报告将阿贾伊列为G联盟缺阵，未进入常规轮换。"
   },
   "CHA:pj hall": {
     "important": false,
@@ -116,103 +173,163 @@
   },
   "CHI:caleb wilson": {
     "important": true,
-    "checked_at": "2026-12-12T20:47:07.506219+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:53.831052+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/player/1643410?Season=2026-27&SeasonType=Regular%20Season#1",
+    "evidence": "2026-27赛季为公牛出战10场且全部首发，场均30.8分钟，是球队明确的核心轮换与首发前锋。"
   },
   "CHI:jaylin sellers": {
     "important": false,
-    "checked_at": "2026-12-12T20:47:07.506219+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:47.724471+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/bulls-jaylin-sellers-strong-showing-off-bench/#1",
+    "evidence": "Jaylin Sellers持有双向合同，预计不会获得稳定出场时间，11月初以来仅出场5次，不属于常规轮换。"
   },
   "CHI:leonard miller": {
     "important": true,
-    "checked_at": "2026-12-12T20:47:07.506219+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:47.724461+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Leonard-Miller/NBA/150556/2026#1",
+    "evidence": "2025-26赛季在公牛出战27场，其中12场首发，场均23.1分钟得到11.7分5.8篮板，是球队重要的前场轮换。"
   },
   "CHI:norman powell": {
     "important": true,
-    "checked_at": "2026-12-12T20:47:07.506219+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:47.724466+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/bulls-norman-powell-drops-14-points-in-return/",
+    "evidence": "伤愈复出后出战26分钟得到14分，且被视为球队进攻端的第一或第二选择，角色重要性明确。"
   },
   "CHI:tobe awaka": {
-    "important": false,
-    "checked_at": "2026-12-12T20:47:07.506219+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:02:47.724454+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "Tobe Awaka与公牛签下的是双向合同，虽有报道称其可能获得一些出场时间，但无法确认其在2026年12月13日对阵中的具体轮换角色。"
   },
   "CLE:craig porter jr": {
-    "important": false,
-    "checked_at": "2026-12-12T01:52:21.466550+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:03:25.201438+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.fleaflicker.com/nba/news/items/craig-porter-jr-illness-available-saturday-451587",
+    "evidence": "仅有波特因生病被列为出战成疑后确认可出战的简短消息，缺乏其骑士队轮换角色或上场时间证据，无法判断重要性。"
   },
   "CLE:ernest udeh jr": {
     "important": false,
-    "checked_at": "2026-12-12T01:52:21.466550+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:30.892733+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://gleague.nba.com/player/1643640/ernest-udeh,-jr#1",
+    "evidence": "双向合同球员，主要效力于G联赛球队，在骑士队难以获得稳定轮换时间。"
   },
   "CLE:khalifa diop": {
     "important": false,
-    "checked_at": "2026-12-12T01:52:21.466550+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:30.892759+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/cavaliers/onsi/what-cavs-new-addition-khalifa-diop-brings-to-the-table-01m1hsknjh7e#1",
+    "evidence": "签下标准合同，但定位是替补内线深度，预计在板凳末端获得有限时间。"
   },
   "CLE:meleek thomas": {
     "important": true,
-    "checked_at": "2026-12-12T01:52:21.466550+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:30.892765+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/t/thomame01.html#1",
+    "evidence": "2026年次轮秀，新秀赛季已进入轮换，场均出战20分钟，是球队看重的年轻得分手。"
   },
   "CLE:naeqwan tomlin": {
-    "important": null,
-    "checked_at": "2026-12-12T01:52:21.466550+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:30.892770+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sportsfly.cbsistatic.com/nba/players/28955441/naeqwan-tomlin/#1",
+    "evidence": "因背伤归期未定，且受伤前也未被预计进入常规轮换，属于应急深度选项。"
   },
   "DEN:bryce hopkins": {
     "important": false,
-    "checked_at": "2026-12-12T02:44:03.504638+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:30.892775+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/nuggets/news/nuggets-sign-bryce-hopkins-to-two-way-contract#1",
+    "evidence": "双向合同新秀，在拥有争冠阵容的掘金队难以获得稳定上场时间。"
   },
   "DEN:cam whitmore": {
     "important": false,
-    "checked_at": "2026-12-12T02:44:03.504638+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:30.892780+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Cam-Whitmore/Summary/176080#1",
+    "evidence": "签下双向合同，赛季初仅出场2场，场均7.4分钟，不在主要轮换阵容中。"
   },
   "DEN:daron holmes ii": {
     "important": false,
-    "checked_at": "2026-12-12T02:29:09.491107+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:37.780182+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/h/holmeda01.html?&cf=1987#all_player_game_log_adv_post#1",
+    "evidence": "2026-27赛季仅为掘金出战3场，场均3.0分钟，属于轮换边缘球员。"
   },
   "DEN:spencer jones": {
     "important": false,
-    "checked_at": "2026-12-12T02:44:03.504638+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:37.780205+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/j/jonessp01.html?&cf=1987#all_projection#1",
+    "evidence": "2026-27赛季为掘金出战5场，场均17.8分钟但均为替补，角色尚不稳固。"
   },
   "DET:cade cunningham": {
     "important": true,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:02:40.053474+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/pistons/onsi/early-look-at-detroit-pistons-starters-bench-for-2026-27-nba-season-01kzff9ka29p#1",
+    "evidence": "2026-27赛季活塞明确的首发控球后卫，球队核心。截至2026年12月因右膝肌腱病变缺阵，但健康时是无可争议的首发和关键球员。"
   },
   "DET:jalen duren": {
     "important": true,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:02:40.053480+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/pistons/onsi/early-look-at-detroit-pistons-starters-bench-for-2026-27-nba-season-01kzff9ka29p#1",
+    "evidence": "2026-27赛季活塞明确的首发中锋；上赛季场均19.5分10.5篮板。2026-27赛季因右腿筋拉伤和左脚踝扭伤仅打1场，但健康时是球队内线核心。"
   },
   "DET:javonte green": {
     "important": false,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:02:43.918634+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/pistons-javonte-green-wont-play-sunday/",
+    "evidence": "Javonte Green因腹股沟伤势被列为2026年12月13日对阵步行者的比赛缺阵，不属于球队当日可依赖的重要轮换。"
   },
   "DET:paul reed": {
     "important": false,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:02:43.918672+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/pistons-paul-reed-remaining-out-sunday/",
+    "evidence": "Paul Reed因右脚踝扭伤被列为连续第二场缺阵，不属于球队当日对阵步行者的重要可用球员。"
   },
   "DET:taurean prince": {
     "important": false,
-    "checked_at": "2026-12-12T21:59:20.714864+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:02:43.918666+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/pacers/news/preview-pacers-pistons-261213",
+    "evidence": "Taurean Prince因右膝手术被列为缺阵，无法在2026年12月13日对阵步行者的比赛中出场。"
   },
   "DET:ugonna onyenso": {
     "important": false,
-    "checked_at": "2026-12-12T22:14:45.366611+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:43.918660+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sports.yahoo.com/nba/articles/detroit-pistons-receive-brutal-injury-003242098.html",
+    "evidence": "Ugonna Onyenso因G联赛任务被列为缺阵，不在活塞当日对阵步行者的可用阵容中。"
   },
   "GSW:charles bassey": {
     "important": true,
@@ -221,94 +338,155 @@
   },
   "GSW:deanthony melton": {
     "important": true,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:37.780215+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/m/meltode01.html?sr&cf=1987#1",
+    "evidence": "2026-27赛季为勇士出战20场其中8场首发，场均23.2分钟，是主要后场轮换。"
   },
   "GSW:draymond green": {
     "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-13T08:03:37.780221+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/g/greendr01.html?amp;amp;utm_campaign=2023-01-27_bbr&amp;amp;utm_source=fantomsportsindustries.com#1",
+    "evidence": "2026-27赛季为勇士出战12场全部首发，场均25.8分钟，是球队核心轮换。"
   },
   "GSW:jimmy butler iii": {
-    "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": null,
+    "checked_at": "2026-12-13T08:03:37.780227+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/b/butleji01.html?utm_campaign=Linker&amp;utm_source=direct&amp;utm_medium=linker-#1",
+    "evidence": "Butler因右膝前交叉韧带撕裂预计缺阵至2027年1-2月，2026年12月14日无法确认其当场比赛球队角色。"
   },
   "GSW:kristaps porzingis": {
     "important": false,
-    "checked_at": "2026-12-12T01:52:21.466550+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:41.232961+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.talkbasket.net/233513-kristaps-porzingis-gives-warriors-an-unusual-trade-option",
+    "evidence": "Porzingis本赛季尚未为勇士出场，因健康问题离队，仅作为交易筹码被讨论，不属于球队场上角色球员。"
   },
   "GSW:moses moody": {
     "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-13T08:03:41.232982+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/11/steve-kerr-gives-welcome-moses-moody-update/93187384007/",
+    "evidence": "主帅科尔明确表示Moody是重要球员，其防守、投篮和稳定性对球队很重要，但当前因伤归期未定。"
   },
   "IND:ben sheppard": {
-    "important": false,
-    "checked_at": "2026-12-12T22:14:45.366611+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:02:47.724448+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Ben-Sheppard/NBA/151867/2026#1",
+    "evidence": "2025-26赛季为步行者出战65场，其中20场首发，场均21.4分钟得到7.1分，是球队稳定的轮换球员。"
   },
   "IND:johnny furphy": {
     "important": false,
-    "checked_at": "2026-12-12T22:14:45.366611+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:43.918678+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/pacers-johnny-furphy-wont-play-sunday/",
+    "evidence": "Johnny Furphy因膝伤被列为缺阵，且本赛季尚未为步行者出场，不属于球队当日重要轮换。"
   },
   "IND:quenton jackson": {
     "important": true,
-    "checked_at": "2026-12-12T22:14:45.366611+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:47.724424+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Quenton-Jackson/NBA/131622/2026#1",
+    "evidence": "2025-26赛季为步行者出战49场，其中19场首发，场均18.3分钟得到9.1分2.9助攻，属于球队轮换阵容的重要成员。"
   },
   "IND:tyrese haliburton": {
-    "important": true,
-    "checked_at": "2026-12-12T22:14:45.366611+00:00",
-    "web_searched": false
+    "important": null,
+    "checked_at": "2026-12-13T08:02:43.918685+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/pacers-tyrese-haliburton-questionable-for-sunday-543255/",
+    "evidence": "Tyrese Haliburton因右小腿紧张被列为出战成疑，赛前状态未确定，无法仅凭现有信息确认其当日对球队的实际重要性。"
   },
   "LAC:bradley beal": {
-    "important": true,
-    "checked_at": "2026-12-12T23:25:45.894594+00:00",
-    "web_searched": false
+    "important": false,
+    "checked_at": "2026-12-13T08:02:53.831074+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.ocregister.com/2026/10/19/clippers-season-preview-a-closer-look-at-the-2026-27-roster/#1",
+    "evidence": "2026-27赛季开始前因右膝炎症缺席，角色被描述为可能缩减；虽有老将地位，但该场次无法确认其能上场并承担重要轮换角色。"
   },
   "LAC:cam christie": {
     "important": false,
-    "checked_at": "2026-12-12T23:25:45.894594+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:55.623012+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/c/chrisca02.html?&cf=1987#all_faq#3",
+    "evidence": "2026-27赛季在快船仅出场7场、场均5.0分钟，全部替补，属于轮换末端或双向球员，对球队重要性低。"
   },
   "LAC:jordan miller": {
-    "important": false,
-    "checked_at": "2026-12-12T23:25:45.894594+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:02:53.831091+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/m/millejo02.html?amp%3butm_campaign=2023-09-25_bbr&amp%3butm_source=vendettasportsmedia.com&utm_medium=linker#1",
+    "evidence": "2026年8月接受左肩手术，预计缺阵至少六个月，该场次无法确认其能出场；伤前本是快船替补轮换，但伤后角色无法判断。"
   },
   "LAC:nick martinelli": {
     "important": false,
-    "checked_at": "2026-12-12T23:25:45.894594+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:53.831085+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.foxsports.com/nba/nick-martinelli-player#1",
+    "evidence": "双向合同球员，2026-27赛季主要效力G League，NBA出场时间极少（如单场6分钟），不属于快船常规轮换。"
   },
   "LAC:yanic konan niederhauser": {
     "important": false,
-    "checked_at": "2026-12-12T23:25:45.894594+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:53.831098+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/k/konanya01.html?&cf=1987#1",
+    "evidence": "2026-27赛季复出后仅出战4场，场均13分钟且0首发；因犯规问题难以获得稳定时间，属于替补边缘内线。"
   },
   "MEM:cameron boozer": {
     "important": true,
-    "checked_at": "2026-12-12T00:57:01.952084+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:41.232989+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sports.yahoo.com/nba/articles/grizzlies-cameron-boozer-gets-court-033038606.html",
+    "evidence": "Boozer是2026年探花秀，受伤前首发全部16场，场均16.6分9.2篮板5.3助攻，是球队核心轮换。"
   },
   "MEM:gg jackson": {
-    "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-13T08:03:41.232994+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/j/jacksgg01.html?&cf=1987#all_contract#1",
+    "evidence": "GG Jackson本赛季仅出战12场且多为替补，因脚部骨折将缺阵约三个月，不在当前轮换中。"
   },
   "MEM:karim lopez": {
     "important": false,
-    "checked_at": "2026-12-12T00:57:01.952084+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:41.233000+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/grizzlies-karim-lopez-back-with-grizzlies/",
+    "evidence": "Lopez此前在NBA出场时间均不足5分钟，主要在发展联盟锻炼，且近期受腿筋伤势困扰，不属于NBA轮换。"
   },
   "MEM:richie saunders": {
-    "important": null,
-    "checked_at": "2026-12-12T00:57:01.952084+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:41.233005+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/grizzlies/news/grizzlies-sign-richie-saunders-to-two-way-contract#1",
+    "evidence": "Saunders签的是双向合同，且因膝盖伤势被列为缺阵，无法确认其在灰熊常规轮换中的角色。"
   },
   "MEM:ty jerome": {
     "important": true,
-    "checked_at": "2026-12-12T00:57:01.952084+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:44.459342+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/2268642/ty-jerome/#1",
+    "evidence": "2026-27赛季为灰熊首发，场均29.2分钟得21.9分4.8助攻，是球队主要进攻选择，角色重要。"
   },
   "MIA:giannis antetokounmpo": {
     "important": true,
@@ -317,109 +495,179 @@
   },
   "MIA:klay thompson": {
     "important": true,
-    "checked_at": "2026-12-12T02:09:07.659526+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:44.459370+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Klay-Thompson/GameLogs/4717/All#1",
+    "evidence": "2026-27赛季为热火首发得分后卫，近期比赛均以首发身份出场，场均约24分钟，属主要轮换。"
   },
   "MIA:pelle larsson": {
     "important": true,
-    "checked_at": "2026-12-12T02:09:07.659526+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:44.459375+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/player/1641796/misc#1",
+    "evidence": "2026-27赛季为热火出战13场，场均28.4分钟，其中首发4场、替补9场，是主要轮换球员。"
   },
   "MIL:bogoljub markovic": {
     "important": false,
-    "checked_at": "2026-12-12T00:57:01.952084+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:44.459381+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/bucks-bogoljub-markovic-recalled-from-g-league-538255/#onetrust-pc-sdk#1",
+    "evidence": "2026-27赛季在雄鹿仅出场5分钟得2分1篮板，大部分时间在发展联盟，NBA角色极为有限。"
   },
   "MIL:gary trent jr": {
-    "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-13T08:03:44.459386+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/2892264/gary-trent-jr/#1",
+    "evidence": "2026-27赛季在雄鹿场均仅11.7分钟得4.1分，仅出战10场，已跌出主要轮换。"
   },
   "MIL:kam jones": {
-    "important": null,
-    "checked_at": "2026-12-12T00:50:59.665252+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:50.404368+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://gleague.nba.com/news/milwaukee-bucks-sign-kam-jones-to-a-two-way-contract#1",
+    "evidence": "Kam Jones与雄鹿签的是双向合同，2026-27赛季在NBA轮换中无稳定角色，2026-12-14前后无证据显示其为球队重要轮换。"
   },
   "MIL:kasparas jakucionis": {
-    "important": true,
-    "checked_at": "2026-12-12T00:50:59.665252+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:50.404392+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://eu.jsonline.com/story/sports/nba/bucks/2026/12/12/milwaukee-bucks-guard-kasparas-jakuionis-to-spend-time-in-the-g-league/93210441007/",
+    "evidence": "2026年12月11日报道称Kasparas Jakucionis被下放至G联赛至少三场，且此前有DNP和仅出场3分44秒的情况，2026-12-14不在雄鹿轮换中。"
   },
   "MIL:kyle kuzma": {
     "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-13T08:03:50.404398+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/bucks/onsi/3-winners-3-losers-from-bucks-depressing-effort-in-taylor-jenkins-return-to-memphis-01m9p4db91se",
+    "evidence": "Kyle Kuzma因右内收肌酸痛缺席2026-12-12比赛，但此前他是雄鹿首发级别球员，缺阵直接导致Pete Nance顶替首发，显示其球队重要性。"
   },
   "MIL:myles turner": {
     "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-13T08:03:50.404404+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://bucswire.usatoday.com/story/sports/nba/bucks/2026/12/12/milwaukee-bucks-vs-memphis-grizzlies-taylor-jenkins-returns-to-memphis-for-first-time/93192796007/",
+    "evidence": "Myles Turner是雄鹿首发中锋，伤前场均6.4篮板、盖帽数联盟第二，其缺阵显著影响球队内线防守和篮板，属于重要轮换。"
   },
   "MIN:anthony edwards": {
     "important": true,
-    "checked_at": "2026-12-12T02:29:09.491107+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:50.404410+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/suns/onsi/phoenix-suns-make-final-luke-kennard-decision-minnesota-timberwolves",
+    "evidence": "Anthony Edwards因右膝关节镜手术被列入2026-12-12伤病名单，是森林狼核心球员，其缺阵被明确列为球队缺少的轮换球员之一。"
   },
   "MIN:donte divincenzo": {
-    "important": null,
-    "checked_at": "2026-12-12T02:29:09.491107+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:03:50.404415+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/timberwolves/onsi/3-areas-donte-divincenzo-will-help-timberwolves-most-when-back-01m9efvxd2re",
+    "evidence": "Donte DiVincenzo上赛季为森林狼首发82场、总出场超2500分钟，2026-12月仍处于跟腱修复术后恢复期，复出后预计进入主要轮换，属于重要球员。"
   },
   "MIN:jaylen clark": {
-    "important": null,
-    "checked_at": "2026-12-12T02:09:07.659526+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:54.113994+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/timberwolves/onsi/jaylen-clark-looming-return-stirs-larger-timberwolves-question-01m9esznmmww",
+    "evidence": "Jaylen Clark因右腿筋拉伤自11月14日起缺阵，伤前场均14.5分钟是轮换成员；但报道分析其复出后预计将掉出轮换，重要性有限。"
   },
   "MIN:joan beringer": {
-    "important": false,
-    "checked_at": "2026-12-12T02:09:07.659526+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:03:54.114017+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/joan-beringer-knee-is-out-vs-suns-on-saturday",
+    "evidence": "Joan Beringer是森林狼替补中锋，在Gobert缺阵时曾首发并出战40分钟；虽因膝伤缺阵，但健康时是稳定的轮换内线。"
   },
   "MIN:lamelo ball": {
     "important": true,
-    "checked_at": "2026-12-12T02:09:07.659526+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:54.114024+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.talkbasket.net/233577-lamelo-ball-injury-update-ahead-of-suns",
+    "evidence": "LaMelo Ball是森林狼主力控卫，赛季场均28.5分钟得到17.3分5.7助攻；虽因脚踝扭伤缺阵，但健康时是球队核心轮换。"
   },
   "MIN:rocco zikarsky": {
-    "important": false,
-    "checked_at": "2026-12-12T02:29:09.491107+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:03:54.114030+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://x.com/Twolves_PR/status/2131915218695672247?s=20",
+    "evidence": "Rocco Zikarsky为双向合同球员，仅出现在伤病名单中，缺乏其在本赛季球队轮换中角色的明确证据。"
   },
   "MIN:terrence shannon jr": {
     "important": true,
-    "checked_at": "2026-12-12T18:28:22.918619+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:54.114036+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/timberwolves-terrence-shannon-now-questionable-for-saturday/",
+    "evidence": "Terrence Shannon Jr.在Edwards和Ball缺阵期间连续首发6场，扮演重要角色；虽因手腕挫伤出战成疑，但健康时是主要轮换。"
   },
   "NOP:aj johnson": {
     "important": false,
-    "checked_at": "2026-12-13T00:29:42.778383+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:04.348757+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/pelicans-aj-johnson-recalled-from-g-league-542226/#1",
+    "evidence": "AJ Johnson本赛季未获有意义出场时间，7次出场均为第二阵容选项，并多次被下放至发展联盟。"
   },
   "NOP:bennedict mathurin": {
     "important": false,
-    "checked_at": "2026-12-13T00:29:42.778383+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:04.348765+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sports.ndtv.com/us/nba/16m-pelicans-star-bennedict-mathurin-reportedly-wants-out-after-blockbuster-trade-12453784",
+    "evidence": "Bennedict Mathurin本赛季仅出战13场，场均14.5分钟得5.1分，角色边缘化且已传出交易流言。"
   },
   "NOP:jaron pierre jr": {
     "important": false,
-    "checked_at": "2026-12-13T00:29:42.778383+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:04.348777+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.talkbasket.net/228260-jaron-pierre-jr-on-59-minute-day-i-wish-we-would-have-went-to-overtime#1",
+    "evidence": "Jaron Pierre Jr.作为新秀本赛季仅3次NBA出场，场均5.7分，主要在发展联盟锻炼，NBA角色有限。"
   },
   "NOP:julian reese": {
-    "important": false,
-    "checked_at": "2026-12-13T00:29:42.778383+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:03:04.348783+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://gleague.nba.com/player/1642882/julian-reese#1",
+    "evidence": "Julian Reese与鹈鹕签下双向合同，主要效力于发展联盟，暂无NBA轮换角色的明确证据。"
   },
   "NOP:karlo matkovic": {
-    "important": false,
-    "checked_at": "2026-12-13T00:29:42.778383+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:03:04.348771+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/pelicans/news/karlo-matkovic-providing-big-boost-as-starter-sparking-pelicans-to-three-straight-wins#1",
+    "evidence": "Karlo Matkovic进入首发后帮助球队取得三连胜，首发期间场均15.0分6.7篮板，是球队重要轮换。"
   },
   "NOP:malik dia": {
     "important": false,
-    "checked_at": "2026-12-13T00:29:42.778383+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:04.348733+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/team/1610612740/onoffcourt-advanced?Season=2026-27&DateTo=11%2F24%2F2026#1",
+    "evidence": "Malik Dia在2026-27赛季仅获得2次出场、共9分钟时间，属于轮换末端球员。"
   },
   "NYK:jordan clarkson": {
-    "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-13T08:03:54.114042+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://hothothoops.com/2026/12/12/miami-heat-face-knicks-weekend-showdown-how-watch-preview/",
+    "evidence": "Jordan Clarkson因足底筋膜炎缺阵，且尼克斯预计首发为Brunson、Shamet、Bridges、Hart、Towns，Clarkson不在球队本场轮换计划中。"
   },
   "NYK:miles mcbride": {
     "important": true,
@@ -436,28 +684,43 @@
   },
   "OKC:chet holmgren": {
     "important": true,
-    "checked_at": "2026-12-12T23:40:45.054721+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:02:29.545161+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.heraldonline.com/sports/article318528416.html",
+    "evidence": "Chet Holmgren是雷霆重要内线，但本场因右膝伤势恢复被列为out，无法出战；其球队角色重要，不过当场比赛不参与。"
   },
   "OKC:jalen williams": {
     "important": true,
-    "checked_at": "2026-12-12T23:40:45.054721+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:02:40.053467+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://torontosun.com/sports/basketball/nba/toronto-raptors/shai-gilgeous-alexander-thunder-collapsed-wont-win-third-straight-mvp",
+    "evidence": "被描述为雷霆第二好的球员、2025年冠军阵容的关键贡献者；2026-27赛季因左脚踝手术长期缺阵，但健康时是球队核心之一。"
   },
   "OKC:josh dix": {
     "important": false,
-    "checked_at": "2026-12-13T00:15:05.199181+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:32.024228+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/teams/OKC/2027.html?cf=1987&cf=1987#2",
+    "evidence": "在雷霆常规赛出场11次且全部为替补，场均仅15.7分钟，属于深度轮换或边缘球员，并非球队核心轮换。"
   },
   "OKC:micah peavy": {
     "important": false,
-    "checked_at": "2026-12-13T00:15:05.199181+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:40.053440+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/thunder/news/peavy-261024#1",
+    "evidence": "2026年10月与雷霆签下双向合同，属于阵容深度末端球员；虽有少量首发记录（因球队伤病），但整体角色为边缘轮换，重要性较低。"
   },
   "OKC:thomas sorber": {
     "important": null,
-    "checked_at": "2026-12-12T23:40:45.054721+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:35.427864+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "2025年首轮秀，因ACL撕裂缺席整个2025-26赛季，截至2026年12月13日尚无NBA出场记录，无法确认其在雷霆的球队角色。"
   },
   "ORL:alex morales": {
     "important": false,
@@ -471,8 +734,11 @@
   },
   "ORL:izaiyah nelson": {
     "important": null,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:01.670310+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "Izaiyah Nelson是2026年选秀第51顺位新秀，2026年6月才被交易至魔术，在2026-12-14时的新秀赛季球队角色（是否进入轮换）缺乏足够信息判断。"
   },
   "ORL:jonathan isaac": {
     "important": true,
@@ -485,12 +751,19 @@
   },
   "ORL:paolo banchero": {
     "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-13T08:04:06.745525+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/magic/onsi/why-magic-should-and-shouldn-t-stick-with-double-big-lineup-when-paolo-banchero-returns-01m9gfgrx53h",
+    "evidence": "文章将Banchero列为复出后的首发前锋，并讨论其与双塔阵容的搭配，是魔术核心球员。"
   },
   "PHI:ariel hukporti": {
     "important": false,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:06.745547+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/h/hukpoar01.html?cf=1987&cf=1987#1",
+    "evidence": "2026年10月跟腱断裂，赛季报销，无法为76人上场。"
   },
   "PHI:dean wade": {
     "important": false,
@@ -509,33 +782,51 @@
   },
   "PHX:drew timme": {
     "important": false,
-    "checked_at": "2026-12-13T01:21:12.481482+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:13.578003+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/team/1610612756/historic-roster#1",
+    "evidence": "Drew Timme本赛季仅在发展联盟效力，未进入太阳轮换，对球队无重要性。"
   },
   "PHX:duop reath": {
     "important": false,
-    "checked_at": "2026-12-13T01:21:12.481482+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:13.578026+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/2268208/duop-reath/#1",
+    "evidence": "Duop Reath为双向合同球员，仅作为替补中锋的备选，且太阳常打小阵容使其上场时间极少，角色边缘化。"
   },
   "PHX:luke kennard": {
     "important": false,
-    "checked_at": "2026-12-12T02:29:09.491107+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:13.578032+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/suns/onsi/phoenix-suns-make-final-luke-kennard-decision-minnesota-timberwolves",
+    "evidence": "Luke Kennard因背伤连续缺阵，且场均仅7.3分、投篮命中率低迷，主要作为替补射手，对球队重要性有限。"
   },
   "PHX:mark williams": {
-    "important": null,
-    "checked_at": "2026-12-12T02:29:09.491107+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:04:13.578038+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sports.yahoo.com/nba/articles/timberwolves-vs-suns-injury-report-002353637.html",
+    "evidence": "Mark Williams因左肩手术长期缺阵，无法为球队提供场上贡献，就当前球队角色而言无重要性。"
   },
   "POR:damian lillard": {
     "important": true,
-    "checked_at": "2026-12-12T03:29:10.331417+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:13.578043+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/news/hawks-visit-trail-blazers-looking-to-bounce-back/",
+    "evidence": "Damian Lillard是开拓者核心后卫，球队在他出战时12胜6负、缺阵时仅3胜3负，其重要性显著。"
   },
   "POR:hansen yang": {
     "important": false,
-    "checked_at": "2026-12-12T03:29:10.331417+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:13.578049+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/trail-blazers-yang-hansen-available-to-play/",
+    "evidence": "Hansen Yang即便恢复健康，也被明确指出本赛季在开拓者轮换中无足轻重。"
   },
   "POR:jrue holiday": {
     "important": true,
@@ -554,8 +845,11 @@
   },
   "SAC:ben simmons": {
     "important": null,
-    "checked_at": "2026-12-13T01:21:12.481482+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:07.771027+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "2026-27赛季开始前跟腱撕裂赛季报销，无法确认其在2026年12月13日比赛时的球队角色。"
   },
   "SAC:jonathan mogbo": {
     "important": false,
@@ -564,130 +858,210 @@
   },
   "SAC:keegan murray": {
     "important": true,
-    "checked_at": "2026-12-13T01:21:12.481482+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:03:12.322481+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/kings-keegan-murray-questionable-for-sunday-543281/",
+    "evidence": "Murray是国王核心轮换，赛季场均31.3分钟，近期连续多场出战超过30分钟，属于球队重要球员。"
   },
   "SAC:sean pedulla": {
-    "important": null,
-    "checked_at": "2026-12-13T01:21:12.481482+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:12.322504+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sports.yahoo.com/nba/articles/michael-porter-jr-not-orleans-022715657.html",
+    "evidence": "Pedulla为国王双向合同球员，该场比赛因G League任务被列为缺阵，不在球队常规轮换中。"
   },
   "SAS:deaaron fox": {
     "important": true,
-    "checked_at": "2026-12-12T23:25:45.894594+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:03:00.714446+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/team/1610612759/players-traditional?PerMode=Per36&SeasonType=Regular+Season&dir=D&sort=AST#1",
+    "evidence": "福克斯2026-27赛季为马刺出战19场，场均出场时间可观，是球队首发控卫和主要持球手，属于核心轮换。"
   },
   "SAS:dylan harper": {
     "important": true,
-    "checked_at": "2026-12-12T00:50:59.665252+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:03:00.714469+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/team/1610612759/players-traditional?PerMode=Totals&SeasonType=Regular+Season&dir=D&sort=PLUS_MINUS#1",
+    "evidence": "迪伦·哈珀为马刺出战17场，总出场时间527分钟，是球队重要轮换，且NBA杯决赛带伤首发，显示其重要性。"
   },
   "SAS:jayden quaintance": {
-    "important": null,
-    "checked_at": "2026-12-12T00:50:59.665252+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:03:00.714490+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://local.newsbreak.com/air-alamo-316684586/4881001200234-jayden-quaintance-s-rookie-role-could-prove-spurs-right-about-no-20#1",
+    "evidence": "杰登·昆坦斯是2026年首轮20号秀，预计作为替补内线每场获得约9-10分钟，属于边缘轮换，重要性较低。"
   },
   "SAS:keldon johnson": {
-    "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-13T08:03:00.714483+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://hoopsnightly.com/teams/spurs/news/2026-12-12-the-shift",
+    "evidence": "凯尔登·约翰逊因右腿筋伤势缺阵，预计1月1日回归，12月13日比赛无法出场，对当场比赛无实际贡献。"
   },
   "SAS:luke kornet": {
-    "important": false,
-    "checked_at": "2026-12-12T00:50:59.665252+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:04:17.514206+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/luke-kornet-personal-absent-from-injury-report",
+    "evidence": "Luke Kornet是马刺的常规替补中锋，若文班亚马缺阵则需承担更多内线时间，场均15.1分钟属稳定轮换。"
   },
   "SAS:tobias harris": {
-    "important": false,
-    "checked_at": "2026-12-12T00:50:59.665252+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:03:00.714477+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/spurs/onsi/tobias-harris-could-make-spurs-debut-sunday-against-clippers",
+    "evidence": "哈里斯因小腿拉伤赛季尚未出战，虽预计复出后进入轮换，但截至该日期无法确认其实际球队角色和重要性。"
   },
   "SAS:victor wembanyama": {
     "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-13T08:03:00.714496+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/team/1610612759/players-traditional?PerMode=Totals&SeasonType=Regular+Season&dir=D&sort=PLUS_MINUS#1",
+    "evidence": "文班亚马为马刺出战20场，总出场时间615分钟全队最高，是球队绝对核心和首发，重要性极高。"
   },
   "TOR:collin murrayboyles": {
     "important": true,
-    "checked_at": "2026-12-12T22:33:48.975481+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:29.545144+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sports.yahoo.com/nba/articles/raptors-collin-murray-boyles-announcement-233853691.html",
+    "evidence": "Collin Murray-Boyles本赛季出战20场，场均23.5分钟得到10.0分5.1篮板，是猛龙前场重要轮换；本场因左胫骨挫伤出战成疑，但其常规角色具有实质重要性。"
   },
   "TOR:jaden bradley": {
     "important": false,
-    "checked_at": "2026-12-12T22:33:48.975481+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:24.024558+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sportsfly.cbsistatic.com/nba/players/28955135/jaden-bradley/#1",
+    "evidence": "Jaden Bradley是猛龙的双向合同新秀，主要在G联赛打球，NBA报道多次指出他 unlikely to play a meaningful role，尚未进入球队稳定轮换。"
   },
   "TOR:kawhi leonard": {
     "important": true,
-    "checked_at": "2026-12-12T22:33:48.975481+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:02:29.545118+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.thecanadianpressnews.ca/sports/raptors-star-kawhi-leonard-on-recovery-from-knee-swelling-its-very-frustrating/article_383d612f-c099-5b15-8798-527558af4b0b.html",
+    "evidence": "Kawhi Leonard是猛龙核心球星，本赛季前两场均首发，但因左膝肿胀已连续缺阵20余场，本场确定无法出战；其球队地位为绝对主力，但当场比赛无法上场。"
   },
   "TOR:kevin mccullar jr": {
-    "important": null,
-    "checked_at": "2026-12-12T22:33:48.975481+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:02:32.024198+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.kansascity.com/site-services/newsletters/rock-chalk-report-newsletter/article317950789.html#1",
+    "evidence": "双向合同球员，主要效力于猛龙905发展联盟球队；报道明确指出除非猛龙遭遇多名伤病，否则他很难获得上场时间，角色边缘。"
   },
   "TOR:malachi smith": {
-    "important": null,
-    "checked_at": "2026-12-12T22:33:48.975481+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:02:32.024222+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/s/smithma02.html?&cf=1987#header#1",
+    "evidence": "同样是双向合同球员，在猛龙NBA常规赛中仅出场2次、总计2分钟，属于轮换末端之外的球员。"
   },
   "TOR:trayce jacksondavis": {
-    "important": false,
-    "checked_at": "2026-12-12T22:33:48.975481+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:02:24.024565+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.thestar.com/sports/doug-smiths-sports-blog/raptors-mailbag-who-makes-the-10-man-rotation-when-everyone-is-healthy/article_b349cfc3-f2e0-41fe-808f-4801a5ef544c.html#1",
+    "evidence": "Trayce Jackson-Davis被多伦多当地记者视为猛龙10人轮换的边缘成员（第9或第10人），场均预计10-14分钟，属于球队轮换深度的一部分。"
   },
   "UTA:harrison ingram": {
-    "important": null,
-    "checked_at": "2026-12-12T02:59:04.284195+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:04:17.514228+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.rotowire.com/basketball/headlines/harrison-ingram-news-double-doubles-versus-santa-cruz-542960",
+    "evidence": "Harrison Ingram为爵士双向合同球员，主要效力发展联盟，尚未在NBA获得实质机会，且被列为G League缺阵。"
   },
   "UTA:jaren jackson jr": {
-    "important": true,
-    "checked_at": "2026-12-12T02:59:04.284195+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:04:17.514235+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "Jaren Jackson Jr被列为因右膝MCL撕裂缺阵，但无法确认其在所标注的爵士队2026年12月14日比赛中的实际角色，资料不足。"
   },
   "UTA:jonas aidoo": {
     "important": false,
-    "checked_at": "2026-12-12T02:44:03.504638+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:25.777444+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.yardbarker.com/nba/articles/utah_jazz_sign_familiar_center_as_frontcourt_injuries_pile_up/s1_16742_44569961#1",
+    "evidence": "Jonas Aidoo于2026年11月与爵士签下双向合同，但报道明确指出他预计不会成为内线轮换的固定成员，仅是伤病潮下的深度补充。截至2026年12月初，他仅获得1分28秒的出场时间，属于边缘轮换之外。"
   },
   "UTA:josh green": {
-    "important": false,
-    "checked_at": "2026-12-12T02:44:03.504638+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:04:23.368395+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Josh-Green/NBA/107565/#1",
+    "evidence": "2026-27赛季为爵士出战17场，其中10场首发，场均20.1分钟，属于主要轮换球员。"
   },
   "UTA:jusuf nurkic": {
     "important": true,
-    "checked_at": "2026-12-12T02:59:04.284195+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:23.368417+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/n/nurkiju01.html?amp;utm_campaign=2023-10-29_bbr&amp;utm_source=theresourcenexus.com&cf=1987#1",
+    "evidence": "2026-27赛季为爵士出战5场且全部首发，场均20.2分钟，属于首发轮换球员。"
   },
   "UTA:kobe bufkin": {
     "important": false,
-    "checked_at": "2026-12-12T02:44:03.504638+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:23.368423+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/player/1641723/traditional#1",
+    "evidence": "2026-27赛季仅出战3场，场均7.8分钟，属于替补边缘球员，不在主要轮换中。"
   },
   "UTA:svi mykhailiuk": {
-    "important": false,
-    "checked_at": "2026-12-12T02:59:04.284195+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:04:23.368428+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/player/1629004/misc#1",
+    "evidence": "2026-27赛季为爵士出战20场，场均20.1分钟，属于常规轮换球员。"
   },
   "WAS:deandre ayton": {
     "important": false,
-    "checked_at": "2026-12-12T17:31:37.958202+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:23.368434+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/2891991/deandre-ayton/#1",
+    "evidence": "2026-27赛季在奇才场均仅12.7分钟，且已跌出轮换，过去多场比赛出场时间不足15分钟，属于边缘替补。"
   },
   "WAS:jamir watkins": {
-    "important": false,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:04:28.587851+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://api-hub-uat.nba.com/player/1642364/jamir-watkins/profile#1",
+    "evidence": "在2026年3月连续获得首发或主要轮换时间，多场比赛出场18-31分钟，是奇才该阶段防守端的重要轮换球员。"
   },
   "WAS:justin champagnie": {
-    "important": false,
-    "checked_at": "2026-12-12T01:08:48.716424+00:00",
-    "web_searched": true
+    "important": true,
+    "checked_at": "2026-12-13T08:04:28.587875+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/3142275/justin-champagnie/#1",
+    "evidence": "2026-27赛季初为奇才替补席出场时间最多的球员之一，场均约18-20分钟，是第二阵容的关键角色球员。"
   },
   "WAS:tristan vukcevic": {
     "important": false,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:04:28.587882+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/29118351/tristan-vukcevic/#1",
+    "evidence": "2026-27赛季奇才前场拥挤，武克切维奇预计难以进入常规轮换，且因髋部伤势缺席赛季初比赛。"
   }
 }
