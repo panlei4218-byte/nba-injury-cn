@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-13T08:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_45AM.pdf",
+  "reported_at": "2026-12-13T09:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_45AM.pdf",
   "games": [
     {
       "game_date": "2026-12-13",
@@ -17,6 +17,14 @@
               "reason_en": "Rest",
               "player_zh": "保罗·乔治",
               "reason_zh": "轮休",
+              "important": true
+            },
+            {
+              "player_en": "Payton Pritchard",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons",
+              "player_zh": "佩顿·普里查德",
+              "reason_zh": "个人原因",
               "important": true
             },
             {
@@ -795,5 +803,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-13T14:11:52+00:00"
+  "website_updated_at": "2026-12-13T14:53:40+00:00"
 }
