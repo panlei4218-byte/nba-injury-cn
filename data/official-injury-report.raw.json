@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T20:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_15PM.pdf",
-  "requested_at": "2026-12-13T01:52:01.065872+00:00",
+  "reported_at": "2026-12-12T20:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_45PM.pdf",
+  "requested_at": "2026-12-13T02:09:46.367889+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -487,12 +487,12 @@
             },
             {
               "player_en": "Svi Mykhailiuk",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Calf Strain"
             },
             {
               "player_en": "Jusuf Nurkic",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             }
           ],
@@ -563,7 +563,7 @@
             },
             {
               "player_en": "Damian Lillard",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Calf Injury Management"
             },
             {
@@ -573,7 +573,7 @@
             },
             {
               "player_en": "Hansen Yang",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             }
           ],
