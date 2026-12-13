@@ -1,586 +1,8 @@
 {
-  "reported_at": "2026-12-12T23:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_11_00PM.pdf",
-  "requested_at": "2026-12-13T04:51:08.465614+00:00",
+  "reported_at": "2026-12-13T00:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_12_00AM.pdf",
+  "requested_at": "2026-12-13T05:13:51.001489+00:00",
   "games": [
-    {
-      "game_date": "2026-12-12",
-      "matchup": "MIL@MEM",
-      "time_et": "05:00 (ET)",
-      "teams": [
-        {
-          "name_en": "Milwaukee Bucks",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Kasparas Jakucionis",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment"
-            },
-            {
-              "player_en": "Kam Jones",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Kyle Kuzma",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Adductor soreness"
-            },
-            {
-              "player_en": "Bogoljub Markovic",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment"
-            },
-            {
-              "player_en": "Gary Trent Jr.",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Adductor soreness"
-            },
-            {
-              "player_en": "Myles Turner",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right MCL Sprain"
-            }
-          ],
-          "name_zh": "密尔沃基雄鹿"
-        },
-        {
-          "name_en": "Memphis Grizzlies",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Cameron Boozer",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Medial Ankle Sprain"
-            },
-            {
-              "player_en": "GG Jackson",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture"
-            },
-            {
-              "player_en": "Ty Jerome",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Hamstring Strain"
-            },
-            {
-              "player_en": "Karim Lopez",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Hamstring Strain"
-            },
-            {
-              "player_en": "Richie Saunders",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Knee Surgery"
-            }
-          ],
-          "name_zh": "孟菲斯灰熊"
-        }
-      ]
-    },
-    {
-      "game_date": "2026-12-12",
-      "matchup": "CHA@WAS",
-      "time_et": "07:00 (ET)",
-      "teams": [
-        {
-          "name_en": "Charlotte Hornets",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Michael Ajayi",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Kylan Boswell",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "PJ Hall",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Kon Knueppel",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Hamstring Strain"
-            },
-            {
-              "player_en": "Liam McNeeley",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment"
-            },
-            {
-              "player_en": "Hannes Steinbach",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment"
-            }
-          ],
-          "name_zh": "夏洛特黄蜂"
-        },
-        {
-          "name_en": "Washington Wizards",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Deandre Ayton",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Illness"
-            },
-            {
-              "player_en": "Justin Champagnie",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Foot Surgery"
-            },
-            {
-              "player_en": "Tristan Vukcevic",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Hip Impingement"
-            },
-            {
-              "player_en": "Jamir Watkins",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left ACL Repair / Surgery"
-            }
-          ],
-          "name_zh": "华盛顿奇才"
-        }
-      ]
-    },
-    {
-      "game_date": "2026-12-12",
-      "matchup": "ORL@PHI",
-      "time_et": "07:30 (ET)",
-      "teams": [
-        {
-          "name_en": "Orlando Magic",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Paolo Banchero",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right High Ankle Sprain"
-            },
-            {
-              "player_en": "Colin Castleton",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Jonathan Isaac",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Knee Injury Management"
-            },
-            {
-              "player_en": "Alex Morales",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Thumb Sprain"
-            },
-            {
-              "player_en": "Izaiyah Nelson",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Ankle injury recovery"
-            },
-            {
-              "player_en": "Noah Penda",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Partially torn hamstring"
-            }
-          ],
-          "name_zh": "奥兰多魔术"
-        },
-        {
-          "name_en": "Philadelphia 76ers",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Jaylen Brown",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Hamstring Injury Management"
-            },
-            {
-              "player_en": "Justin Edwards",
-              "status_en": "Available",
-              "reason_en": "-"
-            },
-            {
-              "player_en": "Ariel Hukporti",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Achilles Tendon Rupture / Tear"
-            },
-            {
-              "player_en": "Dean Wade",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Hamstring Injury Management"
-            }
-          ],
-          "name_zh": "费城76人"
-        }
-      ]
-    },
-    {
-      "game_date": "2026-12-12",
-      "matchup": "GSW@CLE",
-      "time_et": "08:00 (ET)",
-      "teams": [
-        {
-          "name_en": "Golden State Warriors",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Charles Bassey",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Left Quadriceps Soreness"
-            },
-            {
-              "player_en": "Jimmy Butler III",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
-            },
-            {
-              "player_en": "Draymond Green",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Shoulder Impingement"
-            },
-            {
-              "player_en": "De'Anthony Melton",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Right Low Back Tightness"
-            },
-            {
-              "player_en": "Moses Moody",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery"
-            },
-            {
-              "player_en": "Kristaps Porzingis",
-              "status_en": "Out",
-              "reason_en": "Not With Team"
-            }
-          ],
-          "name_zh": "金州勇士"
-        },
-        {
-          "name_en": "Cleveland Cavaliers",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Khalifa Diop",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment"
-            },
-            {
-              "player_en": "Craig Porter Jr.",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Illness"
-            },
-            {
-              "player_en": "Meleek Thomas",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Illness"
-            },
-            {
-              "player_en": "Nae'Qwan Tomlin",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Low Back Stress Reaction"
-            },
-            {
-              "player_en": "Ernest Udeh Jr.",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            }
-          ],
-          "name_zh": "克利夫兰骑士"
-        }
-      ]
-    },
-    {
-      "game_date": "2026-12-12",
-      "matchup": "NYK@MIA",
-      "time_et": "08:30 (ET)",
-      "teams": [
-        {
-          "name_en": "New York Knicks",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "OG Anunoby",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Right Hamstring Strain"
-            },
-            {
-              "player_en": "Jordan Clarkson",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Plantar Fasciitis"
-            },
-            {
-              "player_en": "Miles McBride",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Athletic Pubalgia"
-            }
-          ],
-          "name_zh": "纽约尼克斯"
-        },
-        {
-          "name_en": "Miami Heat",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Giannis Antetokounmpo",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Left Toe Soreness"
-            },
-            {
-              "player_en": "Pelle Larsson",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Ankle Sprain"
-            },
-            {
-              "player_en": "Klay Thompson",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Left Ankle Sprain"
-            }
-          ],
-          "name_zh": "迈阿密热火"
-        }
-      ]
-    },
-    {
-      "game_date": "2026-12-12",
-      "matchup": "MIN@PHX",
-      "time_et": "09:00 (ET)",
-      "teams": [
-        {
-          "name_en": "Minnesota Timberwolves",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "LaMelo Ball",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Ankle Sprain"
-            },
-            {
-              "player_en": "Joan Beringer",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Knee Soreness"
-            },
-            {
-              "player_en": "Jaylen Clark",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Hamstring Strain"
-            },
-            {
-              "player_en": "Donte DiVincenzo",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
-            },
-            {
-              "player_en": "Anthony Edwards",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Knee Arthroscopy"
-            },
-            {
-              "player_en": "Terrence Shannon Jr",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Wrist Contusion"
-            },
-            {
-              "player_en": "Rocco Zikarsky",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            }
-          ],
-          "name_zh": "明尼苏达森林狼"
-        },
-        {
-          "name_en": "Phoenix Suns",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Luke Kennard",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Cervical Thoracic Soreness"
-            },
-            {
-              "player_en": "Duop Reath",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Drew Timme",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Mark Williams",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Shoulder Surgery"
-            }
-          ],
-          "name_zh": "菲尼克斯太阳"
-        }
-      ]
-    },
-    {
-      "game_date": "2026-12-12",
-      "matchup": "DEN@UTA",
-      "time_et": "09:30 (ET)",
-      "teams": [
-        {
-          "name_en": "Denver Nuggets",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "DaRon Holmes II",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment"
-            },
-            {
-              "player_en": "Bryce Hopkins",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Spencer Jones",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Thumb Sprain"
-            },
-            {
-              "player_en": "Cam Whitmore",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            }
-          ],
-          "name_zh": "丹佛掘金"
-        },
-        {
-          "name_en": "Utah Jazz",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Jonas Aidoo",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Kobe Bufkin",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Josh Green",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Ankle Sprain"
-            },
-            {
-              "player_en": "Harrison Ingram",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Jaren Jackson Jr.",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right MCL Tear"
-            },
-            {
-              "player_en": "Svi Mykhailiuk",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Left Calf Strain"
-            },
-            {
-              "player_en": "Jusuf Nurkic",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Illness"
-            }
-          ],
-          "name_zh": "犹他爵士"
-        }
-      ]
-    },
-    {
-      "game_date": "2026-12-12",
-      "matchup": "ATL@POR",
-      "time_et": "10:00 (ET)",
-      "teams": [
-        {
-          "name_en": "Atlanta Hawks",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Rafael Castro",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way"
-            },
-            {
-              "player_en": "Luguentz Dort",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Shoulder AC joint sprain"
-            },
-            {
-              "player_en": "Mouhamed Gueye",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Foot Fracture"
-            },
-            {
-              "player_en": "CJ McCollum",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Calf Strain"
-            },
-            {
-              "player_en": "Asa Newell",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Great toe surgery"
-            },
-            {
-              "player_en": "Henri Veesaar",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
-            },
-            {
-              "player_en": "Jalen Wilson",
-              "status_en": "Available",
-              "reason_en": "G League - Two-Way"
-            }
-          ],
-          "name_zh": "亚特兰大老鹰"
-        },
-        {
-          "name_en": "Portland Trail Blazers",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Jrue Holiday",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Shoulder Strain"
-            },
-            {
-              "player_en": "Vit Krejci",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Ankle Fracture"
-            },
-            {
-              "player_en": "Damian Lillard",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Calf Injury Management"
-            },
-            {
-              "player_en": "Shaedon Sharpe",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Meniscus Surgery"
-            },
-            {
-              "player_en": "Hansen Yang",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Left Ankle Sprain"
-            }
-          ],
-          "name_zh": "波特兰开拓者"
-        }
-      ]
-    },
     {
       "game_date": "2026-12-13",
       "matchup": "BOS@BKN",
@@ -993,6 +415,215 @@
             }
           ],
           "name_zh": "萨克拉门托国王"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "BKN@DET",
+      "time_et": "07:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Brooklyn Nets",
+          "state": "pending",
+          "players": [],
+          "name_zh": "布鲁克林篮网"
+        },
+        {
+          "name_en": "Detroit Pistons",
+          "state": "pending",
+          "players": [],
+          "name_zh": "底特律活塞"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "PHI@ORL",
+      "time_et": "07:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Philadelphia 76ers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "费城76人"
+        },
+        {
+          "name_en": "Orlando Magic",
+          "state": "pending",
+          "players": [],
+          "name_zh": "奥兰多魔术"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "TOR@CHA",
+      "time_et": "07:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Toronto Raptors",
+          "state": "pending",
+          "players": [],
+          "name_zh": "多伦多猛龙"
+        },
+        {
+          "name_en": "Charlotte Hornets",
+          "state": "pending",
+          "players": [],
+          "name_zh": "夏洛特黄蜂"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "WAS@BOS",
+      "time_et": "07:30 (ET)",
+      "teams": [
+        {
+          "name_en": "Washington Wizards",
+          "state": "pending",
+          "players": [],
+          "name_zh": "华盛顿奇才"
+        },
+        {
+          "name_en": "Boston Celtics",
+          "state": "pending",
+          "players": [],
+          "name_zh": "波士顿凯尔特人"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "GSW@MEM",
+      "time_et": "08:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Golden State Warriors",
+          "state": "pending",
+          "players": [],
+          "name_zh": "金州勇士"
+        },
+        {
+          "name_en": "Memphis Grizzlies",
+          "state": "pending",
+          "players": [],
+          "name_zh": "孟菲斯灰熊"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "MIA@CHI",
+      "time_et": "08:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Miami Heat",
+          "state": "pending",
+          "players": [],
+          "name_zh": "迈阿密热火"
+        },
+        {
+          "name_en": "Chicago Bulls",
+          "state": "pending",
+          "players": [],
+          "name_zh": "芝加哥公牛"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "MIL@DAL",
+      "time_et": "08:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Milwaukee Bucks",
+          "state": "pending",
+          "players": [],
+          "name_zh": "密尔沃基雄鹿"
+        },
+        {
+          "name_en": "Dallas Mavericks",
+          "state": "pending",
+          "players": [],
+          "name_zh": "达拉斯独行侠"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "NYK@HOU",
+      "time_et": "08:30 (ET)",
+      "teams": [
+        {
+          "name_en": "New York Knicks",
+          "state": "pending",
+          "players": [],
+          "name_zh": "纽约尼克斯"
+        },
+        {
+          "name_en": "Houston Rockets",
+          "state": "pending",
+          "players": [],
+          "name_zh": "休斯顿火箭"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "ATL@PHX",
+      "time_et": "09:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Atlanta Hawks",
+          "state": "pending",
+          "players": [],
+          "name_zh": "亚特兰大老鹰"
+        },
+        {
+          "name_en": "Phoenix Suns",
+          "state": "pending",
+          "players": [],
+          "name_zh": "菲尼克斯太阳"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "MIN@UTA",
+      "time_et": "09:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Minnesota Timberwolves",
+          "state": "pending",
+          "players": [],
+          "name_zh": "明尼苏达森林狼"
+        },
+        {
+          "name_en": "Utah Jazz",
+          "state": "pending",
+          "players": [],
+          "name_zh": "犹他爵士"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-14",
+      "matchup": "NOP@LAL",
+      "time_et": "10:00 (ET)",
+      "teams": [
+        {
+          "name_en": "New Orleans Pelicans",
+          "state": "pending",
+          "players": [],
+          "name_zh": "新奥尔良鹈鹕"
+        },
+        {
+          "name_en": "Los Angeles Lakers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "洛杉矶湖人"
         }
       ]
     }
