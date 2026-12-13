@@ -507,6 +507,16 @@
     "checked_at": "2026-12-12T01:38:29.059452+00:00",
     "web_searched": true
   },
+  "PHX:drew timme": {
+    "important": false,
+    "checked_at": "2026-12-13T01:21:12.481482+00:00",
+    "web_searched": true
+  },
+  "PHX:duop reath": {
+    "important": false,
+    "checked_at": "2026-12-13T01:21:12.481482+00:00",
+    "web_searched": true
+  },
   "PHX:luke kennard": {
     "important": false,
     "checked_at": "2026-12-12T02:29:09.491107+00:00",
@@ -540,6 +550,26 @@
   "POR:vit krejci": {
     "important": false,
     "checked_at": "2026-12-12T03:29:10.331417+00:00",
+    "web_searched": true
+  },
+  "SAC:ben simmons": {
+    "important": null,
+    "checked_at": "2026-12-13T01:21:12.481482+00:00",
+    "web_searched": true
+  },
+  "SAC:jonathan mogbo": {
+    "important": false,
+    "checked_at": "2026-12-13T01:21:12.481482+00:00",
+    "web_searched": true
+  },
+  "SAC:keegan murray": {
+    "important": true,
+    "checked_at": "2026-12-13T01:21:12.481482+00:00",
+    "web_searched": false
+  },
+  "SAC:sean pedulla": {
+    "important": null,
+    "checked_at": "2026-12-13T01:21:12.481482+00:00",
     "web_searched": true
   },
   "SAS:deaaron fox": {

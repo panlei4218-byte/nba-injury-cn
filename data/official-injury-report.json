@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T19:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_30PM.pdf",
+  "reported_at": "2026-12-12T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -506,7 +506,7 @@
             },
             {
               "player_en": "Joan Beringer",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Soreness",
               "player_zh": "琼·贝林格",
               "reason_zh": "左侧膝盖酸痛",
@@ -559,10 +559,26 @@
           "players": [
             {
               "player_en": "Luke Kennard",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Cervical Thoracic Soreness",
               "player_zh": "卢克·肯纳德",
               "reason_zh": "伤病/疾病 - 颈胸段酸痛",
+              "important": false
+            },
+            {
+              "player_en": "Duop Reath",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "杜普·里斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "德鲁·蒂米",
+              "reason_zh": "双向合同（发展联盟）",
               "important": false
             },
             {
@@ -696,7 +712,7 @@
           "players": [
             {
               "player_en": "Rafael Castro",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "拉斐尔·卡斯特罗",
               "reason_zh": "双向合同（发展联盟）"
@@ -1344,13 +1360,44 @@
         },
         {
           "name_en": "Sacramento Kings",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jonathan Mogbo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乔纳森·莫格博",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Keegan Murray",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Injury Management",
+              "player_zh": "基根·穆雷",
+              "reason_zh": "左侧脚踝伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Sean Pedulla",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "肖恩·佩杜拉",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Ben Simmons",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+              "player_zh": "本·西蒙斯",
+              "reason_zh": "右侧跟腱修复 / 手术"
+            }
+          ],
           "name_zh": "萨克拉门托国王"
         }
       ]
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-13T00:48:28+00:00"
+  "website_updated_at": "2026-12-13T01:21:14+00:00"
 }
