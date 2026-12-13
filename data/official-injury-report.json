@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-12T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf",
+  "reported_at": "2026-12-12T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -345,7 +345,7 @@
             },
             {
               "player_en": "De'Anthony Melton",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Low Back Tightness",
               "player_zh": "德安东尼·梅尔顿",
               "reason_zh": "右侧下背部紧绷",
@@ -429,7 +429,7 @@
           "players": [
             {
               "player_en": "OG Anunoby",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "OG·阿努诺比",
               "reason_zh": "右侧腘绳肌拉伤",
@@ -514,7 +514,7 @@
             },
             {
               "player_en": "Jaylen Clark",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "杰伦·克拉克",
               "reason_zh": "右侧腘绳肌拉伤"
@@ -962,12 +962,28 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Josh Dix",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乔什·迪克斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
               "player_en": "Chet Holmgren",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee/ Injury Recovery",
               "player_zh": "切特·霍姆格伦",
               "reason_zh": "右侧膝盖/ 伤势恢复",
               "important": true
+            },
+            {
+              "player_en": "Micah Peavy",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "迈卡·皮维",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Thomas Sorber",
@@ -1287,5 +1303,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-12T23:40:47+00:00"
+  "website_updated_at": "2026-12-13T00:15:07+00:00"
 }
