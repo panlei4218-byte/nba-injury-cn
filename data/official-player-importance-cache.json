@@ -505,8 +505,11 @@
   },
   "MIA:giannis antetokounmpo": {
     "important": true,
-    "checked_at": "2026-12-12T02:09:07.659526+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:31:00.392703+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://apnews.com/article/knicks-heat-score-f47e7c54a3851350ac3e8e2ad294178d",
+    "evidence": "Giannis Antetokounmpo在2026-27赛季已转会至迈阿密热火，是球队核心。在2026年12月12日对阵尼克斯的比赛中，他得到23分15篮板7助攻，并命中关键三分，出场时间和战术地位均表明其重要性。"
   },
   "MIA:klay thompson": {
     "important": true,
@@ -686,11 +689,19 @@
   },
   "NYK:miles mcbride": {
     "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-13T08:31:00.392728+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://nypost.com/2026/12/13/sports/knicks-starting-lineup-underwhelms-despite-og-anunobys-return/",
+    "evidence": "Miles McBride是尼克斯轮换阵容中的关键替补后卫。2026-27赛季季前预测中他被列为替补席主要轮换之一，但赛季初期因运动疝气伤势出场时间减少，并缺席了12月12日对阵热火的比赛。"
   },
   "NYK:og anunoby": {
     "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "checked_at": "2026-12-13T08:30:57.960689+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/knicks/onsi/projecting-the-knicks-full-rotation-in-second-season-under-mike-brown-01m14s6eyss5#1",
+    "evidence": "尼克斯首发阵容预测为布伦森-哈特-布里奇斯-阿努诺比-唐斯，阿努诺比是首发前锋，且预计上场时间较多。"
   },
   "OKC:cason wallace": {
     "important": true,
@@ -741,14 +752,20 @@
     "evidence": "2025年首轮秀，因ACL撕裂缺席整个2025-26赛季，截至2026年12月13日尚无NBA出场记录，无法确认其在雷霆的球队角色。"
   },
   "ORL:alex morales": {
-    "important": false,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:30:57.960712+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "仅确认亚历克斯·莫拉莱斯在魔术2026-27赛季名单中，未找到其轮换或上场时间证据，无法判断球队角色重要性。"
   },
   "ORL:colin castleton": {
     "important": false,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:30:57.960719+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/team/1610612753/players-traditional?SeasonType=Regular+Season&dir=A&sort=FG3_PCT#1",
+    "evidence": "NBA官网数据显示，卡斯尔顿2026-27赛季仅出场4场，场均上场3.3分钟，属于名单末端球员。"
   },
   "ORL:izaiyah nelson": {
     "important": null,
@@ -880,8 +897,11 @@
   },
   "POR:vit krejci": {
     "important": false,
-    "checked_at": "2026-12-12T03:29:10.331417+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:30:57.960725+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/teams/POR/2027.html#4",
+    "evidence": "2026-27赛季效力开拓者，出场7次全部替补，场均仅10.3分钟，属于轮换末端球员。"
   },
   "SAC:ben simmons": {
     "important": null,
