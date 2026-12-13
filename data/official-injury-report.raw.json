@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T19:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_30PM.pdf",
-  "requested_at": "2026-12-13T00:47:36.746779+00:00",
+  "reported_at": "2026-12-12T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_00PM.pdf",
+  "requested_at": "2026-12-13T01:11:39.177322+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -364,7 +364,7 @@
             },
             {
               "player_en": "Joan Beringer",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Soreness"
             },
             {
@@ -401,8 +401,18 @@
           "players": [
             {
               "player_en": "Luke Kennard",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Cervical Thoracic Soreness"
+            },
+            {
+              "player_en": "Duop Reath",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Mark Williams",
@@ -501,7 +511,7 @@
           "players": [
             {
               "player_en": "Rafael Castro",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
@@ -959,8 +969,29 @@
         },
         {
           "name_en": "Sacramento Kings",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jonathan Mogbo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Keegan Murray",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Injury Management"
+            },
+            {
+              "player_en": "Sean Pedulla",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Ben Simmons",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
+            }
+          ],
           "name_zh": "萨克拉门托国王"
         }
       ]
