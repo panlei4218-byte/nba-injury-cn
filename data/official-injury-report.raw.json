@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
-  "requested_at": "2026-12-13T00:14:54.971917+00:00",
+  "reported_at": "2026-12-12T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_15PM.pdf",
+  "requested_at": "2026-12-13T00:29:33.019002+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -232,7 +232,7 @@
           "players": [
             {
               "player_en": "Charles Bassey",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Quadriceps Soreness"
             },
             {
@@ -922,8 +922,39 @@
       "teams": [
         {
           "name_en": "New Orleans Pelicans",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Malik Dia",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "AJ Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bennedict Mathurin",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Plantar Fasciitis"
+            },
+            {
+              "player_en": "Karlo Matkovic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis"
+            },
+            {
+              "player_en": "Jaron Pierre Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Julian Reese",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "新奥尔良鹈鹕"
         },
         {
