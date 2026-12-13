@@ -23,6 +23,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -34,23 +35,43 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- data/official-injury-report.json
+          base="$(git rev-parse HEAD)"
           if test -f data/official-translation-cache.json; then
             git add -- data/official-translation-cache.json
           fi
           if test -f data/official-player-importance-cache.json; then
             git add -- data/official-player-importance-cache.json
           fi
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'data: publish Chinese NBA official injury report'
+          if ! git diff --cached --quiet; then
+            git commit -m 'data: save official injury report caches'
+          fi
+          git add -- data/official-injury-report.json
+          report_changed=false
+          if ! git diff --cached --quiet; then
+            git commit -m 'data: publish Chinese NBA official injury report'
+            report_changed=true
+          fi
+          if test "$(git rev-parse HEAD)" = "$base"; then
+            echo 'No changed report or caches to publish.'
+            exit 0
+          fi
           raw=data/official-injury-report.raw.json
+          raw_hash="$(git rev-parse "HEAD:$raw")"
           for attempt in 1 2 3; do
+            echo "Publish attempt $attempt at $(date -u +%FT%TZ)"
             git fetch origin main
-            if [ "$(git rev-parse "HEAD:$raw")" != "$(git rev-parse "origin/main:$raw")" ]; then
-              echo 'A newer report was queued. Let its workflow publish.'
+            git rebase origin/main
+            publish_ref=HEAD
+            if [ "$raw_hash" != "$(git rev-parse "origin/main:$raw")" ]; then
+              echo 'A newer report was queued. Saving caches only.'
+              if [ "$report_changed" = true ]; then
+                publish_ref=HEAD^
+              fi
+            fi
+            if git push origin "$publish_ref:main"; then
+              echo "Publish succeeded on attempt $attempt."
               exit 0
             fi
-            git rebase origin/main
-            if git push origin HEAD:main; then exit 0; fi
           done
+          echo 'Publication failed after 3 push attempts.'
           exit 1

@@ -16,6 +16,7 @@ PUBLISHED = DATA / "official-injury-report.json"
 CACHE = DATA / "official-translation-cache.json"
 IMPORTANCE_CACHE = DATA / "official-player-importance-cache.json"
 IMPORTANCE_WEB_BATCH_SIZE = 6
+IMPORTANCE_REVIEW_VERSION = 1
 TEAM_ALIASES = {"BRK": "BKN", "PHO": "PHX", "NOL": "NOP", "UTH": "UTA"}
 COMMON_NAMES = {"hansen yang": "杨瀚森", "pj washington": "PJ·华盛顿", "goga bitadze": "戈加·比塔泽"}
 GLOSSARY = json.loads(Path(__file__).with_name("official-glossary.json").read_text(encoding="utf-8"))
@@ -72,32 +73,41 @@ def request_json(tasks, key, instructions, *, timeout, web_search=False):
     message = reply["choices"][0]["message"]
     content = message["content"]
     if web_search:
-        searches = sum(
-            call.get("type") == "deepseek_web_search" and call.get("status") == "completed"
+        searches = [
+            call
             for step in message.get("server_tool_calls", [])
             for call in step.get("calls", [])
-        )
+            if call.get("type") == "deepseek_web_search"
+            and call.get("kind") in {"search", "deep_search"}
+            and call.get("status") == "completed"
+        ]
         if not searches:
             raise ValueError("DeepSeek completed no web search")
-        print(f"Player importance web search: {searches} completed search calls")
+        sources = {
+            source["url"]
+            for call in searches
+            for source in call.get("sources", [])
+            if isinstance(source.get("url"), str) and source["url"].startswith(("https://", "http://"))
+        }
+        queries = [
+            name_key(query)
+            for call in searches for query in call.get("action", {}).get("queries", [])
+            if isinstance(query, str)
+        ]
+        print(f"Player importance web search: {len(searches)} completed search calls")
         fenced = re.fullmatch(r"```(?:json)?\s*(.*?)\s*```", content.strip(), re.I | re.S)
         if fenced:
             content = fenced[1]
+        return json.loads(content), sources, queries
     return json.loads(content)
 
 
-def importance_entry(cache, player_key):
-    item = cache.get(player_key)
-    if not isinstance(item, dict) or "important" not in item:
-        return None, None
-    value = item["important"]
-    if value is not None and type(value) is not bool:
-        return None, None
-    try:
-        checked = datetime.fromisoformat(item["checked_at"])
-    except (KeyError, ValueError, TypeError):
-        return None, None
-    return (value, checked) if checked.tzinfo is not None else (None, None)
+def reviewed_importance(item):
+    return (
+        isinstance(item, dict) and item.get("review_version") == IMPORTANCE_REVIEW_VERSION
+        and item.get("web_searched") is True and "important" in item
+        and (item["important"] is None or type(item["important"]) is bool)
+    )
 
 
 def apply_player_importance(report, cache, key, now):
@@ -124,40 +134,53 @@ def apply_player_importance(report, cache, key, now):
                         "game_date": game["game_date"],
                     }
 
-    offline = [player_key for player_key in candidates if importance_entry(cache, player_key)[1] is None]
+    current_count = len(candidates)
+    latest_game = max((game["game_date"] for game in report["games"]), default=now.date().isoformat())
+    for player_key in sorted(cache):
+        code, separator, name = player_key.partition(":")
+        if separator and re.fullmatch(r"[A-Z]{2,3}", code) and name:
+            candidates.setdefault(player_key, {"name": name.title(), "team": code, "game_date": latest_game})
+
+    pending = [player_key for player_key in candidates if not reviewed_importance(cache.get(player_key))]
+    print(f"Player importance {now.isoformat()}: {current_count} current, "
+          f"{len(candidates)} total, {len(pending)} pending, {len(candidates) - len(pending)} cache hits")
     if key:
-        assess_importance(offline, candidates, cache, key, now, web_search=False)
-        web = [
-            player_key for player_key in candidates
-            if importance_entry(cache, player_key)[0] is None
-            and importance_entry(cache, player_key)[1] is not None
-            and cache[player_key].get("web_searched") is not True
-        ]
-        assess_importance(web[:IMPORTANCE_WEB_BATCH_SIZE], candidates, cache, key, now, web_search=True)
-        if len(web) > IMPORTANCE_WEB_BATCH_SIZE:
-            print(f"Player importance: {len(web) - IMPORTANCE_WEB_BATCH_SIZE} web candidates deferred")
+        attempts = 0
+        for start in range(0, len(pending), IMPORTANCE_WEB_BATCH_SIZE):
+            batch = pending[start:start + IMPORTANCE_WEB_BATCH_SIZE]
+            batch_no = start // IMPORTANCE_WEB_BATCH_SIZE + 1
+            for attempt in (1, 2):
+                attempts += 1
+                batch = assess_importance(batch, candidates, cache, key, batch_no, attempt)
+                if not batch:
+                    break
+        remaining = sum(not reviewed_importance(cache.get(player_key)) for player_key in pending)
+        print(f"Player importance review complete: {len(pending) - remaining} saved, "
+              f"{remaining} pending for a later run, {attempts} requests")
     else:
         print("Player importance: AI key unavailable; using cached decisions")
 
     for player, player_key in players:
-        value, _ = importance_entry(cache, player_key)
-        if value is not None:
-            player["important"] = value
+        player.pop("important", None)
+        item = cache.get(player_key)
+        if reviewed_importance(item) and item["important"] is not None:
+            player["important"] = item["important"]
 
 
-def assess_importance(player_keys, candidates, cache, key, now, *, web_search):
-    if not player_keys:
-        return
-    mode = "web" if web_search else "offline"
+def assess_importance(player_keys, candidates, cache, key, batch_no, attempt):
+    context = f"Player importance batch {batch_no}, attempt {attempt}, {len(player_keys)} players"
+    print(f"{datetime.now(timezone.utc).isoformat()} {context}: starting")
     instructions = (
-        ("请联网查询每位球员在所列球队的当季表现，自行判断他是否是球队的重要球员。"
-         if web_search else
-         "根据你的知识判断每位球员对所列球队是否重要。")
-        + "查不清或无法判断就返回null。只返回JSON对象，键是输入id，值为true、false或null。"
+        "必须逐一联网搜索每位球员的姓名和所列球队，每位球员至少有一条搜索词包含输入中的完整英文姓名。"
+        "用当季首发、轮换、上场时间等证据判断其重要性。"
+        "不要用名气代替球队角色，也不要将无法确认该球队角色当成不重要。"
+        "只返回JSON对象，键为输入id，值为对象，包含important（true、false或null）、"
+        "source_url（该球员证据对应的实际搜索结果原始URL，资料不足可填空字符串）、"
+        "以及evidence（关联到该球员及所列球队的简短中文依据）。查不清或无法判断时important填null。"
     )
     tasks = [{"id": str(index), **candidates[player_key]} for index, player_key in enumerate(player_keys)]
     try:
-        result = request_json(tasks, key, instructions, timeout=60 if web_search else 30, web_search=web_search)
+        result, sources, queries = request_json(tasks, key, instructions, timeout=60, web_search=True)
         if not isinstance(result, dict):
             raise ValueError("Expected a JSON object from DeepSeek")
     except (ValueError, OSError, TypeError, KeyError, IndexError, AttributeError) as exc:
@@ -166,18 +189,33 @@ def assess_importance(player_keys, candidates, cache, key, now, *, web_search):
             detail = f", HTTP {exc.code}"
         elif type(exc) is ValueError:
             detail = f", {exc}"
-        print(f"Player importance {mode}: {len(tasks)} candidates failed ({type(exc).__name__}{detail}); cache retained")
-        return
-    accepted = 0
+        print(f"{context}: failed ({type(exc).__name__}{detail}); results remain pending")
+        return player_keys
+    pending = []
     for index, player_key in enumerate(player_keys):
-        identifier = str(index)
-        value = result.get(identifier)
-        valid = identifier in result and (type(value) is bool or value is None)
-        if valid or not web_search:
-            cache[player_key] = {"important": value if valid else None, "checked_at": now.isoformat(),
-                                 "web_searched": web_search}
-            accepted += valid
-    print(f"Player importance {mode}: {len(tasks)} candidates, {accepted} accepted")
+        item = result.get(str(index))
+        if not isinstance(item, dict) or "important" not in item:
+            pending.append(player_key)
+            continue
+        value = item["important"]
+        source = item.get("source_url")
+        evidence = item.get("evidence")
+        name = name_key(candidates[player_key]["name"])
+        searched_player = any(f" {name} " in f" {query} " for query in queries)
+        verified_source = source if isinstance(source, str) and source in sources else None
+        if (not searched_player or not isinstance(evidence, str) or not evidence.strip()
+                or (value is not None and (type(value) is not bool or not verified_source))):
+            pending.append(player_key)
+            continue
+        cache[player_key] = {
+            "important": value, "checked_at": datetime.now(timezone.utc).isoformat(),
+            "web_searched": True, "review_version": IMPORTANCE_REVIEW_VERSION,
+            "source_url": verified_source, "evidence": evidence.strip()[:300],
+        }
+    print(f"{context}: {len(player_keys) - len(pending)} saved, {len(pending)} pending")
+    if pending:
+        print(f"{context}: incomplete evidence for {', '.join(pending)}")
+    return pending
 
 def main():
     report = read(RAW, {})
