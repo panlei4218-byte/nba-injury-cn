@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-12T21:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_09_30PM.pdf",
-  "requested_at": "2026-12-13T02:54:25.147017+00:00",
+  "reported_at": "2026-12-12T21:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_09_45PM.pdf",
+  "requested_at": "2026-12-13T03:06:04.832306+00:00",
   "games": [
     {
       "game_date": "2026-12-12",
@@ -614,7 +614,7 @@
             },
             {
               "player_en": "Trey Murphy III",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Trade Pending"
             },
             {
@@ -624,7 +624,7 @@
             },
             {
               "player_en": "Jordan Poole",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Trade Pending"
             },
             {
