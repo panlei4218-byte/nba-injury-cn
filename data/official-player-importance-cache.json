@@ -1,13 +1,19 @@
 {
   "ATL:asa newell": {
     "important": false,
-    "checked_at": "2026-12-12T03:20:27.996323+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:24.148743+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/29559855/asa-newell/#1",
+    "evidence": "2025-26赛季在老鹰场均11.4分钟，属于边缘轮换，且常被下放至发展联盟，球队角色有限。"
   },
   "ATL:cj mccollum": {
     "important": true,
-    "checked_at": "2026-12-12T03:20:27.996323+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:24.148751+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nytimes.com/athletic/7755239/2026/11/04/cj-mccollum-hawks-dyson-daniels-wizards-nba/#1",
+    "evidence": "2026-27赛季虽从替补出战，但作为经验丰富的老将提供重要火力与领导力，是老鹰轮换中的关键成员。"
   },
   "ATL:henri veesaar": {
     "important": false,
@@ -155,8 +161,11 @@
   },
   "CHA:liam mcneeley": {
     "important": false,
-    "checked_at": "2026-12-12T01:08:48.716424+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:24.148759+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/06/07/hornets-2025-26-player-grades-liam-mcneeley/90445856007/#1",
+    "evidence": "2025-26赛季在黄蜂仅出战31场，场均11.9分钟，多数时间在发展联盟，新赛季轮换前景依然不明朗。"
   },
   "CHA:michael ajayi": {
     "important": false,
@@ -168,8 +177,11 @@
   },
   "CHA:pj hall": {
     "important": false,
-    "checked_at": "2026-12-12T01:08:48.716424+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:24.148767+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/06/06/hornets-2025-26-player-grades-pj-hall/90437823007/#1",
+    "evidence": "与黄蜂签下双向合同，2025-26赛季仅出战12场，是因伤病短暂进入轮换的第三中锋，角色不稳定。"
   },
   "CHI:caleb wilson": {
     "important": true,
@@ -333,8 +345,11 @@
   },
   "GSW:charles bassey": {
     "important": true,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:32.575955+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/warriors-charles-bassey-starting-saturday/",
+    "evidence": "2026-12-12报道显示Bassey在勇士首发阵容中，近期顶替格林担任首发中锋，属于球队重要轮换。"
   },
   "GSW:deanthony melton": {
     "important": true,
@@ -679,8 +694,11 @@
   },
   "OKC:cason wallace": {
     "important": true,
-    "checked_at": "2026-12-12T23:40:45.054721+00:00",
-    "web_searched": false
+    "checked_at": "2026-12-13T08:07:24.148703+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/thunder/news/release-wallace-extension-261019#1",
+    "evidence": "2025-26赛季为雷霆出战77场其中58场首发，场均26.6分钟，入选最佳防守二阵，是球队核心轮换甚至首发级别的重要球员。"
   },
   "OKC:chet holmgren": {
     "important": true,
@@ -741,13 +759,20 @@
     "evidence": "Izaiyah Nelson是2026年选秀第51顺位新秀，2026年6月才被交易至魔术，在2026-12-14时的新秀赛季球队角色（是否进入轮换）缺乏足够信息判断。"
   },
   "ORL:jonathan isaac": {
-    "important": true,
-    "checked_at": "2026-12-12T00:07:47.216742+00:00"
+    "important": false,
+    "checked_at": "2026-12-13T08:07:35.983142+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/news.fcgi?cf=1987&id=isaacjo01&cf=1987#1",
+    "evidence": "Jonathan Isaac因膝伤尚未上演赛季首秀，且预计至少缺席至12月14日，对阵76人无法出场。"
   },
   "ORL:noah penda": {
     "important": false,
-    "checked_at": "2026-12-12T01:19:47.357831+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:35.983171+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/teams/orl/orlando-magic/depth-chart/#1",
+    "evidence": "Noah Penda因腿筋伤势预计至少缺席至12月14日，对阵76人无法出场。"
   },
   "ORL:paolo banchero": {
     "important": true,
@@ -767,18 +792,27 @@
   },
   "PHI:dean wade": {
     "important": false,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:35.983181+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-vs-magic-analysis-tyrese-maxey-lebron-james-joel-embiid/4511894/?amp",
+    "evidence": "Dean Wade因左腿筋伤势持续缺阵，且受生病影响，对阵魔术的比赛未出场。"
   },
   "PHI:jaylen brown": {
-    "important": true,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:07:35.983188+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/12/nick-nurse-gives-latest-injury-update-on-sixers-star-jaylen-brown/93211810007/",
+    "evidence": "Jaylen Brown因左腿筋伤势连续第七场缺阵，虽接近复出但尚未获准上场，对阵魔术的比赛未出场。"
   },
   "PHI:justin edwards": {
-    "important": false,
-    "checked_at": "2026-12-12T01:38:29.059452+00:00",
-    "web_searched": true
+    "important": null,
+    "checked_at": "2026-12-13T08:07:35.983196+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "仅有报道称Justin Edwards状态为“出战成疑（Questionable）：被下放（On Assignment）”，无法确认其在12月14日对阵魔术比赛中的实际球队角色。"
   },
   "PHX:drew timme": {
     "important": false,
@@ -829,14 +863,20 @@
     "evidence": "Hansen Yang即便恢复健康，也被明确指出本赛季在开拓者轮换中无足轻重。"
   },
   "POR:jrue holiday": {
-    "important": true,
-    "checked_at": "2026-12-12T03:20:27.996323+00:00",
-    "web_searched": true
+    "important": false,
+    "checked_at": "2026-12-13T08:07:35.983204+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.talkbasket.net/233575-jrue-holiday-injury-update-ahead-of-hawks",
+    "evidence": "Jrue Holiday因左肩拉伤连续第三场缺阵，预计最早可能在对阵掘金时复出，12月14日对阵76人无法出场。"
   },
   "POR:shaedon sharpe": {
     "important": false,
-    "checked_at": "2026-12-12T03:29:10.331417+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:38.283078+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/teams/POR/2027.html#2",
+    "evidence": "2026-27赛季开拓者前16场常规赛统计中未出现Shaedon Sharpe，且赛前报道称其因膝伤预计缺席赛季大部分时间，12月14日比赛不具备轮换重要性。"
   },
   "POR:vit krejci": {
     "important": false,
@@ -853,8 +893,11 @@
   },
   "SAC:jonathan mogbo": {
     "important": false,
-    "checked_at": "2026-12-13T01:21:12.481482+00:00",
-    "web_searched": true
+    "checked_at": "2026-12-13T08:07:24.148733+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/nba/players/28955492/jonathan-mogbo/#1",
+    "evidence": "与国王签下双向合同，2025-26赛季在猛龙场均仅6.2分钟，预计主要在发展联盟效力，难以进入国王常规轮换。"
   },
   "SAC:keegan murray": {
     "important": true,
