@@ -135,6 +135,14 @@
     "source_url": "https://www.nba.com/celtics/news/celtics-announce-2026-27-training-camp-roster#1",
     "evidence": "2026-27赛季凯尔特人训练营名单成员，且当季场均18.6分，是球队核心轮换。"
   },
+  "BOS:payton pritchard": {
+    "important": true,
+    "checked_at": "2026-12-13T14:53:40.715623+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://sportsfly.cbsistatic.com/nba/gametracker/live/NBA_20261213_BOS@BKN/#1",
+    "evidence": "2026-12-13当日统计显示普里查德场均出场26.8分钟，是凯尔特人核心轮换阵容的重要持球点。"
+  },
   "CHA:hannes steinbach": {
     "important": false,
     "checked_at": "2026-12-13T08:03:21.801029+00:00",
