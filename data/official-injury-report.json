@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T11:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_11_15AM.pdf",
+  "reported_at": "2026-12-14T11:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_11_45AM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -371,8 +371,40 @@
         },
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "托贝·阿瓦卡",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Leonard Miller",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "伦纳德·米勒",
+              "reason_zh": "生病",
+              "important": true
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "杰林·塞勒斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture",
+              "player_zh": "凯莱布·威尔逊",
+              "reason_zh": "右侧掌骨骨折",
+              "important": true
+            }
+          ],
           "name_zh": "芝加哥公牛"
         }
       ]
@@ -532,6 +564,13 @@
               "player_zh": "乔丹·克拉克森",
               "reason_zh": "右侧足底筋膜炎",
               "important": false
+            },
+            {
+              "player_en": "Andre Drummond",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "安德烈·德拉蒙德",
+              "reason_zh": "生病"
             },
             {
               "player_en": "Miles McBride",
@@ -844,5 +883,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-14T16:45:05+00:00"
+  "website_updated_at": "2026-12-14T16:53:51+00:00"
 }
