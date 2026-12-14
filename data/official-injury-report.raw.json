@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T11:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_11_15AM.pdf",
-  "requested_at": "2026-12-14T16:44:54.536120+00:00",
+  "reported_at": "2026-12-14T11:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_11_45AM.pdf",
+  "requested_at": "2026-12-14T16:53:36.900780+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -278,8 +278,29 @@
         },
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Leonard Miller",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture"
+            }
+          ],
           "name_zh": "芝加哥公牛"
         }
       ]
@@ -393,6 +414,11 @@
               "player_en": "Jordan Clarkson",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Plantar Fasciitis"
+            },
+            {
+              "player_en": "Andre Drummond",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
             },
             {
               "player_en": "Miles McBride",
