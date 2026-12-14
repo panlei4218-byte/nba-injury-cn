@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T13:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_30PM.pdf",
+  "reported_at": "2026-12-14T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -597,6 +597,13 @@
               "important": false
             },
             {
+              "player_en": "Jaime Jaquez Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Inflammation",
+              "player_zh": "小海梅·哈克斯",
+              "reason_zh": "左侧脚踝炎症"
+            },
+            {
               "player_en": "Kam Jones",
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
@@ -606,7 +613,7 @@
             },
             {
               "player_en": "Kyle Kuzma",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Adductor soreness",
               "player_zh": "凯尔·库兹马",
               "reason_zh": "右侧内收肌酸痛",
@@ -622,7 +629,7 @@
             },
             {
               "player_en": "Gary Trent Jr.",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Adductor injury management",
               "player_zh": "小加里·特伦特",
               "reason_zh": "左侧内收肌伤势管理",
@@ -652,7 +659,7 @@
             },
             {
               "player_en": "Moussa Cisse",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Right Shoulder Sprain",
               "player_zh": "穆萨·西塞",
               "reason_zh": "右侧肩部扭伤",
@@ -668,7 +675,7 @@
             },
             {
               "player_en": "Jett Howard",
-              "status_en": "Questionable",
+              "status_en": "Doubtful",
               "reason_en": "G League - Two-Way",
               "player_zh": "杰特·霍华德",
               "reason_zh": "双向合同（发展联盟）",
@@ -684,7 +691,7 @@
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Questionable",
+              "status_en": "Doubtful",
               "reason_en": "G League - Two-Way",
               "player_zh": "托比·拉瓦尔",
               "reason_zh": "双向合同（发展联盟）"
@@ -755,8 +762,37 @@
         },
         {
           "name_en": "Houston Rockets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Quadir Copeland",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "夸迪尔·科普兰",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Julian Phillips",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "朱利安·菲利普斯",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Alperen Sengun",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "阿尔佩伦·申京",
+              "reason_zh": "生病"
+            },
+            {
+              "player_en": "Fred VanVleet",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management",
+              "player_zh": "弗雷德·范弗里特",
+              "reason_zh": "右侧膝盖伤势管理"
+            }
+          ],
           "name_zh": "休斯顿火箭"
         }
       ]
@@ -889,7 +925,7 @@
             },
             {
               "player_en": "Jaylen Clark",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "杰伦·克拉克",
               "reason_zh": "右侧腘绳肌拉伤",
@@ -913,7 +949,7 @@
             },
             {
               "player_en": "Terrence Shannon Jr",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Wrist Contusion",
               "player_zh": "小特伦斯·香农",
               "reason_zh": "左侧手腕挫伤",
@@ -1053,5 +1089,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-14T18:44:15+00:00"
+  "website_updated_at": "2026-12-14T19:23:21+00:00"
 }
