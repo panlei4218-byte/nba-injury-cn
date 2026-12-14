@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T12:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00PM.pdf",
-  "requested_at": "2026-12-14T17:23:37.238189+00:00",
+  "reported_at": "2026-12-14T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf",
+  "requested_at": "2026-12-14T17:38:37.699098+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -40,6 +40,11 @@
               "player_en": "Jaylen Brown",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management"
+            },
+            {
+              "player_en": "Joel Embiid",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Left Hip Soreness / Tightness"
             },
             {
               "player_en": "Ariel Hukporti",
@@ -270,7 +275,7 @@
             },
             {
               "player_en": "Pelle Larsson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             }
           ],
