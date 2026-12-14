@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_15PM.pdf",
+  "reported_at": "2026-12-14T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -76,7 +76,7 @@
             },
             {
               "player_en": "Jalen Duren",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",
               "player_zh": "杰伦·杜伦",
               "reason_zh": "右侧腘绳肌拉伤, 左侧脚踝扭伤",
@@ -269,7 +269,7 @@
             },
             {
               "player_en": "Collin Murray-Boyles",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Shin / Tibia Contusion",
               "player_zh": "科林·默里-博伊尔斯",
               "reason_zh": "伤病/疾病 - 左小腿/胫骨挫伤",
@@ -1113,8 +1113,49 @@
       "teams": [
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "达龙·福克斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Dylan Harper",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Soreness",
+              "player_zh": "迪伦·哈珀",
+              "reason_zh": "右侧脚踝酸痛",
+              "important": true
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "凯尔登·约翰逊",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Luke Kornet",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons",
+              "player_zh": "卢克·科内特",
+              "reason_zh": "个人原因",
+              "important": true
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "杰登·昆坦斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         },
         {
@@ -1171,5 +1212,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-14T22:34:30+00:00"
+  "website_updated_at": "2026-12-14T22:49:36+00:00"
 }
