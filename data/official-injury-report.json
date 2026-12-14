@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T15:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_00PM.pdf",
+  "reported_at": "2026-12-14T15:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -552,7 +552,7 @@
             },
             {
               "player_en": "Leonard Miller",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "伦纳德·米勒",
               "reason_zh": "生病",
@@ -1090,5 +1090,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-14T20:04:32+00:00"
+  "website_updated_at": "2026-12-14T20:42:36+00:00"
 }
