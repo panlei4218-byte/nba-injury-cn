@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T13:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_30PM.pdf",
-  "requested_at": "2026-12-14T18:40:18.559547+00:00",
+  "reported_at": "2026-12-14T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_15PM.pdf",
+  "requested_at": "2026-12-14T19:21:47.670074+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -429,13 +429,18 @@
               "reason_en": "G League - On Assignment"
             },
             {
+              "player_en": "Jaime Jaquez Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Inflammation"
+            },
+            {
               "player_en": "Kam Jones",
               "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Kyle Kuzma",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Adductor soreness"
             },
             {
@@ -445,7 +450,7 @@
             },
             {
               "player_en": "Gary Trent Jr.",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Adductor injury management"
             },
             {
@@ -467,7 +472,7 @@
             },
             {
               "player_en": "Moussa Cisse",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Right Shoulder Sprain"
             },
             {
@@ -477,7 +482,7 @@
             },
             {
               "player_en": "Jett Howard",
-              "status_en": "Questionable",
+              "status_en": "Doubtful",
               "reason_en": "G League - Two-Way"
             },
             {
@@ -487,7 +492,7 @@
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Questionable",
+              "status_en": "Doubtful",
               "reason_en": "G League - Two-Way"
             },
             {
@@ -539,8 +544,29 @@
         },
         {
           "name_en": "Houston Rockets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Quadir Copeland",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Julian Phillips",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Alperen Sengun",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Fred VanVleet",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management"
+            }
+          ],
           "name_zh": "休斯顿火箭"
         }
       ]
@@ -637,7 +663,7 @@
             },
             {
               "player_en": "Jaylen Clark",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain"
             },
             {
@@ -652,7 +678,7 @@
             },
             {
               "player_en": "Terrence Shannon Jr",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Wrist Contusion"
             },
             {
