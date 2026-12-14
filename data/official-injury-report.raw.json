@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_04_00PM.pdf",
-  "requested_at": "2026-12-14T21:07:12.368733+00:00",
+  "reported_at": "2026-12-14T16:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_04_15PM.pdf",
+  "requested_at": "2026-12-14T21:34:12.515445+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -778,6 +778,11 @@
               "player_en": "Quentin Grimes",
               "status_en": "Available",
               "reason_en": "Injury/Illness - Right Finger Splint"
+            },
+            {
+              "player_en": "Bronny James",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness"
             }
           ],
           "name_zh": "洛杉矶湖人"
