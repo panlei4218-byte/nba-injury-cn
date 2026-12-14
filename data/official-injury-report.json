@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_30PM.pdf",
+  "reported_at": "2026-12-14T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -135,8 +135,48 @@
       "teams": [
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "RJ Barrett",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Injury Management",
+              "player_zh": "RJ·巴雷特",
+              "reason_zh": "右侧腘绳肌伤势管理"
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "特雷斯·杰克逊-戴维斯",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "科怀·伦纳德",
+              "reason_zh": "下放发展联盟",
+              "important": true
+            },
+            {
+              "player_en": "Kevin McCullar Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小凯文·麦卡勒",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Collin Murray-Boyles",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Shin / Tibia Contusion",
+              "player_zh": "科林·默里-博伊尔斯",
+              "reason_zh": "伤病/疾病 - 左小腿/胫骨挫伤",
+              "important": true
+            }
+          ],
           "name_zh": "多伦多猛龙"
         },
         {
@@ -242,8 +282,31 @@
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Payton Pritchard",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons",
+              "player_zh": "佩顿·普里查德",
+              "reason_zh": "个人原因",
+              "important": true
+            },
+            {
+              "player_en": "Mitchell Robinson",
+              "status_en": "Out",
+              "reason_en": "Rest",
+              "player_zh": "米切尔·罗宾逊",
+              "reason_zh": "轮休"
+            },
+            {
+              "player_en": "Jayson Tatum",
+              "status_en": "Out",
+              "reason_en": "Rest",
+              "player_zh": "杰森·塔图姆",
+              "reason_zh": "轮休"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
@@ -890,5 +953,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-14T17:54:22+00:00"
+  "website_updated_at": "2026-12-14T18:10:07+00:00"
 }
