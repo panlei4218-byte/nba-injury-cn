@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_30PM.pdf",
-  "requested_at": "2026-12-14T17:54:07.838837+00:00",
+  "reported_at": "2026-12-14T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
+  "requested_at": "2026-12-14T18:08:39.226540+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -105,8 +105,34 @@
       "teams": [
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "RJ Barrett",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Injury Management"
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Kevin McCullar Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Collin Murray-Boyles",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Shin / Tibia Contusion"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         },
         {
@@ -182,8 +208,24 @@
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Payton Pritchard",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons"
+            },
+            {
+              "player_en": "Mitchell Robinson",
+              "status_en": "Out",
+              "reason_en": "Rest"
+            },
+            {
+              "player_en": "Jayson Tatum",
+              "status_en": "Out",
+              "reason_en": "Rest"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
