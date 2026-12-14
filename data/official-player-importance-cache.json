@@ -127,6 +127,14 @@
     "source_url": "https://www.cbssports.com/fantasy/basketball/news/nets-trey-murphy-cleared-to-make-nets-debut-on-sunday/",
     "evidence": "2026年12月交易至篮网，交易前在鹈鹕场均32.9分钟得17.3分，预计将在篮网扮演重要角色。"
   },
+  "BOS:mitchell robinson": {
+    "important": true,
+    "checked_at": "2026-12-14T18:23:54.121146+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/celtics-mitchell-robinson-sitting-out-monday-for-rest/",
+    "evidence": "Robinson本赛季加盟凯尔特人，对篮网出战28分钟，因背靠背休息缺席下一场，显示其处于常规轮换。"
+  },
   "BOS:neemias queta": {
     "important": true,
     "checked_at": "2026-12-13T08:02:19.558262+00:00",
@@ -1174,6 +1182,14 @@
     "review_version": 1,
     "source_url": "https://www.basketball-reference.com/players/s/smithma02.html?&cf=1987#header#1",
     "evidence": "同样是双向合同球员，在猛龙NBA常规赛中仅出场2次、总计2分钟，属于轮换末端之外的球员。"
+  },
+  "TOR:rj barrett": {
+    "important": true,
+    "checked_at": "2026-12-14T18:23:54.121123+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/raptors-rj-barrett-workload-increases-in-second-game-back/",
+    "evidence": "Barrett受伤前场均34.1分钟，复出后对雷霆出战29分钟得16分5助攻，是猛龙主要轮换球员。"
   },
   "TOR:trayce jacksondavis": {
     "important": true,
