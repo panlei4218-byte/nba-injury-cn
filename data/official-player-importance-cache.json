@@ -23,6 +23,14 @@
     "source_url": "https://www.foxsports.com/nba/henri-veesaar-player?p=2#1",
     "evidence": "2026年9月因右膝前十字韧带撕裂赛季报销，新秀赛季无法为老鹰出场，对2026-12-14比赛无实际贡献。"
   },
+  "ATL:jalen johnson": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:25.334203+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Jalen-Johnson/GameLogs/117333/NBA#1",
+    "evidence": "Jalen Johnson在2026-27赛季为老鹰多次首发，出场时间稳定在30分钟以上，是多场比赛中球队的主要得分点。"
+  },
   "ATL:jalen wilson": {
     "important": false,
     "checked_at": "2026-12-13T08:03:21.801005+00:00",
@@ -271,6 +279,70 @@
     "source_url": "https://sportsfly.cbsistatic.com/nba/players/28955441/naeqwan-tomlin/#1",
     "evidence": "因背伤归期未定，且受伤前也未被预计进入常规轮换，属于应急深度选项。"
   },
+  "DAL:caleb martin": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:25.334172+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.dallasnews.com/sports/mavericks/sports/mavericks/article/dallas-mavericks-caleb-martin-starting-lineup-nba-22527587.php#1",
+    "evidence": "2026年11月报道显示Caleb Martin已进入Dusty May的首发阵容，过去5场有4场首发，凭借防守和串联能力获得信任，是球队赢球轮换的重要成员。"
+  },
+  "DAL:dereck lively ii": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:20.751959+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://mchina.nba.cn/player/1641726/stats#1",
+    "evidence": "2025-26赛季为独行侠出战36场，其中29场首发，场均23.1分钟、8.7分7.5篮板。2026-27赛季前7场也有4场首发。"
+  },
+  "DAL:jett howard": {
+    "important": false,
+    "checked_at": "2026-12-14T06:49:20.751946+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/mavs/news/mavericks-sign-jett-howard-to-two-way-contract#1",
+    "evidence": "2026年7月与独行侠签下双向合同，此前在魔术2025-26赛季场均12.6分钟。双向合同身份通常意味着不在常规轮换内。"
+  },
+  "DAL:kyrie irving": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:20.751950+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.dallasnews.com/sports/mavericks/article/kyrie-irving-thumb-fracture-mavericks-dusty-may-22577863.php",
+    "evidence": "2026-27赛季场均31.2分钟、20.3分、4.9助攻，是独行侠核心后卫。球队在其出战时12胜7负，缺阵时1胜3负。"
+  },
+  "DAL:moussa cisse": {
+    "important": false,
+    "checked_at": "2026-12-14T06:49:20.751915+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://mchina.nba.cn/player/1630619#1",
+    "evidence": "2025-26赛季为独行侠出战38场仅1次首发，场均13.9分钟。CBS Sports指其为第三中锋，轮换次序靠后。"
+  },
+  "DAL:sergio de larrea": {
+    "important": false,
+    "checked_at": "2026-12-14T06:49:20.751941+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/player/Sergio-De-Larrea/GameLogs/175825/All/All#1",
+    "evidence": "2026-27赛季仅出战4场，场均11.5分钟，无首发。赛季初多场出场时间不足7分钟，属边缘轮换。"
+  },
+  "DAL:tarik biberovic": {
+    "important": null,
+    "checked_at": "2026-12-14T06:49:09.980741+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "2026-27赛季仅为独行侠出战3场共58分钟，均为替补，能否进入稳定轮换尚不明确，无法确认其球队角色重要性。"
+  },
+  "DAL:tobi lawal": {
+    "important": null,
+    "checked_at": "2026-12-14T06:49:20.751954+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nbcsports.com/nba/tobi-lawal/0000019e-fdf4-df54-a1bf-fdf45c450000/news#1",
+    "evidence": "2026年次轮48号秀，仅有夏季联赛出场记录。常规赛轮换角色无法从现有资料中确认。"
+  },
   "DEN:bryce hopkins": {
     "important": false,
     "checked_at": "2026-12-13T08:03:30.892775+00:00",
@@ -375,6 +447,14 @@
     "source_url": "https://www.basketball-reference.com/players/g/greendr01.html?amp;amp;utm_campaign=2023-01-27_bbr&amp;amp;utm_source=fantomsportsindustries.com#1",
     "evidence": "2026-27赛季为勇士出战12场全部首发，场均25.8分钟，是球队核心轮换。"
   },
+  "GSW:gary payton ii": {
+    "important": false,
+    "checked_at": "2026-12-14T06:49:14.340426+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/05/29/warriors-2025-26-player-grades-gary-payton-ii/90326586007/#1",
+    "evidence": "勇士主要替补后卫，场均15.6分钟，出战73场但并非首发或核心轮换，定位为防守型角色球员。"
+  },
   "GSW:jimmy butler iii": {
     "important": null,
     "checked_at": "2026-12-13T08:03:37.780227+00:00",
@@ -470,6 +550,22 @@
     "review_version": 1,
     "source_url": "https://www.basketball-reference.com/players/k/konanya01.html?&cf=1987#1",
     "evidence": "2026-27赛季复出后仅出战4场，场均13分钟且0首发；因犯规问题难以获得稳定时间，属于替补边缘内线。"
+  },
+  "LAL:luka doncic": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:25.334212+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/stats/team/1610612747/lineups-traditional?DateFrom=11%2F20%2F2026&DateTo=11%2F20%2F2026#1",
+    "evidence": "NBA官方阵容数据显示Luka Doncic在2026年11月20日的比赛中与Quentin Grimes等人一同出现在湖人阵容中，是球队核心。"
+  },
+  "LAL:quentin grimes": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:25.334216+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/lakers/onsi/lakers-quentin-grimes-explains-what-prepared-him-for-a-changing-role#1",
+    "evidence": "Quentin Grimes是湖人主要轮换后卫，21场比赛中7次首发，场均28.1分钟（全队第四），场均11.9分，角色重要。"
   },
   "MEM:cameron boozer": {
     "important": true,
@@ -687,6 +783,14 @@
     "source_url": "https://www.nba.com/stats/team/1610612740/onoffcourt-advanced?Season=2026-27&DateTo=11%2F24%2F2026#1",
     "evidence": "Malik Dia在2026-27赛季仅获得2次出场、共9分钟时间，属于轮换末端球员。"
   },
+  "NYK:jalen brunson": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:25.334197+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://basketball.realgm.com/nba/boxscore/2026-12-12/New-York-at-Miami/530856",
+    "evidence": "2026年12月12日尼克斯对阵热火的比赛，Jalen Brunson首发出场36分33秒，得到24分6助攻，是球队核心首发控卫。"
+  },
   "NYK:jordan clarkson": {
     "important": false,
     "checked_at": "2026-12-13T08:03:54.114042+00:00",
@@ -775,6 +879,22 @@
     "source_url": "https://www.nba.com/stats/team/1610612753/players-traditional?SeasonType=Regular+Season&dir=A&sort=FG3_PCT#1",
     "evidence": "NBA官网数据显示，卡斯尔顿2026-27赛季仅出场4场，场均上场3.3分钟，属于名单末端球员。"
   },
+  "ORL:franz wagner": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:14.340415+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.si.com/nba/magic/onsi/franz-wagner-injures-same-ankle-that-kept-him-out-last-season-01m9pkr32a7f",
+    "evidence": "魔术核心球员，场均25.0分领跑全队，同时是球队助攻王，在班凯罗缺阵期间承担主要进攻组织任务。"
+  },
+  "ORL:goga bitadze": {
+    "important": false,
+    "checked_at": "2026-12-14T06:49:14.340387+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.foxsports.com/nba/goga-bitadze-player?p=1#1",
+    "evidence": "在魔术主要担任第三中锋或替补中锋，场均仅15.2分钟，且多次跌出轮换，属于边缘轮换角色。"
+  },
   "ORL:izaiyah nelson": {
     "important": null,
     "checked_at": "2026-12-13T08:04:01.670310+00:00",
@@ -823,6 +943,14 @@
     "source_url": "https://www.nbcphiladelphia.com/nba/philadelphia-76ers/sixers-vs-magic-analysis-tyrese-maxey-lebron-james-joel-embiid/4511894/?amp",
     "evidence": "Dean Wade因左腿筋伤势持续缺阵，且受生病影响，对阵魔术的比赛未出场。"
   },
+  "PHI:dominick barlow": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:14.340361+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.nba.com/sixers/news/he-just-does-barlow-stuff-dominick-barlow-returns-from-injury-to-set-the-tone-for-the-sixers#1",
+    "evidence": "2025-26赛季为76人出战71场其中59场首发，场均23.8分钟，是球队常规轮换甚至首发级别球员。"
+  },
   "PHI:jaylen brown": {
     "important": false,
     "checked_at": "2026-12-13T08:07:35.983188+00:00",
@@ -854,6 +982,14 @@
     "review_version": 1,
     "source_url": "https://www.cbssports.com/nba/players/2268208/duop-reath/#1",
     "evidence": "Duop Reath为双向合同球员，仅作为替补中锋的备选，且太阳常打小阵容使其上场时间极少，角色边缘化。"
+  },
+  "PHX:khaman maluach": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:25.334207+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://arizonasports.com/nba/phoenix-suns/khaman-maluach-looking-to-maximize-minutes-on-the-court-whether-as-starter-or-as-bench-player#1",
+    "evidence": "Khaman Maluach赛季前6场首发，之后虽改打替补，但全勤出战，场均18.7分钟，是太阳内线轮换的重要成员。"
   },
   "PHX:luke kennard": {
     "important": false,
@@ -1126,6 +1262,14 @@
     "review_version": 1,
     "source_url": "https://www.cbssports.com/nba/players/3142275/justin-champagnie/#1",
     "evidence": "2026-27赛季初为奇才替补席出场时间最多的球员之一，场均约18-20分钟，是第二阵容的关键角色球员。"
+  },
+  "WAS:kyshawn george": {
+    "important": true,
+    "checked_at": "2026-12-14T06:49:14.340420+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.basketball-reference.com/players/g/georgky01.html?&cf=1987#2",
+    "evidence": "2025-26赛季为奇才出战48场全部首发，场均29.0分钟，是球队明确的首发主力。"
   },
   "WAS:tristan vukcevic": {
     "important": false,
