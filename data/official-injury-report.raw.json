@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_04_45PM.pdf",
-  "requested_at": "2026-12-14T21:49:13.901943+00:00",
+  "reported_at": "2026-12-14T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_00PM.pdf",
+  "requested_at": "2026-12-14T22:04:21.238227+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -802,8 +802,24 @@
         },
         {
           "name_en": "Cleveland Cavaliers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Khalifa Diop",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Nae'Qwan Tomlin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Low Back Stress Reaction"
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "克利夫兰骑士"
         }
       ]
