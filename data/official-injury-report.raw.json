@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_30PM.pdf",
-  "requested_at": "2026-12-14T23:34:16.711965+00:00",
+  "reported_at": "2026-12-14T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_45PM.pdf",
+  "requested_at": "2026-12-14T23:54:39.274876+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -318,7 +318,7 @@
             },
             {
               "player_en": "Gary Payton II",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Effusion / Swelling"
             },
             {
@@ -521,7 +521,7 @@
           "players": [
             {
               "player_en": "Jalen Brunson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Wrist Soreness"
             },
             {
@@ -582,7 +582,7 @@
           "players": [
             {
               "player_en": "Rafael Castro",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
