@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
+  "reported_at": "2026-12-14T13:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -9,14 +9,112 @@
       "teams": [
         {
           "name_en": "Brooklyn Nets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joshua Jefferson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "约书亚·杰斐逊",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Trey Murphy III",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Bilateral Patellar Tendinopathy Injury Management",
+              "player_zh": "特雷·墨菲三世",
+              "reason_zh": "伤病/疾病 - 双侧髌腱病变伤病管理",
+              "important": true
+            },
+            {
+              "player_en": "Drake Powell",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "德雷克·鲍威尔",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Ben Saraf",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "本·萨拉夫",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Nolan Traore",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "诺兰·特拉奥雷",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Moritz Wagner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management",
+              "player_zh": "莫里茨·瓦格纳",
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": true
+            }
+          ],
           "name_zh": "布鲁克林篮网"
         },
         {
           "name_en": "Detroit Pistons",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cade Cunningham",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Tendinopathy",
+              "player_zh": "凯德·坎宁安",
+              "reason_zh": "右侧膝盖肌腱病",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",
+              "player_zh": "杰伦·杜伦",
+              "reason_zh": "右侧腘绳肌拉伤, 左侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Javonte Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Adductor Strain",
+              "player_zh": "贾文特·格林",
+              "reason_zh": "左侧内收肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Ugonna Onyenso",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乌戈纳·奥涅恩索",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Taurean Prince",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy",
+              "player_zh": "托里恩·普林斯",
+              "reason_zh": "右侧膝盖关节镜手术",
+              "important": false
+            },
+            {
+              "player_en": "Paul Reed",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "保罗·里德",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": false
+            }
+          ],
           "name_zh": "底特律活塞"
         }
       ]
@@ -142,7 +240,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Injury Management",
               "player_zh": "RJ·巴雷特",
-              "reason_zh": "右侧腘绳肌伤势管理"
+              "reason_zh": "右侧腘绳肌伤势管理",
+              "important": true
             },
             {
               "player_en": "Trayce Jackson-Davis",
@@ -297,7 +396,8 @@
               "status_en": "Out",
               "reason_en": "Rest",
               "player_zh": "米切尔·罗宾逊",
-              "reason_zh": "轮休"
+              "reason_zh": "轮休",
+              "important": true
             },
             {
               "player_en": "Jayson Tatum",
@@ -953,5 +1053,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-14T18:10:07+00:00"
+  "website_updated_at": "2026-12-14T18:23:56+00:00"
 }
