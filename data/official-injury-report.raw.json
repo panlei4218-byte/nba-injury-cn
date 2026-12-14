@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_00PM.pdf",
-  "requested_at": "2026-12-14T23:19:16.218925+00:00",
+  "reported_at": "2026-12-14T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_30PM.pdf",
+  "requested_at": "2026-12-14T23:34:16.711965+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -95,7 +95,7 @@
           "players": [
             {
               "player_en": "Dominick Barlow",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Knee Sprain"
             },
             {
@@ -105,7 +105,7 @@
             },
             {
               "player_en": "Joel Embiid",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Hip Soreness / Tightness"
             },
             {
@@ -252,7 +252,7 @@
             },
             {
               "player_en": "Kyshawn George",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Wrist Contusion"
             },
             {
