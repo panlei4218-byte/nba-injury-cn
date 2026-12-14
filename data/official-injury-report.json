@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T12:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_00PM.pdf",
+  "reported_at": "2026-12-14T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -45,6 +45,13 @@
               "player_zh": "杰伦·布朗",
               "reason_zh": "左侧腘绳肌伤势管理",
               "important": false
+            },
+            {
+              "player_en": "Joel Embiid",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Left Hip Soreness / Tightness",
+              "player_zh": "乔尔·恩比德",
+              "reason_zh": "左侧髋部酸痛 / 紧绷"
             },
             {
               "player_en": "Ariel Hukporti",
@@ -360,7 +367,7 @@
             },
             {
               "player_en": "Pelle Larsson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "佩勒·拉尔松",
               "reason_zh": "左侧脚踝扭伤",
@@ -883,5 +890,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-14T17:23:51+00:00"
+  "website_updated_at": "2026-12-14T17:38:53+00:00"
 }
