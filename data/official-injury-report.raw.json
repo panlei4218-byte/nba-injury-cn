@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_45PM.pdf",
-  "requested_at": "2026-12-15T00:55:36.538503+00:00",
+  "reported_at": "2026-12-14T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_00PM.pdf",
+  "requested_at": "2026-12-15T01:04:19.427246+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -638,6 +638,16 @@
               "reason_en": "Injury/Illness - Left Ankle Soreness"
             },
             {
+              "player_en": "Duop Reath",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Pat Spencer",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
               "player_en": "Mark Williams",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Shoulder Surgery"
@@ -889,8 +899,39 @@
         },
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Toumani Camara",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Jrue Holiday",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Strain"
+            },
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture"
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Calf Injury Management"
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery"
+            },
+            {
+              "player_en": "Hansen Yang",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            }
+          ],
           "name_zh": "波特兰开拓者"
         }
       ]
