@@ -1111,6 +1111,14 @@
     "source_url": "https://www.basketball-reference.com/teams/POR/2027.html#2",
     "evidence": "2026-27赛季开拓者前16场常规赛统计中未出现Shaedon Sharpe，且赛前报道称其因膝伤预计缺席赛季大部分时间，12月14日比赛不具备轮换重要性。"
   },
+  "POR:toumani camara": {
+    "important": true,
+    "checked_at": "2026-12-15T10:08:38.614961+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/trail-blazers-toumani-camara-iffy-for-tuesday/",
+    "evidence": "2026-27赛季前25场场均31.2分钟、12.8分4.3篮板，是开拓者稳定首发；12月12日仍首发，12月15日因生病出战成疑，但角色重要性明确。"
+  },
   "POR:vit krejci": {
     "important": false,
     "checked_at": "2026-12-13T08:30:57.960725+00:00",
