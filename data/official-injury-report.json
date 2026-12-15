@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-15T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_45PM.pdf",
+  "reported_at": "2026-12-15T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -818,8 +818,24 @@
       "teams": [
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Nikola Jovic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Elbow Inflammation / Soreness",
+              "player_zh": "尼古拉·约维奇",
+              "reason_zh": "左侧手肘炎症 / 酸痛"
+            },
+            {
+              "player_en": "Pelle Larsson",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "佩勒·拉尔松",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            }
+          ],
           "name_zh": "迈阿密热火"
         },
         {
@@ -867,8 +883,56 @@
         },
         {
           "name_en": "New Orleans Pelicans",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Malik Dia",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "马利克·迪亚",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "AJ Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "AJ·约翰逊",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Bennedict Mathurin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Plantar Fasciitis",
+              "player_zh": "本内迪克特·马图林",
+              "reason_zh": "左侧足底筋膜炎",
+              "important": false
+            },
+            {
+              "player_en": "Karlo Matkovic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis",
+              "player_zh": "卡尔洛·马特科维奇",
+              "reason_zh": "伤病/疾病 - 左跟腱炎",
+              "important": true
+            },
+            {
+              "player_en": "Jaron Pierre Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小杰伦·皮埃尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Julian Reese",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "朱利安·里斯",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "新奥尔良鹈鹕"
         }
       ]
@@ -918,8 +982,47 @@
         },
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Isaiah Hartenstein",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Spasms",
+              "player_zh": "以赛亚·哈尔滕施泰因",
+              "reason_zh": "下背部痉挛"
+            },
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee/ Injury Recovery",
+              "player_zh": "切特·霍姆格伦",
+              "reason_zh": "右侧膝盖/ 伤势恢复",
+              "important": true
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "托马斯·索伯",
+              "reason_zh": "右侧膝盖手术"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "卡森·华莱士",
+              "reason_zh": "左侧肩部手术",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery",
+              "player_zh": "杰伦·威廉姆斯",
+              "reason_zh": "左侧脚踝手术",
+              "important": true
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         }
       ]
@@ -931,8 +1034,48 @@
       "teams": [
         {
           "name_en": "Utah Jazz",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jonas Aidoo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乔纳斯·艾杜",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Kobe Bufkin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "科比·巴夫金",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Josh Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "约什·格林",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Harrison Ingram",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "哈里森·英格拉姆",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Darryn Peterson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Adductor Strain",
+              "player_zh": "达林·彼得森",
+              "reason_zh": "右侧内收肌拉伤"
+            }
+          ],
           "name_zh": "犹他爵士"
         },
         {
@@ -1044,8 +1187,31 @@
         },
         {
           "name_en": "Houston Rockets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Quadir Copeland",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "夸迪尔·科普兰",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Julian Phillips",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "朱利安·菲利普斯",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Alperen Sengun",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "阿尔佩伦·申京",
+              "reason_zh": "生病",
+              "important": true
+            }
+          ],
           "name_zh": "休斯顿火箭"
         }
       ]
@@ -1057,19 +1223,91 @@
       "teams": [
         {
           "name_en": "Los Angeles Lakers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Luka Doncic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Calf Contusion",
+              "player_zh": "卢卡·东契奇",
+              "reason_zh": "右侧小腿挫伤",
+              "important": true
+            },
+            {
+              "player_en": "Quentin Grimes",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Finger Splint",
+              "player_zh": "昆汀·格莱姆斯",
+              "reason_zh": "右侧手指夹板固定",
+              "important": true
+            },
+            {
+              "player_en": "Bronny James",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "布朗尼·詹姆斯",
+              "reason_zh": "生病"
+            }
+          ],
           "name_zh": "洛杉矶湖人"
         },
         {
           "name_en": "Minnesota Timberwolves",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joan Beringer",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Sprain",
+              "player_zh": "琼·贝林格",
+              "reason_zh": "左侧膝盖扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Jaylen Clark",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "杰伦·克拉克",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Donte DiVincenzo",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+              "player_zh": "丹特·迪文琴佐",
+              "reason_zh": "右侧跟腱修复 / 手术",
+              "important": true
+            },
+            {
+              "player_en": "Anthony Edwards",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy",
+              "player_zh": "安东尼·爱德华兹",
+              "reason_zh": "右侧膝盖关节镜手术",
+              "important": true
+            },
+            {
+              "player_en": "Terrence Shannon Jr",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Wrist Contusion",
+              "player_zh": "小特伦斯·香农",
+              "reason_zh": "左侧手腕挫伤",
+              "important": true
+            },
+            {
+              "player_en": "Rocco Zikarsky",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "罗科·齐卡尔斯基",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "明尼苏达森林狼"
         }
       ]
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-15T23:04:29+00:00"
+  "website_updated_at": "2026-12-15T23:20:58+00:00"
 }
