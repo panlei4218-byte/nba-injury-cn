@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-15T14:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_02_45PM.pdf",
-  "requested_at": "2026-12-15T19:56:09.444353+00:00",
+  "reported_at": "2026-12-15T15:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_03_00PM.pdf",
+  "requested_at": "2026-12-15T20:23:37.558401+00:00",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -229,8 +229,29 @@
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dillon Mitchell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Payton Pritchard",
+              "status_en": "Probable",
+              "reason_en": "Personal Reasons"
+            },
+            {
+              "player_en": "Derrick White",
+              "status_en": "Doubtful",
+              "reason_en": "Rest"
+            },
+            {
+              "player_en": "Amari Williams",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
@@ -343,8 +364,29 @@
         },
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Leonard Miller",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture"
+            }
+          ],
           "name_zh": "芝加哥公牛"
         }
       ]
