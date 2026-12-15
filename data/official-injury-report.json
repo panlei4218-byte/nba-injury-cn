@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-15T13:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_30PM.pdf",
+  "reported_at": "2026-12-15T13:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_01_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -444,5 +444,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-15T18:41:21+00:00"
+  "website_updated_at": "2026-12-15T18:59:23+00:00"
 }
