@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_45PM.pdf",
+  "reported_at": "2026-12-14T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -149,7 +149,8 @@
               "status_en": "Available",
               "reason_en": "Injury/Illness - Left Hip Soreness / Tightness",
               "player_zh": "乔尔·恩比德",
-              "reason_zh": "左侧髋部酸痛 / 紧绷"
+              "reason_zh": "左侧髋部酸痛 / 紧绷",
+              "important": true
             },
             {
               "player_en": "Ariel Hukporti",
@@ -784,7 +785,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "阿尔佩伦·申京",
-              "reason_zh": "生病"
+              "reason_zh": "生病",
+              "important": true
             },
             {
               "player_en": "Fred VanVleet",
@@ -893,6 +895,21 @@
               "reason_en": "Injury/Illness - Left Ankle Soreness",
               "player_zh": "科阿·皮特",
               "reason_zh": "左侧脚踝酸痛"
+            },
+            {
+              "player_en": "Duop Reath",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "杜普·里斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Pat Spencer",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "帕特·斯宾塞",
+              "reason_zh": "双向合同（发展联盟）"
             },
             {
               "player_en": "Mark Williams",
@@ -1244,13 +1261,61 @@
         },
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Toumani Camara",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "图马尼·卡马拉",
+              "reason_zh": "生病"
+            },
+            {
+              "player_en": "Jrue Holiday",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Strain",
+              "player_zh": "朱·霍勒迪",
+              "reason_zh": "左侧肩部拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture",
+              "player_zh": "维特·克雷伊奇",
+              "reason_zh": "左侧脚踝骨折",
+              "important": false
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Calf Injury Management",
+              "player_zh": "达米安·利拉德",
+              "reason_zh": "右侧小腿伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery",
+              "player_zh": "谢登·夏普",
+              "reason_zh": "右侧半月板手术",
+              "important": false
+            },
+            {
+              "player_en": "Hansen Yang",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "杨瀚森",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": false
+            }
+          ],
           "name_zh": "波特兰开拓者"
         }
       ]
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-15T00:55:55+00:00"
+  "website_updated_at": "2026-12-15T01:04:47+00:00"
 }
