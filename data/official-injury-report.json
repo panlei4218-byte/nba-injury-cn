@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T19:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_15PM.pdf",
+  "reported_at": "2026-12-14T19:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -429,7 +429,7 @@
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Shoulder Impingement",
               "player_zh": "德雷蒙德·格林",
               "reason_zh": "右侧肩部撞击",
@@ -781,7 +781,7 @@
             },
             {
               "player_en": "Alperen Sengun",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "阿尔佩伦·申京",
               "reason_zh": "生病"
@@ -818,7 +818,7 @@
             },
             {
               "player_en": "Luguentz Dort",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Shoulder AC joint sprain",
               "player_zh": "吕冈茨·多尔特",
               "reason_zh": "伤病/疾病 - 左肩肩锁关节扭伤",
@@ -881,7 +881,7 @@
             },
             {
               "player_en": "Khaman Maluach",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "卡曼·马卢阿奇",
               "reason_zh": "左侧脚踝扭伤",
@@ -889,7 +889,7 @@
             },
             {
               "player_en": "Koa Peat",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Soreness",
               "player_zh": "科阿·皮特",
               "reason_zh": "左侧脚踝酸痛"
@@ -918,7 +918,7 @@
           "players": [
             {
               "player_en": "LaMelo Ball",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "拉梅洛·鲍尔",
               "reason_zh": "左侧脚踝扭伤",
@@ -926,7 +926,7 @@
             },
             {
               "player_en": "Joan Beringer",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Sprain",
               "player_zh": "琼·贝林格",
               "reason_zh": "左侧膝盖扭伤",
@@ -1205,8 +1205,41 @@
       "teams": [
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "达龙·霍姆斯二世",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Bryce Hopkins",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "布莱斯·霍普金斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Spencer Jones",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Thumb Sprain",
+              "player_zh": "斯宾塞·琼斯",
+              "reason_zh": "左侧拇指扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·惠特莫尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            }
+          ],
           "name_zh": "丹佛掘金"
         },
         {
@@ -1219,5 +1252,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-15T00:19:34+00:00"
+  "website_updated_at": "2026-12-15T00:55:55+00:00"
 }
