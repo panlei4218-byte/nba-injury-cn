@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-15T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_15PM.pdf",
-  "requested_at": "2026-12-15T23:30:37.507819+00:00",
+  "reported_at": "2026-12-15T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_30PM.pdf",
+  "requested_at": "2026-12-15T23:45:37.744985+00:00",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -19,7 +19,7 @@
             },
             {
               "player_en": "Dylan Harper",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Soreness"
             },
             {
