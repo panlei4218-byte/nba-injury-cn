@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-15T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_30PM.pdf",
+  "reported_at": "2026-12-15T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -65,6 +65,13 @@
               "player_zh": "哈利法·迪奥普",
               "reason_zh": "下放发展联盟",
               "important": false
+            },
+            {
+              "player_en": "Evan Mobley",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "埃文·莫布利",
+              "reason_zh": "生病"
             },
             {
               "player_en": "Nae'Qwan Tomlin",
@@ -437,5 +444,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-15T17:42:04+00:00"
+  "website_updated_at": "2026-12-15T17:59:24+00:00"
 }
