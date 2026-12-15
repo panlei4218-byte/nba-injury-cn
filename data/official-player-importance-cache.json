@@ -1071,6 +1071,14 @@
     "source_url": "https://sports.yahoo.com/nba/articles/timberwolves-vs-suns-injury-report-002353637.html",
     "evidence": "Mark Williams因左肩手术长期缺阵，无法为球队提供场上贡献，就当前球队角色而言无重要性。"
   },
+  "PHX:pat spencer": {
+    "important": null,
+    "checked_at": "2026-12-15T02:59:45.302139+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "斯宾塞与太阳签双向合同，本季场均仅4.0分钟，且12月13日对老鹰列为非激活；证据显示其非轮换，但无法完全确认该场球队角色，故无法判断重要性。"
+  },
   "POR:damian lillard": {
     "important": true,
     "checked_at": "2026-12-13T08:04:13.578043+00:00",
