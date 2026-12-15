@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_45PM.pdf",
-  "requested_at": "2026-12-14T23:54:39.274876+00:00",
+  "reported_at": "2026-12-14T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_15PM.pdf",
+  "requested_at": "2026-12-15T00:19:18.129005+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -472,7 +472,7 @@
             },
             {
               "player_en": "Moussa Cisse",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Shoulder Sprain"
             },
             {
@@ -482,17 +482,17 @@
             },
             {
               "player_en": "Jett Howard",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Kyrie Irving",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Thumb Splint"
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
@@ -531,7 +531,7 @@
             },
             {
               "player_en": "Andre Drummond",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -631,6 +631,11 @@
               "player_en": "Khaman Maluach",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Soreness"
             },
             {
               "player_en": "Mark Williams",
