@@ -127,6 +127,14 @@
     "source_url": "https://www.cbssports.com/fantasy/basketball/news/nets-trey-murphy-cleared-to-make-nets-debut-on-sunday/",
     "evidence": "2026年12月交易至篮网，交易前在鹈鹕场均32.9分钟得17.3分，预计将在篮网扮演重要角色。"
   },
+  "BOS:derrick white": {
+    "important": true,
+    "checked_at": "2026-12-15T20:57:49.879447+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/celtics-derrick-white-likely-to-sit-wednesday/",
+    "evidence": "Derrick White在2026-27赛季为凯尔特人出战23场且全部首发，场均30.0分钟、12.8分5.0助攻；2026-12-14对奇才砍23分9助攻，是球队核心后场轮换。"
+  },
   "BOS:dillon mitchell": {
     "important": false,
     "checked_at": "2026-12-15T20:23:59.118787+00:00",
