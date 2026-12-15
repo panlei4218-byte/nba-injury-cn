@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-15T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_30PM.pdf",
-  "requested_at": "2026-12-15T17:41:27.831685+00:00",
+  "reported_at": "2026-12-15T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_45PM.pdf",
+  "requested_at": "2026-12-15T17:56:30.535818+00:00",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -48,6 +48,11 @@
               "player_en": "Khalifa Diop",
               "status_en": "Out",
               "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Evan Mobley",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
             },
             {
               "player_en": "Nae'Qwan Tomlin",
