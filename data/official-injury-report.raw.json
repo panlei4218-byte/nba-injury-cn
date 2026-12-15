@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T19:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_15PM.pdf",
-  "requested_at": "2026-12-15T00:19:18.129005+00:00",
+  "reported_at": "2026-12-14T19:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_45PM.pdf",
+  "requested_at": "2026-12-15T00:55:36.538503+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -308,7 +308,7 @@
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Shoulder Impingement"
             },
             {
@@ -558,7 +558,7 @@
             },
             {
               "player_en": "Alperen Sengun",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -587,7 +587,7 @@
             },
             {
               "player_en": "Luguentz Dort",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Shoulder AC joint sprain"
             },
             {
@@ -629,12 +629,12 @@
             },
             {
               "player_en": "Khaman Maluach",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             },
             {
               "player_en": "Koa Peat",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Soreness"
             },
             {
@@ -658,12 +658,12 @@
           "players": [
             {
               "player_en": "LaMelo Ball",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             },
             {
               "player_en": "Joan Beringer",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Sprain"
             },
             {
@@ -862,8 +862,29 @@
       "teams": [
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bryce Hopkins",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Spencer Jones",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Thumb Sprain"
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "丹佛掘金"
         },
         {
