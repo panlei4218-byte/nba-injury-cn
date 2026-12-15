@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-15T16:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_15PM.pdf",
+  "reported_at": "2026-12-15T16:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -330,8 +330,63 @@
       "teams": [
         {
           "name_en": "Dallas Mavericks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tarik Biberovic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Heel Bursitis",
+              "player_zh": "塔里克·比贝罗维奇",
+              "reason_zh": "右侧脚跟滑囊炎"
+            },
+            {
+              "player_en": "Sergio de Larrea",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Knee Sprain",
+              "player_zh": "塞尔吉奥·德·拉雷亚",
+              "reason_zh": "右侧膝盖扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Jett Howard",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Sprain",
+              "player_zh": "杰特·霍华德",
+              "reason_zh": "右侧膝盖扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Kyrie Irving",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Thumb Splint",
+              "player_zh": "凯里·欧文",
+              "reason_zh": "左侧拇指夹板固定",
+              "important": true
+            },
+            {
+              "player_en": "Dereck Lively II",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery",
+              "player_zh": "德里克·莱夫利二世",
+              "reason_zh": "右侧脚部手术",
+              "important": true
+            },
+            {
+              "player_en": "Caleb Martin",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Thumb Splint",
+              "player_zh": "凯莱布·马丁",
+              "reason_zh": "右侧拇指夹板固定",
+              "important": true
+            },
+            {
+              "player_en": "P.J. Washington",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Fourth Finger Sprain",
+              "player_zh": "PJ·华盛顿",
+              "reason_zh": "伤病/疾病 - 左手第四指扭伤"
+            }
+          ],
           "name_zh": "达拉斯独行侠"
         },
         {
@@ -558,5 +613,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-15T21:35:56+00:00"
+  "website_updated_at": "2026-12-15T21:50:58+00:00"
 }
