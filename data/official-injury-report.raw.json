@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-14T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_00PM.pdf",
-  "requested_at": "2026-12-15T01:04:19.427246+00:00",
+  "reported_at": "2026-12-14T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_15PM.pdf",
+  "requested_at": "2026-12-15T01:37:20.972841+00:00",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -730,7 +730,7 @@
             },
             {
               "player_en": "Jaren Jackson Jr.",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right MCL Tear"
             }
           ],
