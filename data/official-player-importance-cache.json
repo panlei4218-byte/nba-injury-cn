@@ -127,6 +127,14 @@
     "source_url": "https://www.cbssports.com/fantasy/basketball/news/nets-trey-murphy-cleared-to-make-nets-debut-on-sunday/",
     "evidence": "2026年12月交易至篮网，交易前在鹈鹕场均32.9分钟得17.3分，预计将在篮网扮演重要角色。"
   },
+  "BOS:dillon mitchell": {
+    "important": false,
+    "checked_at": "2026-12-15T20:23:59.118787+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/celtics-dillon-mitchell-scores-in-blowout-win/",
+    "evidence": "凯尔特人双向合同球员，仅在12月14日大胜奇才的垃圾时间出场6分钟得2分；报道称其大部分时间将留在发展联盟缅因凯尔特人，当季非轮换主力。"
+  },
   "BOS:mitchell robinson": {
     "important": true,
     "checked_at": "2026-12-14T18:23:54.121146+00:00",
@@ -262,6 +270,14 @@
     "review_version": 1,
     "source_url": "https://gleague.nba.com/player/1643640/ernest-udeh,-jr#1",
     "evidence": "双向合同球员，主要效力于G联赛球队，在骑士队难以获得稳定轮换时间。"
+  },
+  "CLE:evan mobley": {
+    "important": true,
+    "checked_at": "2026-12-15T20:23:59.118762+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/cavaliers-evan-mobley-late-addition-to-injury-report/",
+    "evidence": "骑士队核心内线，因生病被列为12月15日对阵马刺的出战成疑；此前12月12日刚打出25分10篮板，球队角色重要。"
   },
   "CLE:khalifa diop": {
     "important": false,
