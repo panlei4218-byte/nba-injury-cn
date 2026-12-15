@@ -487,6 +487,14 @@
     "source_url": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/11/steve-kerr-gives-welcome-moses-moody-update/93187384007/",
     "evidence": "主帅科尔明确表示Moody是重要球员，其防守、投篮和稳定性对球队很重要，但当前因伤归期未定。"
   },
+  "HOU:alperen sengun": {
+    "important": true,
+    "checked_at": "2026-12-15T01:04:42.998388+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/rockets-alperen-sengun-iffy-to-face-new-york-monday/",
+    "evidence": "本赛季23场场均22.4分9.0板7.5助，因生病被列为 questionable，若缺阵将显著影响火箭内线轮换。"
+  },
   "HOU:fred vanvleet": {
     "important": true,
     "checked_at": "2026-12-14T21:07:27.775594+00:00",
@@ -998,6 +1006,14 @@
     "review_version": 1,
     "source_url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/12/nick-nurse-gives-latest-injury-update-on-sixers-star-jaylen-brown/93211810007/",
     "evidence": "Jaylen Brown因左腿筋伤势连续第七场缺阵，虽接近复出但尚未获准上场，对阵魔术的比赛未出场。"
+  },
+  "PHI:joel embiid": {
+    "important": true,
+    "checked_at": "2026-12-15T01:04:42.998354+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/76ers-joel-embiid-available-against-orlando/",
+    "evidence": "2026-27赛季前19场出战，近期对魔术35分钟得14分11板，球队核心中锋，伤病管理下仍预计出战。"
   },
   "PHI:justin edwards": {
     "important": null,
