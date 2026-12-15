@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-14T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_45PM.pdf",
+  "reported_at": "2026-12-14T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-14",
@@ -660,7 +660,7 @@
             },
             {
               "player_en": "Moussa Cisse",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Shoulder Sprain",
               "player_zh": "穆萨·西塞",
               "reason_zh": "右侧肩部扭伤",
@@ -676,7 +676,7 @@
             },
             {
               "player_en": "Jett Howard",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "杰特·霍华德",
               "reason_zh": "双向合同（发展联盟）",
@@ -684,7 +684,7 @@
             },
             {
               "player_en": "Kyrie Irving",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Thumb Splint",
               "player_zh": "凯里·欧文",
               "reason_zh": "左侧拇指夹板固定",
@@ -692,7 +692,7 @@
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "托比·拉瓦尔",
               "reason_zh": "双向合同（发展联盟）"
@@ -745,7 +745,7 @@
             },
             {
               "player_en": "Andre Drummond",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "安德烈·德拉蒙德",
               "reason_zh": "生病"
@@ -886,6 +886,13 @@
               "player_zh": "卡曼·马卢阿奇",
               "reason_zh": "左侧脚踝扭伤",
               "important": true
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Soreness",
+              "player_zh": "科阿·皮特",
+              "reason_zh": "左侧脚踝酸痛"
             },
             {
               "player_en": "Mark Williams",
@@ -1212,5 +1219,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-15T00:01:09+00:00"
+  "website_updated_at": "2026-12-15T00:19:34+00:00"
 }
