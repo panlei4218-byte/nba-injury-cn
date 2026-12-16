@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T14:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_00PM.pdf",
+  "reported_at": "2026-12-16T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -1263,8 +1263,15 @@
               "important": true
             },
             {
-              "player_en": "Terrence Shannon Jr",
+              "player_en": "Bones Hyland",
               "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Shin / Tibia Contusion",
+              "player_zh": "博恩斯·海兰德",
+              "reason_zh": "伤病/疾病 - 右侧小腿/胫骨挫伤"
+            },
+            {
+              "player_en": "Terrence Shannon Jr",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Wrist Contusion",
               "player_zh": "小特伦斯·香农",
               "reason_zh": "左侧手腕挫伤",
@@ -1272,7 +1279,7 @@
             },
             {
               "player_en": "Rocco Zikarsky",
-              "status_en": "Out",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "罗科·齐卡尔斯基",
               "reason_zh": "双向合同（发展联盟）"
@@ -1341,5 +1348,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T19:15:17+00:00"
+  "website_updated_at": "2026-12-16T19:37:13+00:00"
 }
