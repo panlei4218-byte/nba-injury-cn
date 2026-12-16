@@ -327,6 +327,10 @@
     "source_url": "https://sportsfly.cbsistatic.com/nba/players/28955441/naeqwan-tomlin/#1",
     "evidence": "因背伤归期未定，且受伤前也未被预计进入常规轮换，属于应急深度选项。"
   },
+  "CLE:zack austin": {
+    "failure_count": 1,
+    "last_failure_at": "2026-12-16T00:35:38.301894+00:00"
+  },
   "DAL:caleb martin": {
     "important": true,
     "checked_at": "2026-12-14T06:49:25.334172+00:00",
