@@ -5,7 +5,7 @@ import json
 import os
 import re
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -17,6 +17,8 @@ CACHE = DATA / "official-translation-cache.json"
 IMPORTANCE_CACHE = DATA / "official-player-importance-cache.json"
 IMPORTANCE_WEB_BATCH_SIZE = 6
 IMPORTANCE_REVIEW_VERSION = 1
+IMPORTANCE_RETRY_DELAY = timedelta(hours=24)
+IMPORTANCE_MAX_FAILURES = 3
 TEAM_ALIASES = {"BRK": "BKN", "PHO": "PHX", "NOL": "NOP", "UTH": "UTA"}
 COMMON_NAMES = {"hansen yang": "杨瀚森", "pj washington": "PJ·华盛顿", "goga bitadze": "戈加·比塔泽"}
 GLOSSARY = json.loads(Path(__file__).with_name("official-glossary.json").read_text(encoding="utf-8"))
@@ -110,6 +112,19 @@ def reviewed_importance(item):
     )
 
 
+def importance_retry_state(item, now):
+    if not isinstance(item, dict):
+        return "ready"
+    if item.get("failure_count", 0) >= IMPORTANCE_MAX_FAILURES:
+        return "paused"
+    last_failure = item.get("last_failure_at")
+    if last_failure:
+        elapsed = now - datetime.fromisoformat(last_failure)
+        if elapsed < IMPORTANCE_RETRY_DELAY:
+            return "cooldown"
+    return "ready"
+
+
 def apply_player_importance(report, cache, key, now):
     players = []
     candidates = {}
@@ -142,21 +157,33 @@ def apply_player_importance(report, cache, key, now):
             candidates.setdefault(player_key, {"name": name.title(), "team": code, "game_date": latest_game})
 
     pending = [player_key for player_key in candidates if not reviewed_importance(cache.get(player_key))]
+    states = {player_key: importance_retry_state(cache.get(player_key), now) for player_key in pending}
+    ready = [player_key for player_key, state in states.items() if state == "ready"]
+    cooldown = sum(state == "cooldown" for state in states.values())
+    paused = sum(state == "paused" for state in states.values())
     print(f"Player importance {now.isoformat()}: {current_count} current, "
-          f"{len(candidates)} total, {len(pending)} pending, {len(candidates) - len(pending)} cache hits")
+          f"{len(candidates) - len(pending)} cache hits, {len(ready)} ready, "
+          f"{cooldown} cooling down, {paused} paused")
+    requests = 0
     if key:
-        attempts = 0
-        for start in range(0, len(pending), IMPORTANCE_WEB_BATCH_SIZE):
-            batch = pending[start:start + IMPORTANCE_WEB_BATCH_SIZE]
+        for start in range(0, len(ready), IMPORTANCE_WEB_BATCH_SIZE):
+            batch = ready[start:start + IMPORTANCE_WEB_BATCH_SIZE]
             batch_no = start // IMPORTANCE_WEB_BATCH_SIZE + 1
-            for attempt in (1, 2):
-                attempts += 1
-                batch = assess_importance(batch, candidates, cache, key, batch_no, attempt)
-                if not batch:
-                    break
+            requests += 1
+            failed = assess_importance(batch, candidates, cache, key, batch_no)
+            failure_time = datetime.now(timezone.utc)
+            for player_key in failed:
+                item = cache.get(player_key)
+                item = dict(item) if isinstance(item, dict) else {}
+                failures = item.get("failure_count", 0) + 1
+                item.update(failure_count=failures, last_failure_at=failure_time.isoformat())
+                cache[player_key] = item
+                retry = ("automatic retry paused" if failures >= IMPORTANCE_MAX_FAILURES
+                         else f"next eligible at {(failure_time + IMPORTANCE_RETRY_DELAY).isoformat()}")
+                print(f"Player importance {player_key}: failure {failures}/{IMPORTANCE_MAX_FAILURES}, {retry}")
         remaining = sum(not reviewed_importance(cache.get(player_key)) for player_key in pending)
         print(f"Player importance review complete: {len(pending) - remaining} saved, "
-              f"{remaining} pending for a later run, {attempts} requests")
+              f"{remaining} without a verified result")
     else:
         print("Player importance: AI key unavailable; using cached decisions")
 
@@ -165,10 +192,11 @@ def apply_player_importance(report, cache, key, now):
         item = cache.get(player_key)
         if reviewed_importance(item) and item["important"] is not None:
             player["important"] = item["important"]
+    return requests
 
 
-def assess_importance(player_keys, candidates, cache, key, batch_no, attempt):
-    context = f"Player importance batch {batch_no}, attempt {attempt}, {len(player_keys)} players"
+def assess_importance(player_keys, candidates, cache, key, batch_no):
+    context = f"Player importance batch {batch_no}, {len(player_keys)} players"
     print(f"{datetime.now(timezone.utc).isoformat()} {context}: starting")
     instructions = (
         "必须逐一联网搜索每位球员的姓名和所列球队，每位球员至少有一条搜索词包含输入中的完整英文姓名。"
@@ -239,10 +267,12 @@ def main():
             pending[f"reason:{raw_reason}"] = ("reason", raw_reason)
     key = os.getenv("DEEPSEEK_API_KEY", "")
     tasks = list(pending.items())
+    translation_requests = 0
     if key:
         for start in range(0, len(tasks), 30):
             batch = tasks[start:start+30]
             try:
+                translation_requests += 1
                 result = request_batch([{"id": str(i), "kind": kind, "text": raw}
                                         for i, (_, (kind, raw)) in enumerate(batch)], key)
                 for i, (cache_key, _) in enumerate(batch):
@@ -264,7 +294,9 @@ def main():
     except (OSError, ValueError) as exc:
         print(f"Player importance cache unavailable ({type(exc).__name__}); rebuilding on successful responses")
         importance_cache = {}
-    apply_player_importance(report, importance_cache, key, datetime.now(timezone.utc))
+    importance_requests = apply_player_importance(report, importance_cache, key, datetime.now(timezone.utc))
+    print(f"DeepSeek API requests this run: translation={translation_requests}, "
+          f"player importance web={importance_requests}")
     previous = read(PUBLISHED, {})
     previous_update = previous.pop("website_updated_at", None)
     if previous_update and previous == report:
