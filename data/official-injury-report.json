@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T16:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_15PM.pdf",
+  "reported_at": "2026-12-16T16:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -111,7 +111,7 @@
             },
             {
               "player_en": "Stephen Curry",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Elbow Inflammation / Soreness",
               "player_zh": "斯蒂芬·库里",
               "reason_zh": "右侧手肘炎症 / 酸痛"
@@ -1348,5 +1348,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T21:27:45+00:00"
+  "website_updated_at": "2026-12-16T21:42:54+00:00"
 }
