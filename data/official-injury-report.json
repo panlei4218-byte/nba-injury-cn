@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_00PM.pdf",
+  "reported_at": "2026-12-16T16:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -364,7 +364,7 @@
             },
             {
               "player_en": "Isaiah Joe",
-              "status_en": "Probable",
+              "status_en": "Questionable",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "以赛亚·乔",
               "reason_zh": "生病"
@@ -1348,5 +1348,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T21:12:48+00:00"
+  "website_updated_at": "2026-12-16T21:27:45+00:00"
 }
