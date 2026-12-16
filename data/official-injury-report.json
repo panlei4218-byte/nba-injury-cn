@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45PM.pdf",
+  "reported_at": "2026-12-16T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -9,8 +9,40 @@
       "teams": [
         {
           "name_en": "Cleveland Cavaliers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Zack Austin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "扎克·奥斯汀",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Khalifa Diop",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "哈利法·迪奥普",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Nae'Qwan Tomlin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Low Back Stress Reaction",
+              "player_zh": "纳奎万·汤姆林",
+              "reason_zh": "下背部应力反应",
+              "important": false
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小欧内斯特·乌德",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            }
+          ],
           "name_zh": "克利夫兰骑士"
         },
         {
@@ -331,6 +363,13 @@
               "important": false
             },
             {
+              "player_en": "Isaiah Joe",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "以赛亚·乔",
+              "reason_zh": "生病"
+            },
+            {
               "player_en": "Ugonna Onyenso",
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
@@ -417,7 +456,7 @@
             },
             {
               "player_en": "Payton Pritchard",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Personal Reasons",
               "player_zh": "佩顿·普里查德",
               "reason_zh": "个人原因",
@@ -425,7 +464,7 @@
             },
             {
               "player_en": "Derrick White",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Rest",
               "player_zh": "德里克·怀特",
               "reason_zh": "轮休",
@@ -582,6 +621,13 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Tightness",
+              "player_zh": "贾米森·巴特尔",
+              "reason_zh": "下背部紧绷"
+            },
+            {
               "player_en": "Jaden Bradley",
               "status_en": "Out",
               "reason_en": "G League - On Assignment",
@@ -623,7 +669,7 @@
             },
             {
               "player_en": "Malachi Smith",
-              "status_en": "Out",
+              "status_en": "Questionable",
               "reason_en": "G League - Two-Way",
               "player_zh": "马拉基·史密斯",
               "reason_zh": "双向合同（发展联盟）",
@@ -1232,5 +1278,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T18:03:28+00:00"
+  "website_updated_at": "2026-12-16T18:28:45+00:00"
 }
