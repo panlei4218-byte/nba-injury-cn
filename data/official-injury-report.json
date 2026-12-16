@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T12:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15PM.pdf",
+  "reported_at": "2026-12-16T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -461,7 +461,7 @@
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Sprain",
               "player_zh": "塞尔吉奥·德·拉雷亚",
               "reason_zh": "右侧膝盖扭伤",
@@ -469,7 +469,7 @@
             },
             {
               "player_en": "Jett Howard",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Sprain",
               "player_zh": "杰特·霍华德",
               "reason_zh": "右侧膝盖扭伤",
@@ -477,7 +477,7 @@
             },
             {
               "player_en": "Kyrie Irving",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Thumb Splint",
               "player_zh": "凯里·欧文",
               "reason_zh": "左侧拇指夹板固定",
@@ -501,7 +501,7 @@
             },
             {
               "player_en": "P.J. Washington",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Fourth Finger Sprain",
               "player_zh": "PJ·华盛顿",
               "reason_zh": "伤病/疾病 - 左手第四指扭伤"
@@ -1123,7 +1123,7 @@
           "players": [
             {
               "player_en": "Joan Beringer",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Sprain",
               "player_zh": "琼·贝林格",
               "reason_zh": "左侧膝盖扭伤",
@@ -1232,5 +1232,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T17:27:38+00:00"
+  "website_updated_at": "2026-12-16T18:03:28+00:00"
 }
