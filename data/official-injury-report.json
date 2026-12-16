@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-15T22:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_10_15PM.pdf",
+  "reported_at": "2026-12-15T22:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_10_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -152,7 +152,7 @@
           "players": [
             {
               "player_en": "Toumani Camara",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "图马尼·卡马拉",
               "reason_zh": "生病",
@@ -176,7 +176,7 @@
             },
             {
               "player_en": "Damian Lillard",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Calf Injury Management",
               "player_zh": "达米安·利拉德",
               "reason_zh": "右侧小腿伤势管理",
@@ -1369,5 +1369,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-16T03:30:55+00:00"
+  "website_updated_at": "2026-12-16T04:06:38+00:00"
 }
