@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T14:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_00PM.pdf",
-  "requested_at": "2026-12-16T19:15:06.773807+00:00",
+  "reported_at": "2026-12-16T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_02_15PM.pdf",
+  "requested_at": "2026-12-16T19:35:49.958632+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -907,13 +907,18 @@
               "reason_en": "Injury/Illness - Right Knee Arthroscopy"
             },
             {
-              "player_en": "Terrence Shannon Jr",
+              "player_en": "Bones Hyland",
               "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Shin / Tibia Contusion"
+            },
+            {
+              "player_en": "Terrence Shannon Jr",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Wrist Contusion"
             },
             {
               "player_en": "Rocco Zikarsky",
-              "status_en": "Out",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
             }
           ],
