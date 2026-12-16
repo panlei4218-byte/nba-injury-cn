@@ -367,6 +367,10 @@
     "source_url": "https://mchina.nba.cn/player/1630619#1",
     "evidence": "2025-26赛季为独行侠出战38场仅1次首发，场均13.9分钟。CBS Sports指其为第三中锋，轮换次序靠后。"
   },
+  "DAL:pj washington": {
+    "failure_count": 1,
+    "last_failure_at": "2026-12-16T00:24:24.209547+00:00"
+  },
   "DAL:sergio de larrea": {
     "important": false,
     "checked_at": "2026-12-14T06:49:20.751941+00:00",
@@ -630,6 +634,10 @@
     "review_version": 1,
     "source_url": "https://www.basketball-reference.com/players/k/konanya01.html?&cf=1987#1",
     "evidence": "2026-27赛季复出后仅出战4场，场均13分钟且0首发；因犯规问题难以获得稳定时间，属于替补边缘内线。"
+  },
+  "LAL:bronny james": {
+    "failure_count": 1,
+    "last_failure_at": "2026-12-16T00:24:24.209547+00:00"
   },
   "LAL:luka doncic": {
     "important": true,
@@ -942,6 +950,10 @@
     "review_version": 1,
     "source_url": "https://www.heraldonline.com/sports/article318528416.html",
     "evidence": "Chet Holmgren是雷霆重要内线，但本场因右膝伤势恢复被列为out，无法出战；其球队角色重要，不过当场比赛不参与。"
+  },
+  "OKC:isaiah hartenstein": {
+    "failure_count": 1,
+    "last_failure_at": "2026-12-16T00:24:24.209547+00:00"
   },
   "OKC:jalen williams": {
     "important": true,
@@ -1342,6 +1354,10 @@
     "review_version": 1,
     "source_url": "https://www.thestar.com/sports/doug-smiths-sports-blog/raptors-mailbag-who-makes-the-10-man-rotation-when-everyone-is-healthy/article_b349cfc3-f2e0-41fe-808f-4801a5ef544c.html#1",
     "evidence": "Trayce Jackson-Davis被多伦多当地记者视为猛龙10人轮换的边缘成员（第9或第10人），场均预计10-14分钟，属于球队轮换深度的一部分。"
+  },
+  "UTA:darryn peterson": {
+    "failure_count": 1,
+    "last_failure_at": "2026-12-16T00:24:24.209547+00:00"
   },
   "UTA:harrison ingram": {
     "important": false,
