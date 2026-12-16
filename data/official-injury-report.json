@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T16:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_30PM.pdf",
+  "reported_at": "2026-12-16T16:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -1315,8 +1315,49 @@
       "teams": [
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jrue Holiday",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Shoulder Strain",
+              "player_zh": "朱·霍勒迪",
+              "reason_zh": "左侧肩部拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture",
+              "player_zh": "维特·克雷伊奇",
+              "reason_zh": "左侧脚踝骨折",
+              "important": false
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Injury Management",
+              "player_zh": "达米安·利拉德",
+              "reason_zh": "右侧小腿伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery",
+              "player_zh": "谢登·夏普",
+              "reason_zh": "右侧半月板手术",
+              "important": false
+            },
+            {
+              "player_en": "Hansen Yang",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "杨瀚森",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": false
+            }
+          ],
           "name_zh": "波特兰开拓者"
         },
         {
@@ -1348,5 +1389,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T21:42:54+00:00"
+  "website_updated_at": "2026-12-16T22:04:25+00:00"
 }
