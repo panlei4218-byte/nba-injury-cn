@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-15T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_00PM.pdf",
+  "reported_at": "2026-12-15T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -58,6 +58,13 @@
           "name_en": "Cleveland Cavaliers",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Zack Austin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "扎克·奥斯汀",
+              "reason_zh": "双向合同（发展联盟）"
+            },
             {
               "player_en": "Khalifa Diop",
               "status_en": "Out",
@@ -1362,5 +1369,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-16T00:16:02+00:00"
+  "website_updated_at": "2026-12-16T00:35:38+00:00"
 }
