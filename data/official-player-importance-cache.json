@@ -71,6 +71,14 @@
     "source_url": "https://sports.yahoo.com/nba/articles/nets-ben-saraf-chance-rotation-180053606.html#1",
     "evidence": "Ben Saraf本赛季主要在G联赛锻炼，NBA出场时间极少（仅2场共13分钟），虽有呼声要求给他机会，但当前并非篮网轮换的重要部分。"
   },
+  "BKN:dayron sharpe": {
+    "important": true,
+    "checked_at": "2026-12-16T00:15:57.470749+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/nets-dayron-sharpe-probable-for-wednesday/",
+    "evidence": "篮网中锋夏普本赛季场均约25分钟，得9.0分7.8篮板3.9助攻1.2盖帽，是主要内线轮换；12-14因左膝酸痛列为probable，仍预计出战，角色重要。"
+  },
   "BKN:drake powell": {
     "important": false,
     "checked_at": "2026-12-13T08:02:24.024515+00:00",
@@ -126,6 +134,14 @@
     "review_version": 1,
     "source_url": "https://www.cbssports.com/fantasy/basketball/news/nets-trey-murphy-cleared-to-make-nets-debut-on-sunday/",
     "evidence": "2026年12月交易至篮网，交易前在鹈鹕场均32.9分钟得17.3分，预计将在篮网扮演重要角色。"
+  },
+  "BOS:amari williams": {
+    "important": null,
+    "checked_at": "2026-12-16T00:15:54.510160+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": null,
+    "evidence": "Amari Williams在12月14日凯尔特人对奇才的统计中出场0分钟、无任何数据；缺乏其本季首发或稳定轮换的证据，无法判断其对凯尔特人的角色重要性。"
   },
   "BOS:derrick white": {
     "important": true,
@@ -687,6 +703,14 @@
     "source_url": "https://basketball.realgm.com/player/Klay-Thompson/GameLogs/4717/All#1",
     "evidence": "2026-27赛季为热火首发得分后卫，近期比赛均以首发身份出场，场均约24分钟，属主要轮换。"
   },
+  "MIA:nikola jovic": {
+    "important": false,
+    "checked_at": "2026-12-16T00:15:57.470762+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/heats-nikola-jovic-drains-four-triples-off-bench/",
+    "evidence": "热火前锋约维奇12-14对公牛仅替补出战16分钟得15分；报道明确其因阿德巴约等占据前场大量时间而角色有限，属边缘轮换而非核心。"
+  },
   "MIA:pelle larsson": {
     "important": true,
     "checked_at": "2026-12-13T08:03:44.459375+00:00",
@@ -886,6 +910,14 @@
     "review_version": 1,
     "source_url": "https://nypost.com/2026/12/13/sports/knicks-starting-lineup-underwhelms-despite-og-anunobys-return/",
     "evidence": "Miles McBride是尼克斯轮换阵容中的关键替补后卫。2026-27赛季季前预测中他被列为替补席主要轮换之一，但赛季初期因运动疝气伤势出场时间减少，并缺席了12月12日对阵热火的比赛。"
+  },
+  "NYK:mohamed diawara": {
+    "important": false,
+    "checked_at": "2026-12-16T00:15:57.470774+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/knicks-mohamed-diawara-sidelined-vs-pelicans/",
+    "evidence": "尼克斯前锋迪亚瓦拉2026-12-14仅出战8分钟得0分，随后因左小腿拉伤被列为缺阵；腾讯体育数据显示其赛季场均约11.2分钟、3.1分，属末端轮换。"
   },
   "NYK:og anunoby": {
     "important": true,
@@ -1366,6 +1398,14 @@
     "review_version": 1,
     "source_url": "https://www.nba.com/stats/player/1629004/misc#1",
     "evidence": "2026-27赛季为爵士出战20场，场均20.1分钟，属于常规轮换球员。"
+  },
+  "WAS:alex sarr": {
+    "important": true,
+    "checked_at": "2026-12-16T00:15:57.470712+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/wizards-alex-sarr-drains-three-triples-in-loss/",
+    "evidence": "奇才中锋萨尔在2026-12-14对凯尔特人首发/核心轮换出战31分钟，得17分4篮板2盖帽；12-14伤情报道称其左脚酸痛出战成疑，但近期连续多场出场时间充足，属球队重要内线。"
   },
   "WAS:deandre ayton": {
     "important": false,
