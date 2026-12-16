@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_45PM.pdf",
+  "reported_at": "2026-12-16T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -125,6 +125,14 @@
               "important": true
             },
             {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Soreness",
+              "player_zh": "德安东尼·梅尔顿",
+              "reason_zh": "左侧膝盖酸痛",
+              "important": true
+            },
+            {
               "player_en": "Moses Moody",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
@@ -202,7 +210,7 @@
             },
             {
               "player_en": "Cam Christie",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "卡姆·克里斯蒂",
               "reason_zh": "双向合同（发展联盟）",
@@ -210,7 +218,7 @@
             },
             {
               "player_en": "Nick Martinelli",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "尼克·马丁内利",
               "reason_zh": "双向合同（发展联盟）",
@@ -310,7 +318,7 @@
             },
             {
               "player_en": "Luke Kennard",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Cervical Thoracic Sprain",
               "player_zh": "卢克·肯纳德",
               "reason_zh": "伤病/疾病——颈胸椎扭伤",
@@ -322,6 +330,14 @@
               "reason_en": "Injury/Illness - Left Ankle Boney Edema",
               "player_zh": "科阿·皮特",
               "reason_zh": "伤病/疾病 - 左脚踝骨水肿"
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "德鲁·蒂米",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Mark Williams",
@@ -348,7 +364,7 @@
             },
             {
               "player_en": "Jalen Duren",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain",
               "player_zh": "杰伦·杜伦",
               "reason_zh": "右侧腘绳肌拉伤, 左侧脚踝扭伤",
@@ -364,7 +380,7 @@
             },
             {
               "player_en": "Isaiah Joe",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "以赛亚·乔",
               "reason_zh": "生病"
@@ -685,7 +701,7 @@
           "players": [
             {
               "player_en": "Jamison Battle",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Tightness",
               "player_zh": "贾米森·巴特尔",
               "reason_zh": "下背部紧绷"
@@ -724,7 +740,7 @@
             },
             {
               "player_en": "Collin Murray-Boyles",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Shin / Tibia Contusion",
               "player_zh": "科林·默里-博伊尔斯",
               "reason_zh": "伤病/疾病 - 左小腿/胫骨挫伤",
@@ -1428,5 +1444,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T23:03:35+00:00"
+  "website_updated_at": "2026-12-16T23:27:53+00:00"
 }
