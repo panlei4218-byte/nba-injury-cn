@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T09:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_09_15AM.pdf",
+  "reported_at": "2026-12-16T09:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_09_30AM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -76,6 +76,13 @@
               "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
               "player_zh": "吉米·巴特勒",
               "reason_zh": "右侧前交叉韧带修复手术"
+            },
+            {
+              "player_en": "Stephen Curry",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Elbow Inflammation / Soreness",
+              "player_zh": "斯蒂芬·库里",
+              "reason_zh": "右侧手肘炎症 / 酸痛"
             },
             {
               "player_en": "Draymond Green",
@@ -1225,5 +1232,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-16T14:27:43+00:00"
+  "website_updated_at": "2026-12-16T14:48:20+00:00"
 }
