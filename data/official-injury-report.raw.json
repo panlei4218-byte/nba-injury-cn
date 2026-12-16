@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf",
-  "requested_at": "2026-12-16T22:12:36.088356+00:00",
+  "reported_at": "2026-12-16T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_15PM.pdf",
+  "requested_at": "2026-12-16T22:32:21.584008+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -944,8 +944,29 @@
         },
         {
           "name_en": "Philadelphia 76ers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jaylen Brown",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management"
+            },
+            {
+              "player_en": "Ariel Hukporti",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Rupture / Tear"
+            },
+            {
+              "player_en": "Labaron Philon Jr.",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Dean Wade",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management"
+            }
+          ],
           "name_zh": "费城76人"
         }
       ]
