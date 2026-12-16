@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T12:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15PM.pdf",
-  "requested_at": "2026-12-16T17:42:27.949750+00:00",
+  "reported_at": "2026-12-16T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45PM.pdf",
+  "requested_at": "2026-12-16T17:57:27.766228+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -338,17 +338,17 @@
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Sprain"
             },
             {
               "player_en": "Jett Howard",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Sprain"
             },
             {
               "player_en": "Kyrie Irving",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Thumb Splint"
             },
             {
@@ -363,7 +363,7 @@
             },
             {
               "player_en": "P.J. Washington",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Fourth Finger Sprain"
             }
           ],
@@ -816,7 +816,7 @@
           "players": [
             {
               "player_en": "Joan Beringer",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Sprain"
             },
             {
