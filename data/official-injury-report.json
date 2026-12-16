@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-15T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_45PM.pdf",
+  "reported_at": "2026-12-15T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-15",
@@ -568,7 +568,8 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Foot Inflammation / Soreness",
               "player_zh": "亚历克斯·萨尔",
-              "reason_zh": "左侧脚部炎症 / 酸痛"
+              "reason_zh": "左侧脚部炎症 / 酸痛",
+              "important": true
             },
             {
               "player_en": "Tristan Vukcevic",
@@ -724,6 +725,14 @@
               "important": false
             },
             {
+              "player_en": "Day'Ron Sharpe",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Left Knee Soreness",
+              "player_zh": "戴龙·夏普",
+              "reason_zh": "左侧膝盖酸痛",
+              "important": true
+            },
+            {
               "player_en": "Nolan Traore",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
@@ -826,7 +835,8 @@
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Elbow Inflammation / Soreness",
               "player_zh": "尼古拉·约维奇",
-              "reason_zh": "左侧手肘炎症 / 酸痛"
+              "reason_zh": "左侧手肘炎症 / 酸痛",
+              "important": false
             },
             {
               "player_en": "Pelle Larsson",
@@ -910,7 +920,8 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Calf Strain",
               "player_zh": "穆罕默德·迪亚瓦拉",
-              "reason_zh": "左侧小腿拉伤"
+              "reason_zh": "左侧小腿拉伤",
+              "important": false
             },
             {
               "player_en": "Miles McBride",
@@ -1351,5 +1362,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-16T00:01:00+00:00"
+  "website_updated_at": "2026-12-16T00:16:02+00:00"
 }
