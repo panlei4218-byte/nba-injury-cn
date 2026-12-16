@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T12:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_00PM.pdf",
-  "requested_at": "2026-12-16T17:12:27.549183+00:00",
+  "reported_at": "2026-12-16T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15PM.pdf",
+  "requested_at": "2026-12-16T17:27:27.259848+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -277,7 +277,7 @@
             },
             {
               "player_en": "Alex Sarr",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Foot Inflammation / Soreness"
             },
             {
@@ -469,7 +469,7 @@
           "players": [
             {
               "player_en": "Nikola Jovic",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Elbow Inflammation / Soreness"
             },
             {
@@ -694,8 +694,8 @@
             },
             {
               "player_en": "Leonard Miller",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Illness"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Jaylin Sellers",
