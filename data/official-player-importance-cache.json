@@ -1055,6 +1055,14 @@
     "source_url": null,
     "evidence": "仅有报道称Justin Edwards状态为“出战成疑（Questionable）：被下放（On Assignment）”，无法确认其在12月14日对阵魔术比赛中的实际球队角色。"
   },
+  "PHX:collin gillespie": {
+    "important": true,
+    "checked_at": "2026-12-16T00:00:52.545951+00:00",
+    "web_searched": true,
+    "review_version": 1,
+    "source_url": "https://www.cbssports.com/fantasy/basketball/news/suns-collin-gillespie-dishes-out-eight-assists-saturday/",
+    "evidence": "2026-12-12报道称吉莱斯皮连续第二场首发并出战27分钟，是太阳首发控卫；12-14报道其仍首发并得25分，虽可能因脚踝伤缺阵，但当前角色重要。"
+  },
   "PHX:drew timme": {
     "important": false,
     "checked_at": "2026-12-13T08:04:13.578003+00:00",
