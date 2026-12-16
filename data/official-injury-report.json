@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_45PM.pdf",
+  "reported_at": "2026-12-16T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -808,6 +808,13 @@
               "important": false
             },
             {
+              "player_en": "Quinten Post",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "昆滕·波斯特",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
               "player_en": "Richie Saunders",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Surgery",
@@ -1389,5 +1396,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T22:04:25+00:00"
+  "website_updated_at": "2026-12-16T22:12:49+00:00"
 }
