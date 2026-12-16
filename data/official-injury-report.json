@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T12:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_00PM.pdf",
+  "reported_at": "2026-12-16T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -378,7 +378,7 @@
             },
             {
               "player_en": "Alex Sarr",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Foot Inflammation / Soreness",
               "player_zh": "亚历克斯·萨尔",
               "reason_zh": "左侧脚部炎症 / 酸痛",
@@ -645,7 +645,7 @@
           "players": [
             {
               "player_en": "Nikola Jovic",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Elbow Inflammation / Soreness",
               "player_zh": "尼古拉·约维奇",
               "reason_zh": "左侧手肘炎症 / 酸痛",
@@ -957,10 +957,10 @@
             },
             {
               "player_en": "Leonard Miller",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Illness",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "伦纳德·米勒",
-              "reason_zh": "生病",
+              "reason_zh": "",
               "important": true
             },
             {
@@ -1231,6 +1231,6 @@
       ]
     }
   ],
-  "translations_pending": 0,
-  "website_updated_at": "2026-12-16T17:12:42+00:00"
+  "translations_pending": 1,
+  "website_updated_at": "2026-12-16T17:27:38+00:00"
 }
