@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_15PM.pdf",
-  "requested_at": "2026-12-16T23:27:37.395409+00:00",
+  "reported_at": "2026-12-16T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf",
+  "requested_at": "2026-12-16T23:42:38.220675+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -90,12 +90,12 @@
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Shoulder Impingement"
             },
             {
               "player_en": "De'Anthony Melton",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Soreness"
             },
             {
@@ -116,13 +116,18 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Kobe Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
               "player_en": "Johnny Furphy",
               "status_en": "Out",
               "reason_en": "Return to Competition Reconditioning"
             },
             {
               "player_en": "Tyrese Haliburton",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Calf Tightness / Soreness"
             },
             {
@@ -134,6 +139,11 @@
               "player_en": "Ben Sheppard",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Meniscus Surgery"
+            },
+            {
+              "player_en": "Braden Smith",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             }
           ],
           "name_zh": "印第安纳步行者"
@@ -532,7 +542,7 @@
             },
             {
               "player_en": "Malachi Smith",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "G League - Two-Way"
             }
           ],
