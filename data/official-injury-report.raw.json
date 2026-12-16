@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45PM.pdf",
-  "requested_at": "2026-12-16T18:12:28.207982+00:00",
+  "reported_at": "2026-12-16T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00PM.pdf",
+  "requested_at": "2026-12-16T18:27:27.932975+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -10,8 +10,29 @@
       "teams": [
         {
           "name_en": "Cleveland Cavaliers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Zack Austin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Khalifa Diop",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Nae'Qwan Tomlin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Low Back Stress Reaction"
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "克利夫兰骑士"
         },
         {
@@ -242,6 +263,11 @@
               "reason_en": "Injury/Illness - Left Adductor Strain"
             },
             {
+              "player_en": "Isaiah Joe",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
               "player_en": "Ugonna Onyenso",
               "status_en": "Out",
               "reason_en": "G League - Two-Way"
@@ -304,12 +330,12 @@
             },
             {
               "player_en": "Payton Pritchard",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Personal Reasons"
             },
             {
               "player_en": "Derrick White",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Rest"
             },
             {
@@ -424,6 +450,11 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Tightness"
+            },
+            {
               "player_en": "Jaden Bradley",
               "status_en": "Out",
               "reason_en": "G League - On Assignment"
@@ -450,7 +481,7 @@
             },
             {
               "player_en": "Malachi Smith",
-              "status_en": "Out",
+              "status_en": "Questionable",
               "reason_en": "G League - Two-Way"
             }
           ],
