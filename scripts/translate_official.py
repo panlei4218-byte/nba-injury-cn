@@ -125,7 +125,7 @@ def importance_retry_state(item, now):
     return "ready"
 
 
-def apply_player_importance(report, cache, key, now):
+def apply_player_importance(report, cache, key, now, *, allow_web=False):
     players = []
     candidates = {}
     for game in report["games"]:
@@ -165,27 +165,28 @@ def apply_player_importance(report, cache, key, now):
           f"{len(candidates) - len(pending)} cache hits, {len(ready)} ready, "
           f"{cooldown} cooling down, {paused} paused")
     requests = 0
-    if key:
-        for start in range(0, len(ready), IMPORTANCE_WEB_BATCH_SIZE):
-            batch = ready[start:start + IMPORTANCE_WEB_BATCH_SIZE]
-            batch_no = start // IMPORTANCE_WEB_BATCH_SIZE + 1
-            requests += 1
-            failed = assess_importance(batch, candidates, cache, key, batch_no)
-            failure_time = datetime.now(timezone.utc)
-            for player_key in failed:
-                item = cache.get(player_key)
-                item = dict(item) if isinstance(item, dict) else {}
-                failures = item.get("failure_count", 0) + 1
-                item.update(failure_count=failures, last_failure_at=failure_time.isoformat())
-                cache[player_key] = item
-                retry = ("automatic retry paused" if failures >= IMPORTANCE_MAX_FAILURES
-                         else f"next eligible at {(failure_time + IMPORTANCE_RETRY_DELAY).isoformat()}")
-                print(f"Player importance {player_key}: failure {failures}/{IMPORTANCE_MAX_FAILURES}, {retry}")
-        remaining = sum(not reviewed_importance(cache.get(player_key)) for player_key in pending)
-        print(f"Player importance review complete: {len(pending) - remaining} saved, "
-              f"{remaining} without a verified result")
-    else:
+    if not allow_web:
+        print("Player importance web search disabled for this run; using cached decisions")
+    elif not key:
         print("Player importance: AI key unavailable; using cached decisions")
+    elif not ready:
+        print("Player importance manual review: no eligible players")
+    else:
+        batch = ready[:IMPORTANCE_WEB_BATCH_SIZE]
+        requests = 1
+        failed = assess_importance(batch, candidates, cache, key, 1)
+        failure_time = datetime.now(timezone.utc)
+        for player_key in failed:
+            item = cache.get(player_key)
+            item = dict(item) if isinstance(item, dict) else {}
+            failures = item.get("failure_count", 0) + 1
+            item.update(failure_count=failures, last_failure_at=failure_time.isoformat())
+            cache[player_key] = item
+            retry = ("retry paused" if failures >= IMPORTANCE_MAX_FAILURES
+                     else f"next eligible at {(failure_time + IMPORTANCE_RETRY_DELAY).isoformat()}")
+            print(f"Player importance {player_key}: failure {failures}/{IMPORTANCE_MAX_FAILURES}, {retry}")
+        print(f"Player importance manual review complete: {len(batch) - len(failed)} saved, "
+              f"{len(failed)} failed, {len(ready) - len(batch)} eligible players remaining")
 
     for player, player_key in players:
         player.pop("important", None)
@@ -294,7 +295,10 @@ def main():
     except (OSError, ValueError) as exc:
         print(f"Player importance cache unavailable ({type(exc).__name__}); rebuilding on successful responses")
         importance_cache = {}
-    importance_requests = apply_player_importance(report, importance_cache, key, datetime.now(timezone.utc))
+    importance_requests = apply_player_importance(
+        report, importance_cache, key, datetime.now(timezone.utc),
+        allow_web=os.getenv("REVIEW_PLAYER_IMPORTANCE") == "true",
+    )
     print(f"DeepSeek API requests this run: translation={translation_requests}, "
           f"player importance web={importance_requests}")
     previous = read(PUBLISHED, {})
