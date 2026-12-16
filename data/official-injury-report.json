@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T13:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00PM.pdf",
+  "reported_at": "2026-12-16T13:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -523,6 +523,13 @@
               "important": true
             },
             {
+              "player_en": "Tobi Lawal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "托比·拉瓦尔",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
               "player_en": "Dereck Lively II",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Foot Surgery",
@@ -578,7 +585,7 @@
             },
             {
               "player_en": "Day'Ron Sharpe",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Soreness",
               "player_zh": "戴龙·夏普",
               "reason_zh": "左侧膝盖酸痛",
@@ -612,8 +619,64 @@
       "teams": [
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "达龙·福克斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Dylan Harper",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "迪伦·哈珀",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Tobias Harris",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Injury Management",
+              "player_zh": "托拜厄斯·哈里斯",
+              "reason_zh": "左侧小腿伤势管理"
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "凯尔登·约翰逊",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Luke Kornet",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons",
+              "player_zh": "卢克·科内特",
+              "reason_zh": "个人原因",
+              "important": true
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "杰登·昆坦斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            },
+            {
+              "player_en": "Victor Wembanyama",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Glute Contusion",
+              "player_zh": "维克托·文班亚马",
+              "reason_zh": "伤病/疾病 - 右侧臀部挫伤",
+              "important": true
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         },
         {
@@ -868,10 +931,10 @@
             },
             {
               "player_en": "Keegan Murray",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Ankle Injury Management",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "基根·穆雷",
-              "reason_zh": "左侧脚踝伤势管理",
+              "reason_zh": "",
               "important": true
             },
             {
@@ -1041,7 +1104,7 @@
           "players": [
             {
               "player_en": "Nate Ament",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Lumbar Spine Spasm",
               "player_zh": "内特·阿门特",
               "reason_zh": "伤病/疾病 - 腰椎痉挛"
@@ -1072,7 +1135,7 @@
             },
             {
               "player_en": "Kyle Kuzma",
-              "status_en": "Probable",
+              "status_en": "Questionable",
               "reason_en": "Injury/Illness - Right Adductor Injury Management",
               "player_zh": "凯尔·库兹马",
               "reason_zh": "右侧内收肌伤势管理",
@@ -1278,5 +1341,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T18:28:45+00:00"
+  "website_updated_at": "2026-12-16T18:42:40+00:00"
 }
