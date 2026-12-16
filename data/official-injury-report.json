@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_30PM.pdf",
+  "reported_at": "2026-12-16T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -202,7 +202,7 @@
             },
             {
               "player_en": "Cam Christie",
-              "status_en": "Out",
+              "status_en": "Questionable",
               "reason_en": "G League - Two-Way",
               "player_zh": "卡姆·克里斯蒂",
               "reason_zh": "双向合同（发展联盟）",
@@ -210,7 +210,7 @@
             },
             {
               "player_en": "Nick Martinelli",
-              "status_en": "Out",
+              "status_en": "Questionable",
               "reason_en": "G League - Two-Way",
               "player_zh": "尼克·马丁内利",
               "reason_zh": "双向合同（发展联盟）",
@@ -1428,5 +1428,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T22:42:46+00:00"
+  "website_updated_at": "2026-12-16T23:03:35+00:00"
 }
