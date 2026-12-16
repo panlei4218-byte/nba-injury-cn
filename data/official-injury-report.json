@@ -1,208 +1,7 @@
 {
-  "reported_at": "2026-12-15T23:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_11_30PM.pdf",
+  "reported_at": "2026-12-16T00:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_00AM.pdf",
   "games": [
-    {
-      "game_date": "2026-12-15",
-      "matchup": "SAS@CLE",
-      "time_et": "08:00 (ET)",
-      "teams": [
-        {
-          "name_en": "San Antonio Spurs",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "De'Aaron Fox",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Hamstring Strain",
-              "player_zh": "达龙·福克斯",
-              "reason_zh": "右侧腘绳肌拉伤",
-              "important": true
-            },
-            {
-              "player_en": "Dylan Harper",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Ankle Soreness",
-              "player_zh": "迪伦·哈珀",
-              "reason_zh": "右侧脚踝酸痛",
-              "important": true
-            },
-            {
-              "player_en": "Keldon Johnson",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Hamstring Strain",
-              "player_zh": "凯尔登·约翰逊",
-              "reason_zh": "右侧腘绳肌拉伤",
-              "important": false
-            },
-            {
-              "player_en": "Luke Kornet",
-              "status_en": "Out",
-              "reason_en": "Personal Reasons",
-              "player_zh": "卢克·科内特",
-              "reason_zh": "个人原因",
-              "important": true
-            },
-            {
-              "player_en": "Jayden Quaintance",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Knee Surgery",
-              "player_zh": "杰登·昆坦斯",
-              "reason_zh": "右侧膝盖手术",
-              "important": false
-            }
-          ],
-          "name_zh": "圣安东尼奥马刺"
-        },
-        {
-          "name_en": "Cleveland Cavaliers",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Zack Austin",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way",
-              "player_zh": "扎克·奥斯汀",
-              "reason_zh": "双向合同（发展联盟）"
-            },
-            {
-              "player_en": "Khalifa Diop",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment",
-              "player_zh": "哈利法·迪奥普",
-              "reason_zh": "下放发展联盟",
-              "important": false
-            },
-            {
-              "player_en": "Evan Mobley",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Illness",
-              "player_zh": "埃文·莫布利",
-              "reason_zh": "生病",
-              "important": true
-            },
-            {
-              "player_en": "Nae'Qwan Tomlin",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Low Back Stress Reaction",
-              "player_zh": "纳奎万·汤姆林",
-              "reason_zh": "下背部应力反应",
-              "important": false
-            },
-            {
-              "player_en": "Ernest Udeh Jr.",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way",
-              "player_zh": "小欧内斯特·乌德",
-              "reason_zh": "双向合同（发展联盟）",
-              "important": false
-            }
-          ],
-          "name_zh": "克利夫兰骑士"
-        }
-      ]
-    },
-    {
-      "game_date": "2026-12-15",
-      "matchup": "DEN@POR",
-      "time_et": "11:00 (ET)",
-      "teams": [
-        {
-          "name_en": "Denver Nuggets",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "DaRon Holmes II",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment",
-              "player_zh": "达龙·霍姆斯二世",
-              "reason_zh": "下放发展联盟",
-              "important": false
-            },
-            {
-              "player_en": "Bryce Hopkins",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way",
-              "player_zh": "布莱斯·霍普金斯",
-              "reason_zh": "双向合同（发展联盟）",
-              "important": false
-            },
-            {
-              "player_en": "Spencer Jones",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Thumb Sprain",
-              "player_zh": "斯宾塞·琼斯",
-              "reason_zh": "左侧拇指扭伤",
-              "important": false
-            },
-            {
-              "player_en": "Cam Whitmore",
-              "status_en": "Out",
-              "reason_en": "G League - Two-Way",
-              "player_zh": "卡姆·惠特莫尔",
-              "reason_zh": "双向合同（发展联盟）",
-              "important": false
-            }
-          ],
-          "name_zh": "丹佛掘金"
-        },
-        {
-          "name_en": "Portland Trail Blazers",
-          "state": "reported",
-          "players": [
-            {
-              "player_en": "Toumani Camara",
-              "status_en": "Available",
-              "reason_en": "Injury/Illness - Illness",
-              "player_zh": "图马尼·卡马拉",
-              "reason_zh": "生病",
-              "important": true
-            },
-            {
-              "player_en": "Jrue Holiday",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Shoulder Strain",
-              "player_zh": "朱·霍勒迪",
-              "reason_zh": "左侧肩部拉伤",
-              "important": false
-            },
-            {
-              "player_en": "Vit Krejci",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Ankle Fracture",
-              "player_zh": "维特·克雷伊奇",
-              "reason_zh": "左侧脚踝骨折",
-              "important": false
-            },
-            {
-              "player_en": "Damian Lillard",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Calf Injury Management",
-              "player_zh": "达米安·利拉德",
-              "reason_zh": "右侧小腿伤势管理",
-              "important": true
-            },
-            {
-              "player_en": "Shaedon Sharpe",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Meniscus Surgery",
-              "player_zh": "谢登·夏普",
-              "reason_zh": "右侧半月板手术",
-              "important": false
-            },
-            {
-              "player_en": "Hansen Yang",
-              "status_en": "Out",
-              "reason_en": "Injury/Illness - Left Ankle Sprain",
-              "player_zh": "杨瀚森",
-              "reason_zh": "左侧脚踝扭伤",
-              "important": false
-            }
-          ],
-          "name_zh": "波特兰开拓者"
-        }
-      ]
-    },
     {
       "game_date": "2026-12-16",
       "matchup": "CLE@ORL",
@@ -1366,8 +1165,65 @@
           "name_zh": "明尼苏达森林狼"
         }
       ]
+    },
+    {
+      "game_date": "2026-12-17",
+      "matchup": "DAL@PHI",
+      "time_et": "07:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Dallas Mavericks",
+          "state": "pending",
+          "players": [],
+          "name_zh": "达拉斯独行侠"
+        },
+        {
+          "name_en": "Philadelphia 76ers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "费城76人"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-17",
+      "matchup": "POR@IND",
+      "time_et": "07:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Portland Trail Blazers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "波特兰开拓者"
+        },
+        {
+          "name_en": "Indiana Pacers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "印第安纳步行者"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-17",
+      "matchup": "ATL@DEN",
+      "time_et": "09:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Atlanta Hawks",
+          "state": "pending",
+          "players": [],
+          "name_zh": "亚特兰大老鹰"
+        },
+        {
+          "name_en": "Denver Nuggets",
+          "state": "pending",
+          "players": [],
+          "name_zh": "丹佛掘金"
+        }
+      ]
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-16T04:51:56+00:00"
+  "website_updated_at": "2026-12-16T05:24:59+00:00"
 }
