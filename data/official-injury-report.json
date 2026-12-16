@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_15PM.pdf",
+  "reported_at": "2026-12-16T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -118,7 +118,7 @@
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Shoulder Impingement",
               "player_zh": "德雷蒙德·格林",
               "reason_zh": "右侧肩部撞击",
@@ -126,7 +126,7 @@
             },
             {
               "player_en": "De'Anthony Melton",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Soreness",
               "player_zh": "德安东尼·梅尔顿",
               "reason_zh": "左侧膝盖酸痛",
@@ -156,6 +156,13 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Kobe Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "科比·布朗",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
               "player_en": "Johnny Furphy",
               "status_en": "Out",
               "reason_en": "Return to Competition Reconditioning",
@@ -165,7 +172,7 @@
             },
             {
               "player_en": "Tyrese Haliburton",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Calf Tightness / Soreness",
               "player_zh": "泰瑞斯·哈利伯顿",
               "reason_zh": "右侧小腿紧绷 / 酸痛"
@@ -185,6 +192,13 @@
               "player_zh": "本·谢泼德",
               "reason_zh": "左侧半月板手术",
               "important": true
+            },
+            {
+              "player_en": "Braden Smith",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "布雷登·史密斯",
+              "reason_zh": "双向合同（发展联盟）"
             }
           ],
           "name_zh": "印第安纳步行者"
@@ -748,7 +762,7 @@
             },
             {
               "player_en": "Malachi Smith",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "G League - Two-Way",
               "player_zh": "马拉基·史密斯",
               "reason_zh": "双向合同（发展联盟）",
@@ -1444,5 +1458,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-16T23:27:53+00:00"
+  "website_updated_at": "2026-12-16T23:42:54+00:00"
 }
