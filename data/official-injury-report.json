@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00PM.pdf",
+  "reported_at": "2026-12-16T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -770,7 +770,7 @@
             },
             {
               "player_en": "Malachi Smith",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "马拉基·史密斯",
               "reason_zh": "双向合同（发展联盟）",
@@ -1006,7 +1006,7 @@
           "players": [
             {
               "player_en": "Isaiah Hartenstein",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Spasms",
               "player_zh": "以赛亚·哈尔滕施泰因",
               "reason_zh": "下背部痉挛"
@@ -1245,6 +1245,13 @@
           "name_en": "Los Angeles Lakers",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Cameron Carr",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "卡梅伦·卡尔",
+              "reason_zh": "生病"
+            },
             {
               "player_en": "Luka Doncic",
               "status_en": "Questionable",
@@ -1548,5 +1555,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-17T00:12:52+00:00"
+  "website_updated_at": "2026-12-17T00:27:56+00:00"
 }
