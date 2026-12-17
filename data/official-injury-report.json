@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-17T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+  "reported_at": "2026-12-17T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -112,7 +112,7 @@
             },
             {
               "player_en": "Jabari Walker",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "贾巴里·沃克",
               "reason_zh": "生病"
@@ -471,8 +471,33 @@
       "teams": [
         {
           "name_en": "New York Knicks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jordan Clarkson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Plantar Fasciitis",
+              "player_zh": "乔丹·克拉克森",
+              "reason_zh": "右侧足底筋膜炎",
+              "important": false
+            },
+            {
+              "player_en": "Mohamed Diawara",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "穆罕默德·迪亚瓦拉",
+              "reason_zh": "左侧小腿拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Miles McBride",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Athletic Pubalgia",
+              "player_zh": "迈尔斯·麦克布莱德",
+              "reason_zh": "伤病/疾病 - 左侧运动性耻骨痛",
+              "important": true
+            }
+          ],
           "name_zh": "纽约尼克斯"
         },
         {
@@ -529,14 +554,109 @@
       "teams": [
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Caruso",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "亚历克斯·卡鲁索",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee/ Injury Recovery",
+              "player_zh": "切特·霍姆格伦",
+              "reason_zh": "右侧膝盖/ 伤势恢复",
+              "important": true
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "托马斯·索伯",
+              "reason_zh": "右侧膝盖手术"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "卡森·华莱士",
+              "reason_zh": "左侧肩部手术",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery",
+              "player_zh": "杰伦·威廉姆斯",
+              "reason_zh": "左侧脚踝手术",
+              "important": true
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         },
         {
           "name_en": "Charlotte Hornets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Michael Ajayi",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "迈克尔·阿贾伊",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Kylan Boswell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "凯兰·博斯韦尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "PJ Hall",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "PJ·霍尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Kon Knueppel",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain",
+              "player_zh": "康·克努佩尔",
+              "reason_zh": "左侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Liam McNeeley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "利亚姆·麦克尼利",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Hannes Steinbach",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "汉内斯·施泰因巴赫",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Coby White",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Injury Management",
+              "player_zh": "科比·怀特",
+              "reason_zh": "左侧小腿伤势管理"
+            }
+          ],
           "name_zh": "夏洛特黄蜂"
         }
       ]
@@ -762,14 +882,99 @@
       "teams": [
         {
           "name_en": "Utah Jazz",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jonas Aidoo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乔纳斯·艾杜",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Kobe Bufkin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "科比·巴夫金",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Josh Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "约什·格林",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Harrison Ingram",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "哈里森·英格拉姆",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Darryn Peterson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Adductor Strain",
+              "player_zh": "达林·彼得森",
+              "reason_zh": "右侧内收肌拉伤"
+            }
+          ],
           "name_zh": "犹他爵士"
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Devin Carter",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "德文·卡特",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Christopher Cenac Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "小克里斯托弗·塞纳克",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Dillon Mitchell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "狄龙·米切尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Payton Pritchard",
+              "status_en": "Questionable",
+              "reason_en": "Personal Reasons",
+              "player_zh": "佩顿·普里查德",
+              "reason_zh": "个人原因",
+              "important": true
+            },
+            {
+              "player_en": "Baylor Scheierman",
+              "status_en": "Questionable",
+              "reason_en": "Rest",
+              "player_zh": "贝勒·谢尔曼",
+              "reason_zh": "轮休"
+            },
+            {
+              "player_en": "Amari Williams",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "阿马里·威廉姆斯",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
@@ -864,8 +1069,38 @@
       "teams": [
         {
           "name_en": "LA Clippers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Bradley Beal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management",
+              "player_zh": "布拉德利·比尔",
+              "reason_zh": "右侧膝盖伤势管理",
+              "important": false
+            },
+            {
+              "player_en": "Aaron Gordon",
+              "status_en": "Out",
+              "reason_en": "Not With Team",
+              "player_zh": "阿隆·戈登",
+              "reason_zh": "未随队"
+            },
+            {
+              "player_en": "Jordan Miller",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Rotator Cuff Surgery",
+              "player_zh": "乔丹·米勒",
+              "reason_zh": "左侧肩袖手术"
+            },
+            {
+              "player_en": "Zeke Nnaji",
+              "status_en": "Out",
+              "reason_en": "Not With Team",
+              "player_zh": "泽克·纳吉",
+              "reason_zh": "未随队"
+            }
+          ],
           "name_zh": "洛杉矶快船"
         },
         {
@@ -999,5 +1234,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-17T22:13:22+00:00"
+  "website_updated_at": "2026-12-17T22:33:11+00:00"
 }
