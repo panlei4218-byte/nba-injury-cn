@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T19:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15PM.pdf",
+  "reported_at": "2026-12-16T19:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -1180,7 +1180,7 @@
             },
             {
               "player_en": "Kyle Kuzma",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Adductor Injury Management",
               "player_zh": "凯尔·库兹马",
               "reason_zh": "右侧内收肌伤势管理",
@@ -1225,7 +1225,7 @@
             },
             {
               "player_en": "Alperen Sengun",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "阿尔佩伦·申京",
               "reason_zh": "生病",
@@ -1555,5 +1555,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-17T00:27:56+00:00"
+  "website_updated_at": "2026-12-17T00:42:51+00:00"
 }
