@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_45PM.pdf",
+  "reported_at": "2026-12-16T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -669,10 +669,10 @@
             },
             {
               "player_en": "Dylan Harper",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "迪伦·哈珀",
-              "reason_zh": "右侧脚踝扭伤",
+              "reason_zh": "",
               "important": true
             },
             {
@@ -708,10 +708,10 @@
             },
             {
               "player_en": "Victor Wembanyama",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Right Glute Contusion",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "维克托·文班亚马",
-              "reason_zh": "伤病/疾病 - 右侧臀部挫伤",
+              "reason_zh": "",
               "important": true
             }
           ],
@@ -847,7 +847,7 @@
             },
             {
               "player_en": "Quinten Post",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "昆滕·波斯特",
               "reason_zh": "左侧脚踝扭伤"
@@ -1452,19 +1452,101 @@
       "teams": [
         {
           "name_en": "Atlanta Hawks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Rafael Castro",
+              "status_en": "Doubtful",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "拉斐尔·卡斯特罗",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Mouhamed Gueye",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Foot Fracture",
+              "player_zh": "穆罕默德·盖耶",
+              "reason_zh": "左侧脚部骨折",
+              "important": false
+            },
+            {
+              "player_en": "Jalen Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "杰伦·约翰逊",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "CJ McCollum",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "CJ·麦科勒姆",
+              "reason_zh": "左侧小腿拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Asa Newell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Great toe surgery",
+              "player_zh": "阿萨·纽厄尔",
+              "reason_zh": "左侧大脚趾手术",
+              "important": false
+            },
+            {
+              "player_en": "Henri Veesaar",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
+              "player_zh": "亨利·维萨尔",
+              "reason_zh": "右侧前交叉韧带修复手术",
+              "important": false
+            }
+          ],
           "name_zh": "亚特兰大老鹰"
         },
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "达龙·霍姆斯二世",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Bryce Hopkins",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "布莱斯·霍普金斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Spencer Jones",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Thumb Sprain",
+              "player_zh": "斯宾塞·琼斯",
+              "reason_zh": "左侧拇指扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·惠特莫尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            }
+          ],
           "name_zh": "丹佛掘金"
         }
       ]
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-17T00:01:04+00:00"
+  "website_updated_at": "2026-12-17T00:12:52+00:00"
 }
