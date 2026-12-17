@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_45PM.pdf",
-  "requested_at": "2026-12-17T00:00:52.862134+00:00",
+  "reported_at": "2026-12-16T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00PM.pdf",
+  "requested_at": "2026-12-17T00:12:39.353673+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -480,8 +480,8 @@
             },
             {
               "player_en": "Dylan Harper",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Right Ankle Sprain"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Tobias Harris",
@@ -505,8 +505,8 @@
             },
             {
               "player_en": "Victor Wembanyama",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Right Glute Contusion"
+              "status_en": "Available",
+              "reason_en": "-"
             }
           ],
           "name_zh": "圣安东尼奥马刺"
@@ -603,7 +603,7 @@
             },
             {
               "player_en": "Quinten Post",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             },
             {
@@ -1048,14 +1048,66 @@
       "teams": [
         {
           "name_en": "Atlanta Hawks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Rafael Castro",
+              "status_en": "Doubtful",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Mouhamed Gueye",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Foot Fracture"
+            },
+            {
+              "player_en": "Jalen Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "CJ McCollum",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Asa Newell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Great toe surgery"
+            },
+            {
+              "player_en": "Henri Veesaar",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
+            }
+          ],
           "name_zh": "亚特兰大老鹰"
         },
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bryce Hopkins",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Spencer Jones",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Thumb Sprain"
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "丹佛掘金"
         }
       ]
