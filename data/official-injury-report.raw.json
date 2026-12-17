@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-17T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
-  "requested_at": "2026-12-17T22:13:07.569581+00:00",
+  "reported_at": "2026-12-17T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_15PM.pdf",
+  "requested_at": "2026-12-17T22:32:55.248572+00:00",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -81,7 +81,7 @@
             },
             {
               "player_en": "Jabari Walker",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness"
             }
           ],
@@ -339,8 +339,24 @@
       "teams": [
         {
           "name_en": "New York Knicks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jordan Clarkson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Plantar Fasciitis"
+            },
+            {
+              "player_en": "Mohamed Diawara",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Miles McBride",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Athletic Pubalgia"
+            }
+          ],
           "name_zh": "纽约尼克斯"
         },
         {
@@ -384,14 +400,76 @@
       "teams": [
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Caruso",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee/ Injury Recovery"
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery"
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery"
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         },
         {
           "name_en": "Charlotte Hornets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Michael Ajayi",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kylan Boswell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "PJ Hall",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kon Knueppel",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain"
+            },
+            {
+              "player_en": "Liam McNeeley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Hannes Steinbach",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Coby White",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Injury Management"
+            }
+          ],
           "name_zh": "夏洛特黄蜂"
         }
       ]
@@ -555,14 +633,71 @@
       "teams": [
         {
           "name_en": "Utah Jazz",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jonas Aidoo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kobe Bufkin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Josh Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Harrison Ingram",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Darryn Peterson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Adductor Strain"
+            }
+          ],
           "name_zh": "犹他爵士"
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Devin Carter",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Christopher Cenac Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Dillon Mitchell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Payton Pritchard",
+              "status_en": "Questionable",
+              "reason_en": "Personal Reasons"
+            },
+            {
+              "player_en": "Baylor Scheierman",
+              "status_en": "Questionable",
+              "reason_en": "Rest"
+            },
+            {
+              "player_en": "Amari Williams",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
@@ -643,8 +778,29 @@
       "teams": [
         {
           "name_en": "LA Clippers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Bradley Beal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management"
+            },
+            {
+              "player_en": "Aaron Gordon",
+              "status_en": "Out",
+              "reason_en": "Not With Team"
+            },
+            {
+              "player_en": "Jordan Miller",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Rotator Cuff Surgery"
+            },
+            {
+              "player_en": "Zeke Nnaji",
+              "status_en": "Out",
+              "reason_en": "Not With Team"
+            }
+          ],
           "name_zh": "洛杉矶快船"
         },
         {
