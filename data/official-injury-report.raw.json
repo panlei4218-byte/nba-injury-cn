@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-17T14:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_02_00PM.pdf",
-  "requested_at": "2026-12-17T19:18:35.082340+00:00",
+  "reported_at": "2026-12-17T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_02_15PM.pdf",
+  "requested_at": "2026-12-17T19:33:35.443302+00:00",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -207,14 +207,29 @@
           "state": "reported",
           "players": [
             {
-              "player_en": "DaRon Holmes II",
+              "player_en": "Kris Dunn",
               "status_en": "Out",
+              "reason_en": "Trade Pending"
+            },
+            {
+              "player_en": "Rui Hachimura",
+              "status_en": "Out",
+              "reason_en": "Trade Pending"
+            },
+            {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Available",
               "reason_en": "G League - On Assignment"
             },
             {
               "player_en": "Bryce Hopkins",
-              "status_en": "Out",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Derrick Jones Jr.",
+              "status_en": "Out",
+              "reason_en": "Trade Pending"
             },
             {
               "player_en": "Spencer Jones",
