@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-17T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_00PM.pdf",
-  "requested_at": "2026-12-17T21:28:05.551719+00:00",
+  "reported_at": "2026-12-17T16:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_30PM.pdf",
+  "requested_at": "2026-12-17T21:43:06.895211+00:00",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -253,14 +253,81 @@
       "teams": [
         {
           "name_en": "Golden State Warriors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jimmy Butler III",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
+            },
+            {
+              "player_en": "Stephen Curry",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Elbow Inflammation / Soreness"
+            },
+            {
+              "player_en": "Draymond Green",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Abdominal Injury Management"
+            },
+            {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Soreness"
+            },
+            {
+              "player_en": "Moses Moody",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery"
+            },
+            {
+              "player_en": "Kristaps Porzingis",
+              "status_en": "Out",
+              "reason_en": "Not With Team"
+            }
+          ],
           "name_zh": "金州勇士"
         },
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Scottie Barnes",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+            },
+            {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Tightness"
+            },
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Surgery"
+            },
+            {
+              "player_en": "Kevin McCullar Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Collin Murray-Boyles",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Shin / Tibia Contusion"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         }
       ]
@@ -310,8 +377,29 @@
       "teams": [
         {
           "name_en": "Cleveland Cavaliers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Zack Austin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Khalifa Diop",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Nae'Qwan Tomlin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Low Back Stress Reaction"
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "克利夫兰骑士"
         },
         {
@@ -504,8 +592,14 @@
         },
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Pelle Larsson",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            }
+          ],
           "name_zh": "迈阿密热火"
         }
       ]
