@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-17T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_15PM.pdf",
+  "reported_at": "2026-12-17T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -81,7 +81,7 @@
           "players": [
             {
               "player_en": "Jaylen Brown",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management",
               "player_zh": "杰伦·布朗",
               "reason_zh": "左侧腘绳肌伤势管理",
@@ -104,7 +104,7 @@
             },
             {
               "player_en": "Dean Wade",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management",
               "player_zh": "迪恩·韦德",
               "reason_zh": "左侧腘绳肌伤势管理",
@@ -1547,5 +1547,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-17T23:18:11+00:00"
+  "website_updated_at": "2026-12-17T23:47:20+00:00"
 }
