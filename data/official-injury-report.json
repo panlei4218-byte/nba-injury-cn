@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-17T15:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_03_45PM.pdf",
+  "reported_at": "2026-12-17T16:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -480,8 +480,56 @@
         },
         {
           "name_en": "Brooklyn Nets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joshua Jefferson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "约书亚·杰斐逊",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Chaney Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "钱尼·约翰逊",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Drake Powell",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "德雷克·鲍威尔",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Ben Saraf",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "本·萨拉夫",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Nolan Traore",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "诺兰·特拉奥雷",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Moritz Wagner",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Left Knee Injury Management",
+              "player_zh": "莫里茨·瓦格纳",
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": true
+            }
+          ],
           "name_zh": "布鲁克林篮网"
         }
       ]
@@ -721,5 +769,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-17T21:09:17+00:00"
+  "website_updated_at": "2026-12-17T21:28:19+00:00"
 }
