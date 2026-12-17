@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00PM.pdf",
-  "requested_at": "2026-12-17T00:12:39.353673+00:00",
+  "reported_at": "2026-12-16T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15PM.pdf",
+  "requested_at": "2026-12-17T00:27:39.727902+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -547,7 +547,7 @@
             },
             {
               "player_en": "Malachi Smith",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
             }
           ],
@@ -720,7 +720,7 @@
           "players": [
             {
               "player_en": "Isaiah Hartenstein",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Spasms"
             },
             {
@@ -894,6 +894,11 @@
           "name_en": "Los Angeles Lakers",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Cameron Carr",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
             {
               "player_en": "Luka Doncic",
               "status_en": "Questionable",
