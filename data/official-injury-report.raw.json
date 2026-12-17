@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-17T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_12_30PM.pdf",
-  "requested_at": "2026-12-17T17:48:44.795184+00:00",
+  "reported_at": "2026-12-17T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_12_45PM.pdf",
+  "requested_at": "2026-12-17T18:03:33.683809+00:00",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -30,13 +30,18 @@
             },
             {
               "player_en": "Labaron Philon Jr.",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Illness"
             },
             {
               "player_en": "Dean Wade",
               "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management"
+            },
+            {
+              "player_en": "Jabari Walker",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
             }
           ],
           "name_zh": "费城76人"
