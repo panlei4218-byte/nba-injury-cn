@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-17T15:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_03_45PM.pdf",
-  "requested_at": "2026-12-17T21:06:07.049811+00:00",
+  "reported_at": "2026-12-17T16:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_00PM.pdf",
+  "requested_at": "2026-12-17T21:28:05.551719+00:00",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -366,8 +366,39 @@
         },
         {
           "name_en": "Brooklyn Nets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joshua Jefferson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Chaney Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Drake Powell",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Ben Saraf",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Nolan Traore",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Moritz Wagner",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            }
+          ],
           "name_zh": "布鲁克林篮网"
         }
       ]
