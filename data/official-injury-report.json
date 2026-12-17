@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-17T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_15PM.pdf",
+  "reported_at": "2026-12-17T17:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -97,7 +97,7 @@
             },
             {
               "player_en": "Labaron Philon Jr.",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "小拉巴伦·菲隆",
               "reason_zh": "生病"
@@ -133,7 +133,7 @@
           "players": [
             {
               "player_en": "Jrue Holiday",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Shoulder Strain",
               "player_zh": "朱·霍勒迪",
               "reason_zh": "左侧肩部拉伤",
@@ -1050,8 +1050,37 @@
       "teams": [
         {
           "name_en": "Houston Rockets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Steven Adams",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Spasms",
+              "player_zh": "史蒂文·亚当斯",
+              "reason_zh": "下背部痉挛"
+            },
+            {
+              "player_en": "Quadir Copeland",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "夸迪尔·科普兰",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Julian Phillips",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "朱利安·菲利普斯",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Bruce Thornton",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "布鲁斯·桑顿",
+              "reason_zh": "下放发展联盟"
+            }
+          ],
           "name_zh": "休斯顿火箭"
         },
         {
@@ -1165,8 +1194,47 @@
       "teams": [
         {
           "name_en": "Sacramento Kings",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Karaban",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "亚历克斯·卡拉班",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Jonathan Mogbo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乔纳森·莫格博",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Keegan Murray",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Injury Management",
+              "player_zh": "基根·穆雷",
+              "reason_zh": "左侧脚踝伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Sean Pedulla",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "肖恩·佩杜拉",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Ben Simmons",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+              "player_zh": "本·西蒙斯",
+              "reason_zh": "右侧跟腱修复 / 手术"
+            }
+          ],
           "name_zh": "萨克拉门托国王"
         },
         {
@@ -1234,5 +1302,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-17T22:33:11+00:00"
+  "website_updated_at": "2026-12-17T22:58:25+00:00"
 }
