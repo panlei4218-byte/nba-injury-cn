@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-16T19:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf",
+  "reported_at": "2026-12-16T19:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -1247,14 +1247,14 @@
           "players": [
             {
               "player_en": "Cameron Carr",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "卡梅伦·卡尔",
               "reason_zh": "生病"
             },
             {
               "player_en": "Luka Doncic",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Calf Contusion",
               "player_zh": "卢卡·东契奇",
               "reason_zh": "右侧小腿挫伤",
@@ -1292,7 +1292,7 @@
             },
             {
               "player_en": "Jaylen Clark",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Hamstring Strain",
               "player_zh": "杰伦·克拉克",
               "reason_zh": "右侧腘绳肌拉伤",
@@ -1555,5 +1555,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-17T00:42:51+00:00"
+  "website_updated_at": "2026-12-17T00:57:50+00:00"
 }
