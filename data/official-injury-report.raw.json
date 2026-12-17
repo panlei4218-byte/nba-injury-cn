@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-17T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_30PM.pdf",
-  "requested_at": "2026-12-17T22:58:09.408328+00:00",
+  "reported_at": "2026-12-17T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_15PM.pdf",
+  "requested_at": "2026-12-17T23:17:56.116254+00:00",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -19,7 +19,7 @@
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Sprain"
             },
             {
@@ -34,7 +34,7 @@
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             },
             {
@@ -147,7 +147,7 @@
             },
             {
               "player_en": "T.J. McConnell",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management"
             },
             {
@@ -746,8 +746,29 @@
         },
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Maliq Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         }
       ]
@@ -786,8 +807,39 @@
         },
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cameron Boozer",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Medial Ankle Sprain"
+            },
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture"
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Quinten Post",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         }
       ]
@@ -845,14 +897,66 @@
       "teams": [
         {
           "name_en": "Los Angeles Lakers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Luka Doncic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Calf Contusion"
+            },
+            {
+              "player_en": "Quentin Grimes",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Finger Splint"
+            },
+            {
+              "player_en": "Bronny James",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness"
+            }
+          ],
           "name_zh": "洛杉矶湖人"
         },
         {
           "name_en": "Minnesota Timberwolves",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joan Beringer",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Sprain"
+            },
+            {
+              "player_en": "Donte DiVincenzo",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
+            },
+            {
+              "player_en": "Anthony Edwards",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy"
+            },
+            {
+              "player_en": "Isaiah Evans",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bones Hyland",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Jonathan Kuminga",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Foot Inflammation / Soreness"
+            },
+            {
+              "player_en": "Terrence Shannon Jr",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Wrist Contusion"
+            }
+          ],
           "name_zh": "明尼苏达森林狼"
         }
       ]
@@ -864,14 +968,71 @@
       "teams": [
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Collin Gillespie",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Luke Kennard",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Cervical Thoracic Sprain"
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Boney Edema"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery"
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         },
         {
           "name_en": "Milwaukee Bucks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Nate Ament",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm"
+            },
+            {
+              "player_en": "Jaime Jaquez Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Inflammation"
+            },
+            {
+              "player_en": "Kam Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kyle Kuzma",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Right Adductor Injury Management"
+            },
+            {
+              "player_en": "Bogoljub Markovic",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Cormac Ryan",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Myles Turner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right MCL Sprain"
+            }
+          ],
           "name_zh": "密尔沃基雄鹿"
         }
       ]
