@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-17T14:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_02_00PM.pdf",
+  "reported_at": "2026-12-17T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_02_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -286,8 +286,22 @@
           "state": "reported",
           "players": [
             {
-              "player_en": "DaRon Holmes II",
+              "player_en": "Kris Dunn",
               "status_en": "Out",
+              "reason_en": "Trade Pending",
+              "player_zh": "克里斯·邓恩",
+              "reason_zh": "交易待定"
+            },
+            {
+              "player_en": "Rui Hachimura",
+              "status_en": "Out",
+              "reason_en": "Trade Pending",
+              "player_zh": "八村塁",
+              "reason_zh": "交易待定"
+            },
+            {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Available",
               "reason_en": "G League - On Assignment",
               "player_zh": "达龙·霍姆斯二世",
               "reason_zh": "下放发展联盟",
@@ -295,11 +309,18 @@
             },
             {
               "player_en": "Bryce Hopkins",
-              "status_en": "Out",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "布莱斯·霍普金斯",
               "reason_zh": "双向合同（发展联盟）",
               "important": false
+            },
+            {
+              "player_en": "Derrick Jones Jr.",
+              "status_en": "Out",
+              "reason_en": "Trade Pending",
+              "player_zh": "小德里克·琼斯",
+              "reason_zh": "交易待定"
             },
             {
               "player_en": "Spencer Jones",
@@ -597,5 +618,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-17T19:18:44+00:00"
+  "website_updated_at": "2026-12-17T19:33:51+00:00"
 }
