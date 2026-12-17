@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-16T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_30PM.pdf",
-  "requested_at": "2026-12-16T23:42:38.220675+00:00",
+  "reported_at": "2026-12-16T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_45PM.pdf",
+  "requested_at": "2026-12-17T00:00:52.862134+00:00",
   "games": [
     {
       "game_date": "2026-12-16",
@@ -343,6 +343,11 @@
           "name_en": "Boston Celtics",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Paul George",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Stiffness"
+            },
             {
               "player_en": "Dillon Mitchell",
               "status_en": "Out",
