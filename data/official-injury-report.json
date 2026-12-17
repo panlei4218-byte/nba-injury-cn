@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-17T13:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_15PM.pdf",
+  "reported_at": "2026-12-17T13:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -443,8 +443,53 @@
       "teams": [
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "托贝·阿瓦卡",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Noa Essengue",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Left Neck Stiffness / Soreness",
+              "player_zh": "诺阿·埃森格",
+              "reason_zh": "伤病/疾病 - 左侧颈部僵硬/酸痛"
+            },
+            {
+              "player_en": "Drew Peterson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "德鲁·彼得森",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "杰林·塞勒斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Dailyn Swain",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "戴林·斯温",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture",
+              "player_zh": "凯莱布·威尔逊",
+              "reason_zh": "右侧掌骨骨折",
+              "important": true
+            }
+          ],
           "name_zh": "芝加哥公牛"
         },
         {
@@ -552,5 +597,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-17T18:33:52+00:00"
+  "website_updated_at": "2026-12-17T18:48:49+00:00"
 }
