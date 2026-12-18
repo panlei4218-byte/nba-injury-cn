@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-18T13:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_30PM.pdf",
+  "reported_at": "2026-12-18T14:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_02_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -1091,7 +1091,7 @@
           "players": [
             {
               "player_en": "Nate Ament",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Lumbar Spine Spasm",
               "player_zh": "内特·阿门特",
               "reason_zh": "伤病/疾病 - 腰椎痉挛"
@@ -1121,11 +1121,18 @@
             },
             {
               "player_en": "Kyle Kuzma",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Adductor Injury Management",
               "player_zh": "凯尔·库兹马",
               "reason_zh": "右侧内收肌伤势管理",
               "important": true
+            },
+            {
+              "player_en": "Caris LeVert",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Soreness",
+              "player_zh": "卡里斯·勒韦尔",
+              "reason_zh": "左侧膝盖酸痛"
             },
             {
               "player_en": "Bogoljub Markovic",
@@ -1346,5 +1353,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-18T18:52:46+00:00"
+  "website_updated_at": "2026-12-18T19:15:42+00:00"
 }
