@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-18T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_04_45PM.pdf",
+  "reported_at": "2026-12-18T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -1282,8 +1282,63 @@
       "teams": [
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jrue Holiday",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Shoulder Strain",
+              "player_zh": "朱·霍勒迪",
+              "reason_zh": "左侧肩部拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture",
+              "player_zh": "维特·克雷伊奇",
+              "reason_zh": "左侧脚踝骨折",
+              "important": false
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Injury Management",
+              "player_zh": "达米安·利拉德",
+              "reason_zh": "右侧小腿伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery",
+              "player_zh": "谢登·夏普",
+              "reason_zh": "右侧半月板手术",
+              "important": false
+            },
+            {
+              "player_en": "John Tonje",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "约翰·通杰",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Hansen Yang",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "杨瀚森",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Chris Youngblood",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "克里斯·扬布拉德",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "波特兰开拓者"
         },
         {
@@ -1307,8 +1362,64 @@
         },
         {
           "name_en": "Atlanta Hawks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Rafael Castro",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "拉斐尔·卡斯特罗",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Mouhamed Gueye",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Foot Fracture",
+              "player_zh": "穆罕默德·盖耶",
+              "reason_zh": "左侧脚部骨折",
+              "important": false
+            },
+            {
+              "player_en": "Jalen Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "杰伦·约翰逊",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "CJ McCollum",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "CJ·麦科勒姆",
+              "reason_zh": "左侧小腿拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Asa Newell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Great Toe Surgery",
+              "player_zh": "阿萨·纽厄尔",
+              "reason_zh": "左侧大脚趾手术",
+              "important": false
+            },
+            {
+              "player_en": "Henri Veesaar",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
+              "player_zh": "亨利·维萨尔",
+              "reason_zh": "右侧前交叉韧带修复手术",
+              "important": false
+            },
+            {
+              "player_en": "Aaron Wiggins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
+              "player_zh": "阿隆·威金斯",
+              "reason_zh": "伤病/疾病 - 左侧跟腱炎/跟腱病"
+            }
+          ],
           "name_zh": "亚特兰大老鹰"
         }
       ]
@@ -1353,5 +1464,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-18T22:08:51+00:00"
+  "website_updated_at": "2026-12-18T22:22:55+00:00"
 }
