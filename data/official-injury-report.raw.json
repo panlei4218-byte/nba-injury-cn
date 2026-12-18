@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_30PM.pdf",
-  "requested_at": "2026-12-18T22:53:06.453742+00:00",
+  "reported_at": "2026-12-18T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_45PM.pdf",
+  "requested_at": "2026-12-18T23:05:10.312311+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -112,6 +112,11 @@
               "player_en": "Miles McBride",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Athletic Pubalgia"
+            },
+            {
+              "player_en": "Landry Shamet",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf"
             }
           ],
           "name_zh": "纽约尼克斯"
@@ -126,13 +131,18 @@
               "reason_en": "Injury/Illness - Right Foot Surgery"
             },
             {
+              "player_en": "Anthony Davis",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Mid / Upper Back Spasm"
+            },
+            {
               "player_en": "Felix Okpara",
               "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Alex Sarr",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -365,7 +375,7 @@
           "players": [
             {
               "player_en": "Egor Demin",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -1048,8 +1058,44 @@
         },
         {
           "name_en": "Dallas Mavericks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tarik Biberovic",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Heel Bursitis"
+            },
+            {
+              "player_en": "Sergio de Larrea",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Sprain"
+            },
+            {
+              "player_en": "Jett Howard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Sprain"
+            },
+            {
+              "player_en": "Kyrie Irving",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Dereck Lively II",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery"
+            },
+            {
+              "player_en": "Caleb Martin",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Thumb Splint"
+            },
+            {
+              "player_en": "P.J. Washington",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Fourth Finger Sprain"
+            }
+          ],
           "name_zh": "达拉斯独行侠"
         }
       ]
