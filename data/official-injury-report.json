@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-18T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_30PM.pdf",
+  "reported_at": "2026-12-18T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -27,7 +27,7 @@
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Abdominal Injury Management",
               "player_zh": "德雷蒙德·格林",
               "reason_zh": "伤病/疾病 - 左侧腹部伤势管理",
@@ -177,6 +177,14 @@
               "reason_en": "G League - Two-Way",
               "player_zh": "费利克斯·奥克帕拉",
               "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Alex Sarr",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "亚历克斯·萨尔",
+              "reason_zh": "生病",
+              "important": true
             },
             {
               "player_en": "John Ukomadu",
@@ -377,7 +385,7 @@
             },
             {
               "player_en": "Javonte Green",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Adductor Strain",
               "player_zh": "贾文特·格林",
               "reason_zh": "左侧内收肌拉伤",
@@ -389,6 +397,13 @@
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "以赛亚·乔",
               "reason_zh": "生病"
+            },
+            {
+              "player_en": "Isaac Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "艾萨克·琼斯",
+              "reason_zh": "双向合同（发展联盟）"
             },
             {
               "player_en": "Ugonna Onyenso",
@@ -408,7 +423,7 @@
             },
             {
               "player_en": "Paul Reed",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Sprain",
               "player_zh": "保罗·里德",
               "reason_zh": "右侧脚踝扭伤",
@@ -974,21 +989,21 @@
             },
             {
               "player_en": "Bones Hyland",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Ankle Sprain",
               "player_zh": "博恩斯·海兰德",
               "reason_zh": "右侧脚踝扭伤"
             },
             {
               "player_en": "Jonathan Kuminga",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Foot Inflammation / Soreness",
               "player_zh": "乔纳森·库明加",
               "reason_zh": "右侧脚部炎症 / 酸痛"
             },
             {
               "player_en": "Terrence Shannon Jr",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Wrist Contusion",
               "player_zh": "小特伦斯·香农",
               "reason_zh": "左侧手腕挫伤",
@@ -1303,5 +1318,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-18T17:42:26+00:00"
+  "website_updated_at": "2026-12-18T18:15:53+00:00"
 }
