@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_15PM.pdf",
-  "requested_at": "2026-12-18T22:37:39.465145+00:00",
+  "reported_at": "2026-12-18T17:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_30PM.pdf",
+  "requested_at": "2026-12-18T22:53:06.453742+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -56,7 +56,7 @@
             },
             {
               "player_en": "Jamison Battle",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Tightness"
             },
             {
@@ -81,7 +81,7 @@
             },
             {
               "player_en": "Collin Murray-Boyles",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Shin / Tibia Contusion"
             }
           ],
