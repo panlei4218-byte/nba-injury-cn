@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf",
-  "requested_at": "2026-12-18T18:07:29.757921+00:00",
+  "reported_at": "2026-12-18T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_00PM.pdf",
+  "requested_at": "2026-12-18T18:22:31.225767+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -658,9 +658,29 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Vladislav Goldin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Keshad Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
               "player_en": "Pelle Larsson",
               "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Davion Mitchell",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Bilateral Hamstring Soreness"
+            },
+            {
+              "player_en": "Andrew Wiggins",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons"
             }
           ],
           "name_zh": "迈阿密热火"
