@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_15PM.pdf",
-  "requested_at": "2026-12-18T23:34:22.730068+00:00",
+  "reported_at": "2026-12-18T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_30PM.pdf",
+  "requested_at": "2026-12-18T23:47:30.731425+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -19,7 +19,7 @@
             },
             {
               "player_en": "Stephen Curry",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Elbow Inflammation / Soreness"
             },
             {
@@ -471,12 +471,12 @@
             },
             {
               "player_en": "Payton Pritchard",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Personal Reasons"
             },
             {
               "player_en": "Baylor Scheierman",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Rest"
             },
             {
@@ -684,7 +684,7 @@
             },
             {
               "player_en": "Davion Mitchell",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Bilateral Hamstring Soreness"
             },
             {
