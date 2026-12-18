@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-17T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_45PM.pdf",
+  "reported_at": "2026-12-17T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_07_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-17",
@@ -232,7 +232,7 @@
           "players": [
             {
               "player_en": "Rafael Castro",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "拉斐尔·卡斯特罗",
               "reason_zh": "双向合同（发展联盟）",
@@ -1381,6 +1381,13 @@
               "reason_zh": "伤病/疾病 - 腰椎痉挛"
             },
             {
+              "player_en": "Tyler Herro",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Foot Soreness",
+              "player_zh": "泰勒·希罗",
+              "reason_zh": "右侧脚部酸痛"
+            },
+            {
               "player_en": "Jaime Jaquez Jr.",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Inflammation",
@@ -1547,5 +1554,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-18T00:13:52+00:00"
+  "website_updated_at": "2026-12-18T00:27:46+00:00"
 }
