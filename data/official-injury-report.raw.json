@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_45PM.pdf",
-  "requested_at": "2026-12-18T23:05:10.312311+00:00",
+  "reported_at": "2026-12-18T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_00PM.pdf",
+  "requested_at": "2026-12-18T23:17:58.845631+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -132,7 +132,7 @@
             },
             {
               "player_en": "Anthony Davis",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Mid / Upper Back Spasm"
             },
             {
@@ -505,7 +505,7 @@
             },
             {
               "player_en": "Noa Essengue",
-              "status_en": "Probable",
+              "status_en": "Questionable",
               "reason_en": "Injury/Illness - Left Neck Stiffness / Soreness"
             },
             {
