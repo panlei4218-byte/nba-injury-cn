@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-18T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_15PM.pdf",
+  "reported_at": "2026-12-18T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -20,7 +20,7 @@
             },
             {
               "player_en": "Stephen Curry",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Elbow Inflammation / Soreness",
               "player_zh": "斯蒂芬·库里",
               "reason_zh": "右侧手肘炎症 / 酸痛"
@@ -656,7 +656,7 @@
             },
             {
               "player_en": "Payton Pritchard",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Personal Reasons",
               "player_zh": "佩顿·普里查德",
               "reason_zh": "个人原因",
@@ -664,7 +664,7 @@
             },
             {
               "player_en": "Baylor Scheierman",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Rest",
               "player_zh": "贝勒·谢尔曼",
               "reason_zh": "轮休"
@@ -942,7 +942,7 @@
             },
             {
               "player_en": "Davion Mitchell",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Bilateral Hamstring Soreness",
               "player_zh": "达维恩·米切尔",
               "reason_zh": "双侧腘绳肌酸痛"
@@ -1533,5 +1533,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-18T23:40:34+00:00"
+  "website_updated_at": "2026-12-18T23:47:45+00:00"
 }
