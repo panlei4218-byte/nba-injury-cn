@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-18T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_15PM.pdf",
+  "reported_at": "2026-12-18T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -73,7 +73,7 @@
             },
             {
               "player_en": "Jamison Battle",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Tightness",
               "player_zh": "贾米森·巴特尔",
               "reason_zh": "下背部紧绷"
@@ -112,7 +112,7 @@
             },
             {
               "player_en": "Collin Murray-Boyles",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Shin / Tibia Contusion",
               "player_zh": "科林·默里-博伊尔斯",
               "reason_zh": "伤病/疾病 - 左小腿/胫骨挫伤",
@@ -155,6 +155,13 @@
               "player_zh": "迈尔斯·麦克布莱德",
               "reason_zh": "伤病/疾病 - 左侧运动性耻骨痛",
               "important": true
+            },
+            {
+              "player_en": "Landry Shamet",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf",
+              "player_zh": "兰德里·沙梅特",
+              "reason_zh": "右侧小腿"
             }
           ],
           "name_zh": "纽约尼克斯"
@@ -172,6 +179,13 @@
               "important": true
             },
             {
+              "player_en": "Anthony Davis",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Mid / Upper Back Spasm",
+              "player_zh": "安东尼·戴维斯",
+              "reason_zh": "伤病/疾病 - 中/上背部痉挛"
+            },
+            {
               "player_en": "Felix Okpara",
               "status_en": "Out",
               "reason_en": "G League - Two-Way",
@@ -180,7 +194,7 @@
             },
             {
               "player_en": "Alex Sarr",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "亚历克斯·萨尔",
               "reason_zh": "生病",
@@ -506,7 +520,7 @@
           "players": [
             {
               "player_en": "Egor Demin",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "叶戈尔·杰明",
               "reason_zh": "生病"
@@ -1437,8 +1451,63 @@
         },
         {
           "name_en": "Dallas Mavericks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tarik Biberovic",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Heel Bursitis",
+              "player_zh": "塔里克·比贝罗维奇",
+              "reason_zh": "右侧脚跟滑囊炎"
+            },
+            {
+              "player_en": "Sergio de Larrea",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Sprain",
+              "player_zh": "塞尔吉奥·德·拉雷亚",
+              "reason_zh": "右侧膝盖扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Jett Howard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Sprain",
+              "player_zh": "杰特·霍华德",
+              "reason_zh": "右侧膝盖扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Kyrie Irving",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management",
+              "player_zh": "凯里·欧文",
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Dereck Lively II",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery",
+              "player_zh": "德里克·莱夫利二世",
+              "reason_zh": "右侧脚部手术",
+              "important": true
+            },
+            {
+              "player_en": "Caleb Martin",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Thumb Splint",
+              "player_zh": "凯莱布·马丁",
+              "reason_zh": "右侧拇指夹板固定",
+              "important": true
+            },
+            {
+              "player_en": "P.J. Washington",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Fourth Finger Sprain",
+              "player_zh": "PJ·华盛顿",
+              "reason_zh": "伤病/疾病 - 左手第四指扭伤"
+            }
+          ],
           "name_zh": "达拉斯独行侠"
         }
       ]
@@ -1464,5 +1533,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-18T22:37:53+00:00"
+  "website_updated_at": "2026-12-18T23:05:27+00:00"
 }
