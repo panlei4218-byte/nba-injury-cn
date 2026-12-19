@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_30PM.pdf",
-  "requested_at": "2026-12-18T23:47:30.731425+00:00",
+  "reported_at": "2026-12-18T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf",
+  "requested_at": "2026-12-19T00:06:10.463194+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -505,7 +505,7 @@
             },
             {
               "player_en": "Noa Essengue",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Neck Stiffness / Soreness"
             },
             {
@@ -571,7 +571,7 @@
           "players": [
             {
               "player_en": "Steven Adams",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Spasms"
             },
             {
@@ -784,13 +784,18 @@
             },
             {
               "player_en": "Luke Kennard",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Cervical Thoracic Sprain"
             },
             {
               "player_en": "Koa Peat",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Boney Edema"
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Mark Williams",
