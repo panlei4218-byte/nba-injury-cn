@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T13:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf",
+  "reported_at": "2026-12-19T13:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -70,8 +70,64 @@
         },
         {
           "name_en": "Charlotte Hornets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Michael Ajayi",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "迈克尔·阿贾伊",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Kylan Boswell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "凯兰·博斯韦尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "PJ Hall",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "PJ·霍尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Kon Knueppel",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain",
+              "player_zh": "康·克努佩尔",
+              "reason_zh": "左侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Liam McNeeley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "利亚姆·麦克尼利",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Brandon Miller",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Concussion-like symptoms",
+              "player_zh": "布兰登·米勒",
+              "reason_zh": "伤病/疾病 - 类似脑震荡症状"
+            },
+            {
+              "player_en": "Hannes Steinbach",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "汉内斯·施泰因巴赫",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            }
+          ],
           "name_zh": "夏洛特黄蜂"
         }
       ]
@@ -520,5 +576,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T18:28:25+00:00"
+  "website_updated_at": "2026-12-19T18:39:37+00:00"
 }
