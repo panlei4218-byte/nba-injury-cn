@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-18T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_30PM.pdf",
+  "reported_at": "2026-12-18T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -699,7 +699,7 @@
             },
             {
               "player_en": "Noa Essengue",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Neck Stiffness / Soreness",
               "player_zh": "诺阿·埃森格",
               "reason_zh": "伤病/疾病 - 左侧颈部僵硬/酸痛"
@@ -788,7 +788,7 @@
           "players": [
             {
               "player_en": "Steven Adams",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Spasms",
               "player_zh": "史蒂文·亚当斯",
               "reason_zh": "下背部痉挛"
@@ -1075,7 +1075,7 @@
             },
             {
               "player_en": "Luke Kennard",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Cervical Thoracic Sprain",
               "player_zh": "卢克·肯纳德",
               "reason_zh": "伤病/疾病——颈胸椎扭伤",
@@ -1087,6 +1087,14 @@
               "reason_en": "Injury/Illness - Left Ankle Boney Edema",
               "player_zh": "科阿·皮特",
               "reason_zh": "伤病/疾病 - 左脚踝骨水肿"
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "德鲁·蒂米",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Mark Williams",
@@ -1533,5 +1541,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-18T23:47:45+00:00"
+  "website_updated_at": "2026-12-19T00:06:31+00:00"
 }
