@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_00PM.pdf",
-  "requested_at": "2026-12-19T00:17:32.023406+00:00",
+  "reported_at": "2026-12-18T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_15PM.pdf",
+  "requested_at": "2026-12-19T00:32:32.588390+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -618,7 +618,7 @@
             },
             {
               "player_en": "Quinten Post",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             },
             {
@@ -708,7 +708,7 @@
           "players": [
             {
               "player_en": "Luka Doncic",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Calf Contusion"
             },
             {
