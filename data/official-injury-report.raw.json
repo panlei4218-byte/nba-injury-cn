@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_00PM.pdf",
-  "requested_at": "2026-12-19T21:12:35.384858+00:00",
+  "reported_at": "2026-12-19T16:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+  "requested_at": "2026-12-19T21:32:19.274958+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -14,7 +14,7 @@
           "players": [
             {
               "player_en": "Jrue Holiday",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Shoulder Strain"
             },
             {
@@ -39,7 +39,7 @@
             },
             {
               "player_en": "Hansen Yang",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             },
             {
@@ -81,7 +81,7 @@
             },
             {
               "player_en": "Brandon Miller",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Concussion-like symptoms"
             },
             {
@@ -430,8 +430,44 @@
         },
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Scottie Barnes",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Hyperextension"
+            },
+            {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Tightness"
+            },
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Surgery"
+            },
+            {
+              "player_en": "Jakob Poeltl",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Oblique Strain"
+            },
+            {
+              "player_en": "Jamal Shead",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         }
       ]
@@ -468,8 +504,29 @@
         },
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Vladislav Goldin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Keshad Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Davion Mitchell",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Bilateral Hamstring Soreness"
+            },
+            {
+              "player_en": "Andrew Wiggins",
+              "status_en": "Questionable",
+              "reason_en": "Personal Reasons"
+            }
+          ],
           "name_zh": "迈阿密热火"
         }
       ]
@@ -565,8 +622,34 @@
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Devin Carter",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Christopher Cenac Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Dillon Mitchell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Neemias Queta",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+            },
+            {
+              "player_en": "Amari Williams",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
