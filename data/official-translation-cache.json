@@ -71,10 +71,12 @@
   "name:jabari walker": "贾巴里·沃克",
   "name:jaden bradley": "杰登·布拉德利",
   "name:jaime jaquez jr": "小海梅·哈克斯",
+  "name:jakob poeltl": "雅各布·珀尔特尔",
   "name:jalen brunson": "杰伦·布伦森",
   "name:jalen johnson": "杰伦·约翰逊",
   "name:jalen smith": "杰伦·史密斯",
   "name:jalen wilson": "杰伦·威尔逊",
+  "name:jamal shead": "贾马尔·谢德",
   "name:jamison battle": "贾米森·巴特尔",
   "name:jaron pierre jr": "小杰伦·皮埃尔",
   "name:jaylin sellers": "杰林·塞勒斯",
@@ -186,8 +188,10 @@
   "reason:Injury/Illness - Lumbar Spine Spasm": "伤病/疾病 - 腰椎痉挛",
   "reason:Injury/Illness - Mid / Upper Back Spasm": "伤病/疾病 - 中/上背部痉挛",
   "reason:Injury/Illness - Right Glute Contusion": "伤病/疾病 - 右侧臀部挫伤",
+  "reason:Injury/Illness - Right Knee Hyperextension": "伤病/疾病 - 右膝过伸",
   "reason:Injury/Illness - Right Medial Ankle Sprain": "伤病/疾病 - 右脚踝内侧扭伤",
   "reason:Injury/Illness - Right Neck Stiffness / Soreness": "伤病/疾病 - 右侧颈部僵硬/酸痛",
+  "reason:Injury/Illness - Right Oblique Strain": "伤病/疾病 - 右侧腹斜肌拉伤",
   "reason:Injury/Illness - Right Shin / Tibia Contusion": "伤病/疾病 - 右侧小腿/胫骨挫伤",
   "reason:Trade Pending": "交易待定"
 }
