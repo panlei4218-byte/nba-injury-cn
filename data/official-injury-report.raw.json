@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T13:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_45PM.pdf",
-  "requested_at": "2026-12-19T19:09:14.134904+00:00",
+  "reported_at": "2026-12-19T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf",
+  "requested_at": "2026-12-19T19:24:15.342310+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -187,8 +187,59 @@
       "teams": [
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Noa Essengue",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Pelvic Contusion"
+            },
+            {
+              "player_en": "Josh Giddey",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness"
+            },
+            {
+              "player_en": "Tre Jones",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Drew Peterson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Norman Powell",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Jalen Smith",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Calf Tightness / Soreness"
+            },
+            {
+              "player_en": "Patrick Williams",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture"
+            }
+          ],
           "name_zh": "芝加哥公牛"
         },
         {
@@ -197,12 +248,12 @@
           "players": [
             {
               "player_en": "Tarik Biberovic",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Heel Bursitis"
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Questionable",
+              "status_en": "Doubtful",
               "reason_en": "Injury/Illness - Right Knee Sprain"
             },
             {
@@ -214,6 +265,11 @@
               "player_en": "Kyrie Irving",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Tobi Lawal",
+              "status_en": "Doubtful",
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Dereck Lively II",
@@ -257,17 +313,27 @@
             },
             {
               "player_en": "Kris Dunn",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Trade Pending"
             },
             {
               "player_en": "Rui Hachimura",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Trade Pending"
             },
             {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bryce Hopkins",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
               "player_en": "Derrick Jones Jr.",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Trade Pending"
             },
             {
