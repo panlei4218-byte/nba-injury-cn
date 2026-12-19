@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_00PM.pdf",
-  "requested_at": "2026-12-19T23:09:20.783970+00:00",
+  "reported_at": "2026-12-19T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_30PM.pdf",
+  "requested_at": "2026-12-19T23:39:21.512865+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -196,7 +196,7 @@
             },
             {
               "player_en": "Noa Essengue",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Pelvic Contusion"
             },
             {
@@ -206,7 +206,7 @@
             },
             {
               "player_en": "Tre Jones",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -216,7 +216,7 @@
             },
             {
               "player_en": "Norman Powell",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -226,7 +226,7 @@
             },
             {
               "player_en": "Jalen Smith",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Calf Tightness / Soreness"
             },
             {
@@ -536,14 +536,71 @@
       "teams": [
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dillon Brooks",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Knee Soreness"
+            },
+            {
+              "player_en": "Collin Gillespie",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Luke Kennard",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Cervical Thoracic Sprain"
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Boney Edema"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery"
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         },
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cameron Boozer",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Medial Ankle Sprain"
+            },
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture"
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Quinten Post",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         }
       ]
