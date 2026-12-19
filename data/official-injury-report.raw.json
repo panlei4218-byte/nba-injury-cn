@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_00PM.pdf",
-  "requested_at": "2026-12-19T22:09:19.878756+00:00",
+  "reported_at": "2026-12-19T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_15PM.pdf",
+  "requested_at": "2026-12-19T22:39:20.003061+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -766,8 +766,44 @@
       "teams": [
         {
           "name_en": "Detroit Pistons",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cade Cunningham",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Tendinopathy"
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness"
+            },
+            {
+              "player_en": "Javonte Green",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Adductor Strain"
+            },
+            {
+              "player_en": "Isaac Jones",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Ugonna Onyenso",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Taurean Prince",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy"
+            },
+            {
+              "player_en": "Paul Reed",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            }
+          ],
           "name_zh": "底特律活塞"
         },
         {
