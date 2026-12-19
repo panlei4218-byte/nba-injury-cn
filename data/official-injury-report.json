@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_00PM.pdf",
+  "reported_at": "2026-12-19T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -272,7 +272,7 @@
             },
             {
               "player_en": "Noa Essengue",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Pelvic Contusion",
               "player_zh": "诺阿·埃森格",
               "reason_zh": "伤病/疾病 - 左侧骨盆挫伤"
@@ -286,7 +286,7 @@
             },
             {
               "player_en": "Tre Jones",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "特雷·琼斯",
               "reason_zh": "生病"
@@ -300,7 +300,7 @@
             },
             {
               "player_en": "Norman Powell",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "诺曼·鲍威尔",
               "reason_zh": "生病",
@@ -316,7 +316,7 @@
             },
             {
               "player_en": "Jalen Smith",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Calf Tightness / Soreness",
               "player_zh": "杰伦·史密斯",
               "reason_zh": "左侧小腿紧绷 / 酸痛"
@@ -739,14 +739,101 @@
       "teams": [
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dillon Brooks",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Knee Soreness",
+              "player_zh": "狄龙·布鲁克斯",
+              "reason_zh": "左侧膝盖酸痛"
+            },
+            {
+              "player_en": "Collin Gillespie",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "科林·吉莱斯皮",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Luke Kennard",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Cervical Thoracic Sprain",
+              "player_zh": "卢克·肯纳德",
+              "reason_zh": "伤病/疾病——颈胸椎扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Boney Edema",
+              "player_zh": "科阿·皮特",
+              "reason_zh": "伤病/疾病 - 左脚踝骨水肿"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "马克·威廉姆斯",
+              "reason_zh": "左侧肩部手术",
+              "important": false
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         },
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cameron Boozer",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Medial Ankle Sprain",
+              "player_zh": "卡梅伦·布泽尔",
+              "reason_zh": "伤病/疾病 - 右脚踝内侧扭伤",
+              "important": true
+            },
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture",
+              "player_zh": "GG·杰克逊",
+              "reason_zh": "伤病/疾病 - 左侧第五跖骨骨折",
+              "important": false
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "泰·杰罗姆",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "卡里姆·洛佩斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Quinten Post",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "昆滕·波斯特",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "里奇·桑德斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         }
       ]
@@ -1336,5 +1423,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T23:09:34+00:00"
+  "website_updated_at": "2026-12-19T23:39:37+00:00"
 }
