@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_00PM.pdf",
+  "reported_at": "2026-12-19T16:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -13,7 +13,7 @@
           "players": [
             {
               "player_en": "Jrue Holiday",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Shoulder Strain",
               "player_zh": "朱·霍勒迪",
               "reason_zh": "左侧肩部拉伤",
@@ -52,7 +52,7 @@
             },
             {
               "player_en": "Hansen Yang",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "杨瀚森",
               "reason_zh": "左侧脚踝扭伤",
@@ -114,7 +114,7 @@
             },
             {
               "player_en": "Brandon Miller",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Concussion-like symptoms",
               "player_zh": "布兰登·米勒",
               "reason_zh": "伤病/疾病 - 类似脑震荡症状"
@@ -591,8 +591,61 @@
         },
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Scottie Barnes",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Hyperextension",
+              "player_zh": "斯科蒂·巴恩斯",
+              "reason_zh": "伤病/疾病 - 右膝过伸"
+            },
+            {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Tightness",
+              "player_zh": "贾米森·巴特尔",
+              "reason_zh": "下背部紧绷"
+            },
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "杰登·布拉德利",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "特雷斯·杰克逊-戴维斯",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Surgery",
+              "player_zh": "科怀·伦纳德",
+              "reason_zh": "左侧膝盖手术",
+              "important": true
+            },
+            {
+              "player_en": "Jakob Poeltl",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Oblique Strain",
+              "player_zh": "雅各布·珀尔特尔",
+              "reason_zh": "伤病/疾病 - 右侧腹斜肌拉伤"
+            },
+            {
+              "player_en": "Jamal Shead",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "贾马尔·谢德",
+              "reason_zh": "生病"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         }
       ]
@@ -629,8 +682,37 @@
         },
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Vladislav Goldin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "弗拉迪斯拉夫·戈尔丁",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Keshad Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "凯沙德·约翰逊",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Davion Mitchell",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Bilateral Hamstring Soreness",
+              "player_zh": "达维恩·米切尔",
+              "reason_zh": "双侧腘绳肌酸痛"
+            },
+            {
+              "player_en": "Andrew Wiggins",
+              "status_en": "Questionable",
+              "reason_en": "Personal Reasons",
+              "player_zh": "安德鲁·威金斯",
+              "reason_zh": "个人原因"
+            }
+          ],
           "name_zh": "迈阿密热火"
         }
       ]
@@ -737,8 +819,46 @@
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Devin Carter",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "德文·卡特",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Christopher Cenac Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "小克里斯托弗·塞纳克",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Dillon Mitchell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "狄龙·米切尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Neemias Queta",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise",
+              "player_zh": "内米亚斯·奎塔",
+              "reason_zh": "右侧膝盖挫伤 / 骨挫伤",
+              "important": true
+            },
+            {
+              "player_en": "Amari Williams",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "阿马里·威廉姆斯",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
@@ -783,5 +903,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T21:16:51+00:00"
+  "website_updated_at": "2026-12-19T21:37:16+00:00"
 }
