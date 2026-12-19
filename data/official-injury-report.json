@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T14:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_30PM.pdf",
+  "reported_at": "2026-12-19T15:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_03_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -416,8 +416,46 @@
       "teams": [
         {
           "name_en": "Los Angeles Lakers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Luka Doncic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Contusion",
+              "player_zh": "卢卡·东契奇",
+              "reason_zh": "右侧小腿挫伤",
+              "important": true
+            },
+            {
+              "player_en": "Quentin Grimes",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Finger Splint",
+              "player_zh": "昆汀·格莱姆斯",
+              "reason_zh": "右侧手指夹板固定",
+              "important": true
+            },
+            {
+              "player_en": "Bronny James",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "布朗尼·詹姆斯",
+              "reason_zh": "生病"
+            },
+            {
+              "player_en": "Adou Thiero",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Orbital Contusion",
+              "player_zh": "阿杜·蒂耶罗",
+              "reason_zh": "伤病/疾病 - 左侧眼眶挫伤"
+            },
+            {
+              "player_en": "Matisse Thybulle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise",
+              "player_zh": "马蒂斯·塞布尔",
+              "reason_zh": "右侧膝盖挫伤 / 骨挫伤"
+            }
+          ],
           "name_zh": "洛杉矶湖人"
         },
         {
@@ -673,5 +711,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T19:39:30+00:00"
+  "website_updated_at": "2026-12-19T20:09:30+00:00"
 }
