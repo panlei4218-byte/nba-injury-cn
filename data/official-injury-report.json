@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T15:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_03_30PM.pdf",
+  "reported_at": "2026-12-19T16:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -196,7 +196,7 @@
           "players": [
             {
               "player_en": "Rafael Castro",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "拉斐尔·卡斯特罗",
               "reason_zh": "双向合同（发展联盟）",
@@ -532,8 +532,48 @@
         },
         {
           "name_en": "Brooklyn Nets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joshua Jefferson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "约书亚·杰斐逊",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Chaney Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "钱尼·约翰逊",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Drake Powell",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "德雷克·鲍威尔",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Ben Saraf",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "本·萨拉夫",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Nolan Traore",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "诺兰·特拉奥雷",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            }
+          ],
           "name_zh": "布鲁克林篮网"
         }
       ]
@@ -608,8 +648,40 @@
         },
         {
           "name_en": "Cleveland Cavaliers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Zack Austin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "扎克·奥斯汀",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Khalifa Diop",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "哈利法·迪奥普",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Nae'Qwan Tomlin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Low Back Stress Reaction",
+              "player_zh": "纳奎万·汤姆林",
+              "reason_zh": "下背部应力反应",
+              "important": false
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小欧内斯特·乌德",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            }
+          ],
           "name_zh": "克利夫兰骑士"
         }
       ]
@@ -711,5 +783,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T20:59:09+00:00"
+  "website_updated_at": "2026-12-19T21:16:51+00:00"
 }
