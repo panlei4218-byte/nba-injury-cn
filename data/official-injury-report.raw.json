@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T16:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
-  "requested_at": "2026-12-19T21:32:19.274958+00:00",
+  "reported_at": "2026-12-19T16:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_45PM.pdf",
+  "requested_at": "2026-12-19T21:54:19.145582+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -379,8 +379,44 @@
       "teams": [
         {
           "name_en": "Washington Wizards",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Justin Champagnie",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery"
+            },
+            {
+              "player_en": "Anthony Davis",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Mid / Upper Back Spasm"
+            },
+            {
+              "player_en": "Tre Johnson",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+            },
+            {
+              "player_en": "Felix Okpara",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "John Ukomadu",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Tristan Vukcevic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hip Impingement"
+            },
+            {
+              "player_en": "Jamir Watkins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left ACL Repair / Surgery"
+            }
+          ],
           "name_zh": "华盛顿奇才"
         },
         {
