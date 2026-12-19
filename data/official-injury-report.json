@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-18T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_00PM.pdf",
+  "reported_at": "2026-12-18T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -395,6 +395,14 @@
               "reason_en": "Injury/Illness - Right Knee Tendinopathy",
               "player_zh": "凯德·坎宁安",
               "reason_zh": "右侧膝盖肌腱病",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness",
+              "player_zh": "杰伦·杜伦",
+              "reason_zh": "右侧腘绳肌紧绷 / 酸痛",
               "important": true
             },
             {
@@ -1578,5 +1586,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T01:21:31+00:00"
+  "website_updated_at": "2026-12-19T01:32:49+00:00"
 }
