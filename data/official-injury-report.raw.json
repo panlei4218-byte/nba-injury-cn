@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_45PM.pdf",
-  "requested_at": "2026-12-19T22:54:20.283380+00:00",
+  "reported_at": "2026-12-19T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_00PM.pdf",
+  "requested_at": "2026-12-19T23:09:20.783970+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -110,7 +110,7 @@
             },
             {
               "player_en": "Wendell Carter Jr.",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
             },
             {
