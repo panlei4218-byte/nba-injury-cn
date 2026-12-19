@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_15PM.pdf",
+  "reported_at": "2026-12-19T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -678,9 +678,9 @@
             {
               "player_en": "Scottie Barnes",
               "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Knee Hyperextension",
+              "reason_en": "Injury/Illness - Right Knee Strain",
               "player_zh": "斯科蒂·巴恩斯",
-              "reason_zh": "伤病/疾病 - 右膝过伸"
+              "reason_zh": "右侧膝盖拉伤"
             },
             {
               "player_en": "Jamison Battle",
@@ -936,8 +936,61 @@
       "teams": [
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Caruso",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "亚历克斯·卡鲁索",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee/ Injury Recovery",
+              "player_zh": "切特·霍姆格伦",
+              "reason_zh": "左侧膝盖/ 伤势恢复",
+              "important": true
+            },
+            {
+              "player_en": "Ajay Mitchell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee/ Torn ACL/ MCL",
+              "player_zh": "阿杰·米切尔",
+              "reason_zh": "伤病/疾病 - 左膝/前交叉韧带撕裂/内侧副韧带撕裂"
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "托马斯·索伯",
+              "reason_zh": "右侧膝盖手术"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "卡森·华莱士",
+              "reason_zh": "左侧肩部手术",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery",
+              "player_zh": "杰伦·威廉姆斯",
+              "reason_zh": "左侧脚踝手术",
+              "important": true
+            },
+            {
+              "player_en": "Jaylin Williams",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Spasms",
+              "player_zh": "杰林·威廉姆斯",
+              "reason_zh": "下背部痉挛"
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         },
         {
@@ -1149,14 +1202,115 @@
       "teams": [
         {
           "name_en": "Golden State Warriors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jimmy Butler III",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
+              "player_zh": "吉米·巴特勒",
+              "reason_zh": "右侧前交叉韧带修复手术"
+            },
+            {
+              "player_en": "Stephen Curry",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Elbow Injury Management",
+              "player_zh": "斯蒂芬·库里",
+              "reason_zh": "右侧手肘伤势管理"
+            },
+            {
+              "player_en": "Draymond Green",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Abdominal Injury Management",
+              "player_zh": "德雷蒙德·格林",
+              "reason_zh": "伤病/疾病 - 左侧腹部伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Injury Management",
+              "player_zh": "德安东尼·梅尔顿",
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Moses Moody",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
+              "player_zh": "摩西·穆迪",
+              "reason_zh": "左侧髌腱修复 / 手术",
+              "important": true
+            },
+            {
+              "player_en": "Kristaps Porzingis",
+              "status_en": "Out",
+              "reason_en": "Not With Team",
+              "player_zh": "克里斯塔普斯·波尔津吉斯",
+              "reason_zh": "未随队",
+              "important": false
+            },
+            {
+              "player_en": "Gui Santos",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Pelvic Contusion",
+              "player_zh": "吉·桑托斯",
+              "reason_zh": "伤病/疾病 - 右侧骨盆挫伤"
+            }
+          ],
           "name_zh": "金州勇士"
         },
         {
           "name_en": "Milwaukee Bucks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Nate Ament",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm",
+              "player_zh": "内特·阿门特",
+              "reason_zh": "伤病/疾病 - 腰椎痉挛"
+            },
+            {
+              "player_en": "Jaime Jaquez Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Synovitis",
+              "player_zh": "小海梅·哈克斯",
+              "reason_zh": "伤病/疾病 - 左踝滑膜炎",
+              "important": true
+            },
+            {
+              "player_en": "Kam Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·琼斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Caris LeVert",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Patellar Tendinopathy",
+              "player_zh": "卡里斯·勒韦尔",
+              "reason_zh": "伤病/疾病 - 左髌腱病"
+            },
+            {
+              "player_en": "Bogoljub Markovic",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "博戈柳布·马尔科维奇",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Myles Turner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right MCL Sprain",
+              "player_zh": "迈尔斯·特纳",
+              "reason_zh": "右侧内侧副韧带扭伤",
+              "important": true
+            }
+          ],
           "name_zh": "密尔沃基雄鹿"
         }
       ]
@@ -1182,5 +1336,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T22:39:33+00:00"
+  "website_updated_at": "2026-12-19T22:54:46+00:00"
 }
