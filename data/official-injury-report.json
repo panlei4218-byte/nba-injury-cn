@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_00PM.pdf",
+  "reported_at": "2026-12-19T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -1036,8 +1036,64 @@
       "teams": [
         {
           "name_en": "Detroit Pistons",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cade Cunningham",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Tendinopathy",
+              "player_zh": "凯德·坎宁安",
+              "reason_zh": "右侧膝盖肌腱病",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness",
+              "player_zh": "杰伦·杜伦",
+              "reason_zh": "右侧腘绳肌紧绷 / 酸痛",
+              "important": true
+            },
+            {
+              "player_en": "Javonte Green",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Adductor Strain",
+              "player_zh": "贾文特·格林",
+              "reason_zh": "左侧内收肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Isaac Jones",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "艾萨克·琼斯",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Ugonna Onyenso",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乌戈纳·奥涅恩索",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Taurean Prince",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy",
+              "player_zh": "托里恩·普林斯",
+              "reason_zh": "右侧膝盖关节镜手术",
+              "important": false
+            },
+            {
+              "player_en": "Paul Reed",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "保罗·里德",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": false
+            }
+          ],
           "name_zh": "底特律活塞"
         },
         {
@@ -1126,5 +1182,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T22:09:35+00:00"
+  "website_updated_at": "2026-12-19T22:39:33+00:00"
 }
