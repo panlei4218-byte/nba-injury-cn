@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_30PM.pdf",
-  "requested_at": "2026-12-19T23:39:21.512865+00:00",
+  "reported_at": "2026-12-19T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_45PM.pdf",
+  "requested_at": "2026-12-19T23:57:40.710362+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -253,7 +253,7 @@
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Sprain"
             },
             {
@@ -268,7 +268,7 @@
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
