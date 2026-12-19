@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_45PM.pdf",
-  "requested_at": "2026-12-19T21:54:19.145582+00:00",
+  "reported_at": "2026-12-19T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_00PM.pdf",
+  "requested_at": "2026-12-19T22:09:19.878756+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -460,8 +460,29 @@
       "teams": [
         {
           "name_en": "Houston Rockets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Steven Adams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Low Back Spasms"
+            },
+            {
+              "player_en": "Quadir Copeland",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Julian Phillips",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Bruce Thornton",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            }
+          ],
           "name_zh": "休斯顿火箭"
         },
         {
@@ -534,8 +555,34 @@
       "teams": [
         {
           "name_en": "Sacramento Kings",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Karaban",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Jonathan Mogbo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Keegan Murray",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Injury Management"
+            },
+            {
+              "player_en": "Sean Pedulla",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Ben Simmons",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
+            }
+          ],
           "name_zh": "萨克拉门托国王"
         },
         {
@@ -574,8 +621,34 @@
       "teams": [
         {
           "name_en": "Utah Jazz",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jonas Aidoo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kobe Bufkin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Josh Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Harrison Ingram",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Darryn Peterson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Adductor Strain"
+            }
+          ],
           "name_zh": "犹他爵士"
         },
         {
@@ -639,8 +712,49 @@
         },
         {
           "name_en": "New Orleans Pelicans",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Malik Dia",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "AJ Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bennedict Mathurin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Plantar Fasciitis"
+            },
+            {
+              "player_en": "Karlo Matkovic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis"
+            },
+            {
+              "player_en": "Bryce McGowens",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Flu-Like Symptoms"
+            },
+            {
+              "player_en": "Jaron Pierre Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Julian Reese",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Trendon Watford",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            }
+          ],
           "name_zh": "新奥尔良鹈鹕"
         }
       ]
