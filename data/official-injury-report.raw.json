@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T14:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_30PM.pdf",
-  "requested_at": "2026-12-19T19:39:15.930265+00:00",
+  "reported_at": "2026-12-19T15:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_03_00PM.pdf",
+  "requested_at": "2026-12-19T20:09:15.826445+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -298,8 +298,34 @@
       "teams": [
         {
           "name_en": "Los Angeles Lakers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Luka Doncic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Contusion"
+            },
+            {
+              "player_en": "Quentin Grimes",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Finger Splint"
+            },
+            {
+              "player_en": "Bronny James",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Adou Thiero",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Orbital Contusion"
+            },
+            {
+              "player_en": "Matisse Thybulle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+            }
+          ],
           "name_zh": "洛杉矶湖人"
         },
         {
