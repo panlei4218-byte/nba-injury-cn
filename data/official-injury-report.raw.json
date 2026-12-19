@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_00PM.pdf",
-  "requested_at": "2026-12-19T01:17:34.500275+00:00",
+  "reported_at": "2026-12-18T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_15PM.pdf",
+  "requested_at": "2026-12-19T01:32:35.082887+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -286,6 +286,11 @@
               "player_en": "Cade Cunningham",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Tendinopathy"
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness"
             },
             {
               "player_en": "Javonte Green",
