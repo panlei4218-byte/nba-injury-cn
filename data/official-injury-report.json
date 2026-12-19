@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T13:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_45PM.pdf",
+  "reported_at": "2026-12-19T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -261,8 +261,82 @@
       "teams": [
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "托贝·阿瓦卡",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Noa Essengue",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Pelvic Contusion",
+              "player_zh": "诺阿·埃森格",
+              "reason_zh": "伤病/疾病 - 左侧骨盆挫伤"
+            },
+            {
+              "player_en": "Josh Giddey",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+              "player_zh": "约什·吉迪",
+              "reason_zh": "左侧肩部炎症 / 酸痛"
+            },
+            {
+              "player_en": "Tre Jones",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "特雷·琼斯",
+              "reason_zh": "生病"
+            },
+            {
+              "player_en": "Drew Peterson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "德鲁·彼得森",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Norman Powell",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "诺曼·鲍威尔",
+              "reason_zh": "生病",
+              "important": true
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "杰林·塞勒斯",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Jalen Smith",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Calf Tightness / Soreness",
+              "player_zh": "杰伦·史密斯",
+              "reason_zh": "左侧小腿紧绷 / 酸痛"
+            },
+            {
+              "player_en": "Patrick Williams",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "帕特里克·威廉姆斯",
+              "reason_zh": "右侧腘绳肌拉伤"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture",
+              "player_zh": "凯莱布·威尔逊",
+              "reason_zh": "右侧掌骨骨折",
+              "important": true
+            }
+          ],
           "name_zh": "芝加哥公牛"
         },
         {
@@ -271,14 +345,14 @@
           "players": [
             {
               "player_en": "Tarik Biberovic",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Heel Bursitis",
               "player_zh": "塔里克·比贝罗维奇",
               "reason_zh": "右侧脚跟滑囊炎"
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Questionable",
+              "status_en": "Doubtful",
               "reason_en": "Injury/Illness - Right Knee Sprain",
               "player_zh": "塞尔吉奥·德·拉雷亚",
               "reason_zh": "右侧膝盖扭伤",
@@ -299,6 +373,13 @@
               "player_zh": "凯里·欧文",
               "reason_zh": "左侧膝盖伤势管理",
               "important": true
+            },
+            {
+              "player_en": "Tobi Lawal",
+              "status_en": "Doubtful",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "托比·拉瓦尔",
+              "reason_zh": "双向合同（发展联盟）"
             },
             {
               "player_en": "Dereck Lively II",
@@ -352,21 +433,37 @@
             },
             {
               "player_en": "Kris Dunn",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Trade Pending",
               "player_zh": "克里斯·邓恩",
               "reason_zh": "交易待定"
             },
             {
               "player_en": "Rui Hachimura",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Trade Pending",
               "player_zh": "八村塁",
               "reason_zh": "交易待定"
             },
             {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "达龙·霍姆斯二世",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Bryce Hopkins",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "布莱斯·霍普金斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
               "player_en": "Derrick Jones Jr.",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Trade Pending",
               "player_zh": "小德里克·琼斯",
               "reason_zh": "交易待定"
@@ -576,5 +673,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T19:09:28+00:00"
+  "website_updated_at": "2026-12-19T19:24:31+00:00"
 }
