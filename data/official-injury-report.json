@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_30PM.pdf",
+  "reported_at": "2026-12-19T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -352,7 +352,7 @@
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Sprain",
               "player_zh": "塞尔吉奥·德·拉雷亚",
               "reason_zh": "右侧膝盖扭伤",
@@ -376,7 +376,7 @@
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "托比·拉瓦尔",
               "reason_zh": "双向合同（发展联盟）"
@@ -1423,5 +1423,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T23:39:37+00:00"
+  "website_updated_at": "2026-12-19T23:57:55+00:00"
 }
