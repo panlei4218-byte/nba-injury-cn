@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-18T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf",
+  "reported_at": "2026-12-18T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -407,7 +407,7 @@
             },
             {
               "player_en": "Isaiah Joe",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "以赛亚·乔",
               "reason_zh": "生病"
@@ -1120,7 +1120,7 @@
             },
             {
               "player_en": "Tyler Herro",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Foot Soreness",
               "player_zh": "泰勒·希罗",
               "reason_zh": "右侧脚部酸痛"
@@ -1151,7 +1151,7 @@
             },
             {
               "player_en": "Caris LeVert",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Soreness",
               "player_zh": "卡里斯·勒韦尔",
               "reason_zh": "左侧膝盖酸痛"
@@ -1533,13 +1533,50 @@
         },
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Trevon Brazile",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Thumb Sprain",
+              "player_zh": "特雷冯·布拉齐尔",
+              "reason_zh": "右侧拇指扭伤"
+            },
+            {
+              "player_en": "Kris Dunn",
+              "status_en": "Questionable",
+              "reason_en": "Trade Pending",
+              "player_zh": "克里斯·邓恩",
+              "reason_zh": "交易待定"
+            },
+            {
+              "player_en": "Rui Hachimura",
+              "status_en": "Questionable",
+              "reason_en": "Trade Pending",
+              "player_zh": "八村塁",
+              "reason_zh": "交易待定"
+            },
+            {
+              "player_en": "Derrick Jones Jr.",
+              "status_en": "Questionable",
+              "reason_en": "Trade Pending",
+              "player_zh": "小德里克·琼斯",
+              "reason_zh": "交易待定"
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·惠特莫尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            }
+          ],
           "name_zh": "丹佛掘金"
         }
       ]
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T00:06:31+00:00"
+  "website_updated_at": "2026-12-19T00:18:08+00:00"
 }
