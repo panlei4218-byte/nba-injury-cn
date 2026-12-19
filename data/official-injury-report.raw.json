@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-18T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf",
-  "requested_at": "2026-12-19T00:06:10.463194+00:00",
+  "reported_at": "2026-12-18T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_00PM.pdf",
+  "requested_at": "2026-12-19T00:17:32.023406+00:00",
   "games": [
     {
       "game_date": "2026-12-18",
@@ -294,7 +294,7 @@
             },
             {
               "player_en": "Isaiah Joe",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -816,7 +816,7 @@
             },
             {
               "player_en": "Tyler Herro",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Foot Soreness"
             },
             {
@@ -836,7 +836,7 @@
             },
             {
               "player_en": "Caris LeVert",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Soreness"
             },
             {
@@ -1118,8 +1118,34 @@
         },
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Trevon Brazile",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Thumb Sprain"
+            },
+            {
+              "player_en": "Kris Dunn",
+              "status_en": "Questionable",
+              "reason_en": "Trade Pending"
+            },
+            {
+              "player_en": "Rui Hachimura",
+              "status_en": "Questionable",
+              "reason_en": "Trade Pending"
+            },
+            {
+              "player_en": "Derrick Jones Jr.",
+              "status_en": "Questionable",
+              "reason_en": "Trade Pending"
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "丹佛掘金"
         }
       ]
