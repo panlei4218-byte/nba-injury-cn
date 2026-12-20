@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T19:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_30PM.pdf",
+  "reported_at": "2026-12-19T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -443,14 +443,14 @@
             },
             {
               "player_en": "Adou Thiero",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Orbital Contusion",
               "player_zh": "阿杜·蒂耶罗",
               "reason_zh": "伤病/疾病 - 左侧眼眶挫伤"
             },
             {
               "player_en": "Matisse Thybulle",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise",
               "player_zh": "马蒂斯·塞布尔",
               "reason_zh": "右侧膝盖挫伤 / 骨挫伤"
@@ -1448,8 +1448,47 @@
       "teams": [
         {
           "name_en": "Indiana Pacers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Johnny Furphy",
+              "status_en": "Questionable",
+              "reason_en": "Return to Competition Reconditioning",
+              "player_zh": "约翰尼·弗菲",
+              "reason_zh": "复出前恢复训练",
+              "important": false
+            },
+            {
+              "player_en": "Tyrese Haliburton",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain",
+              "player_zh": "泰瑞斯·哈利伯顿",
+              "reason_zh": "左侧腘绳肌拉伤"
+            },
+            {
+              "player_en": "Quenton Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)",
+              "player_zh": "昆顿·杰克逊",
+              "reason_zh": "左侧第五跖骨骨折（琼斯骨折）",
+              "important": true
+            },
+            {
+              "player_en": "Ben Sheppard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Meniscus Surgery",
+              "player_zh": "本·谢泼德",
+              "reason_zh": "左侧半月板手术",
+              "important": true
+            },
+            {
+              "player_en": "Braden Smith",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Shoulder Strain",
+              "player_zh": "布雷登·史密斯",
+              "reason_zh": "右侧肩部拉伤"
+            }
+          ],
           "name_zh": "印第安纳步行者"
         },
         {
@@ -1462,5 +1501,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-20T00:40:36+00:00"
+  "website_updated_at": "2026-12-20T01:09:38+00:00"
 }
