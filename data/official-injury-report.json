@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T10:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_10_30AM.pdf",
+  "reported_at": "2026-12-20T11:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_11_00AM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -271,7 +271,7 @@
           "players": [
             {
               "player_en": "Cameron Boozer",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Medial Ankle Sprain",
               "player_zh": "卡梅伦·布泽尔",
               "reason_zh": "伤病/疾病 - 右脚踝内侧扭伤",
@@ -1219,5 +1219,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T15:49:44+00:00"
+  "website_updated_at": "2026-12-20T16:08:27+00:00"
 }
