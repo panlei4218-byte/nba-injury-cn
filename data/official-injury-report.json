@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T15:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_15PM.pdf",
+  "reported_at": "2026-12-20T15:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -318,7 +318,7 @@
             },
             {
               "player_en": "Olivier-Maxence Prosper",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Head Injury",
               "player_zh": "奥利维耶-马克桑斯·普罗斯珀",
               "reason_zh": "伤病/疾病 - 头部受伤"
@@ -1066,14 +1066,14 @@
             },
             {
               "player_en": "Brandon Ingram",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Head Contusion",
               "player_zh": "布兰登·英格拉姆",
               "reason_zh": "伤病/疾病 - 头部挫伤"
             },
             {
               "player_en": "Isaiah Jackson",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Head Contusion",
               "player_zh": "以赛亚·杰克逊",
               "reason_zh": "伤病/疾病 - 头部挫伤"
@@ -1087,7 +1087,7 @@
             },
             {
               "player_en": "Yanic Konan Niederhauser",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Toe Injury Management",
               "player_zh": "亚尼克·科南·尼德豪泽",
               "reason_zh": "右侧脚趾伤势管理",
@@ -1290,5 +1290,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T20:24:24+00:00"
+  "website_updated_at": "2026-12-20T20:39:22+00:00"
 }
