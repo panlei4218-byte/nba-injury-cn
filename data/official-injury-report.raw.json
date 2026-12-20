@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_00PM.pdf",
-  "requested_at": "2026-12-20T01:09:24.992813+00:00",
+  "reported_at": "2026-12-19T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_15PM.pdf",
+  "requested_at": "2026-12-20T01:24:53.199382+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -1084,8 +1084,39 @@
         },
         {
           "name_en": "LA Clippers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Bradley Beal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management"
+            },
+            {
+              "player_en": "Aaron Gordon",
+              "status_en": "Out",
+              "reason_en": "Return to Competition Reconditioning"
+            },
+            {
+              "player_en": "Brandon Ingram",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Head Contusion"
+            },
+            {
+              "player_en": "Isaiah Jackson",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Head Contusion"
+            },
+            {
+              "player_en": "Jordan Miller",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Rotator Cuff Surgery"
+            },
+            {
+              "player_en": "Yanic Konan Niederhauser",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Toe Injury Management"
+            }
+          ],
           "name_zh": "洛杉矶快船"
         }
       ]
