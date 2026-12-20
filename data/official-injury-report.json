@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T14:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_45PM.pdf",
+  "reported_at": "2026-12-20T15:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -226,7 +226,7 @@
           "players": [
             {
               "player_en": "Dillon Brooks",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Soreness",
               "player_zh": "狄龙·布鲁克斯",
               "reason_zh": "左侧膝盖酸痛"
@@ -1282,5 +1282,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T19:54:22+00:00"
+  "website_updated_at": "2026-12-20T20:14:33+00:00"
 }
