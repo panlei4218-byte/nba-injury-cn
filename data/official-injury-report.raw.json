@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_00PM.pdf",
-  "requested_at": "2026-12-20T00:09:22.169020+00:00",
+  "reported_at": "2026-12-19T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_15PM.pdf",
+  "requested_at": "2026-12-20T00:29:20.244862+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -201,13 +201,13 @@
             },
             {
               "player_en": "Josh Giddey",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Tre Jones",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Illness"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Drew Peterson",
@@ -216,8 +216,8 @@
             },
             {
               "player_en": "Norman Powell",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Illness"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Jaylin Sellers",
@@ -231,8 +231,8 @@
             },
             {
               "player_en": "Patrick Williams",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Right Hamstring Strain"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Caleb Wilson",
