@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_45PM.pdf",
+  "reported_at": "2026-12-20T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -565,8 +565,64 @@
         },
         {
           "name_en": "Atlanta Hawks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Rafael Castro",
+              "status_en": "Doubtful",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "拉斐尔·卡斯特罗",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Mouhamed Gueye",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Foot Fracture",
+              "player_zh": "穆罕默德·盖耶",
+              "reason_zh": "左侧脚部骨折",
+              "important": false
+            },
+            {
+              "player_en": "Jalen Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "杰伦·约翰逊",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "CJ McCollum",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "CJ·麦科勒姆",
+              "reason_zh": "左侧小腿拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Asa Newell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Great Toe Surgery",
+              "player_zh": "阿萨·纽厄尔",
+              "reason_zh": "左侧大脚趾手术",
+              "important": false
+            },
+            {
+              "player_en": "Henri Veesaar",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
+              "player_zh": "亨利·维萨尔",
+              "reason_zh": "右侧前交叉韧带修复手术",
+              "important": false
+            },
+            {
+              "player_en": "Aaron Wiggins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy",
+              "player_zh": "阿隆·威金斯",
+              "reason_zh": "伤病/疾病 - 左侧跟腱炎/跟腱病"
+            }
+          ],
           "name_zh": "亚特兰大老鹰"
         }
       ]
@@ -875,7 +931,7 @@
           "players": [
             {
               "player_en": "Nate Ament",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Lumbar Spine Spasm",
               "player_zh": "内特·阿门特",
               "reason_zh": "伤病/疾病 - 腰椎痉挛"
@@ -898,7 +954,7 @@
             },
             {
               "player_en": "Caris LeVert",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Patellar Tendinopathy",
               "player_zh": "卡里斯·勒韦尔",
               "reason_zh": "伤病/疾病 - 左髌腱病"
@@ -1219,5 +1275,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T18:04:42+00:00"
+  "website_updated_at": "2026-12-20T18:14:45+00:00"
 }
