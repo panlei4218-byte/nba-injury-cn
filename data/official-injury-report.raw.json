@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_04_45PM.pdf",
-  "requested_at": "2026-12-20T22:04:23.773658+00:00",
+  "reported_at": "2026-12-20T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_00PM.pdf",
+  "requested_at": "2026-12-20T22:19:24.188240+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -824,14 +824,71 @@
       "teams": [
         {
           "name_en": "Philadelphia 76ers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dominick Barlow",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Joel Embiid",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain/Bone Bruise"
+            },
+            {
+              "player_en": "Ariel Hukporti",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Rupture / Tear"
+            },
+            {
+              "player_en": "Caleb Love",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Rayan Rupert",
+              "status_en": "Doubtful",
+              "reason_en": "Personal Reasons"
+            }
+          ],
           "name_zh": "费城76人"
         },
         {
           "name_en": "Charlotte Hornets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Michael Ajayi",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kylan Boswell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "PJ Hall",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kon Knueppel",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain"
+            },
+            {
+              "player_en": "Liam McNeeley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Hannes Steinbach",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            }
+          ],
           "name_zh": "夏洛特黄蜂"
         }
       ]
@@ -893,8 +950,44 @@
       "teams": [
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Nic Claxton",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Right Adductor / Groin Soreness / Tightness"
+            },
+            {
+              "player_en": "Noa Essengue",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Pelvic Contusion"
+            },
+            {
+              "player_en": "Drew Peterson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Jalen Smith",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture"
+            }
+          ],
           "name_zh": "芝加哥公牛"
         },
         {
