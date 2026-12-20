@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_45PM.pdf",
-  "requested_at": "2026-12-19T23:57:40.710362+00:00",
+  "reported_at": "2026-12-19T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_00PM.pdf",
+  "requested_at": "2026-12-20T00:09:22.169020+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -799,8 +799,34 @@
       "teams": [
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Maliq Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Tobias Harris",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Injury Management"
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         },
         {
