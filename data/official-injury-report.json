@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_04_45PM.pdf",
+  "reported_at": "2026-12-20T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -1124,14 +1124,102 @@
       "teams": [
         {
           "name_en": "Philadelphia 76ers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dominick Barlow",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "多米尼克·巴洛",
+              "reason_zh": "生病",
+              "important": true
+            },
+            {
+              "player_en": "Joel Embiid",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain/Bone Bruise",
+              "player_zh": "乔尔·恩比德",
+              "reason_zh": "左侧脚踝扭伤/骨挫伤",
+              "important": true
+            },
+            {
+              "player_en": "Ariel Hukporti",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+              "player_zh": "阿里尔·胡克波尔蒂",
+              "reason_zh": "右侧跟腱断裂 / 撕裂",
+              "important": false
+            },
+            {
+              "player_en": "Caleb Love",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "凯莱布·洛夫",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Rayan Rupert",
+              "status_en": "Doubtful",
+              "reason_en": "Personal Reasons",
+              "player_zh": "拉扬·鲁珀特",
+              "reason_zh": "个人原因"
+            }
+          ],
           "name_zh": "费城76人"
         },
         {
           "name_en": "Charlotte Hornets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Michael Ajayi",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "迈克尔·阿贾伊",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Kylan Boswell",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "凯兰·博斯韦尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "PJ Hall",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "PJ·霍尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Kon Knueppel",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain",
+              "player_zh": "康·克努佩尔",
+              "reason_zh": "左侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Liam McNeeley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "利亚姆·麦克尼利",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Hannes Steinbach",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "汉内斯·施泰因巴赫",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            }
+          ],
           "name_zh": "夏洛特黄蜂"
         }
       ]
@@ -1210,8 +1298,60 @@
       "teams": [
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tobe Awaka",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "托贝·阿瓦卡",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Nic Claxton",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Right Adductor / Groin Soreness / Tightness",
+              "player_zh": "尼克·克拉克斯顿",
+              "reason_zh": "伤病/疾病 - 右侧内收肌/腹股沟酸痛/紧绷"
+            },
+            {
+              "player_en": "Noa Essengue",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Pelvic Contusion",
+              "player_zh": "诺阿·埃森格",
+              "reason_zh": "伤病/疾病 - 左侧骨盆挫伤"
+            },
+            {
+              "player_en": "Drew Peterson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "德鲁·彼得森",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Jaylin Sellers",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "杰林·塞勒斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Jalen Smith",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "杰伦·史密斯",
+              "reason_zh": "左侧小腿拉伤"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture",
+              "player_zh": "凯莱布·威尔逊",
+              "reason_zh": "右侧掌骨骨折",
+              "important": true
+            }
+          ],
           "name_zh": "芝加哥公牛"
         },
         {
@@ -1338,5 +1478,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T22:04:39+00:00"
+  "website_updated_at": "2026-12-20T22:19:38+00:00"
 }
