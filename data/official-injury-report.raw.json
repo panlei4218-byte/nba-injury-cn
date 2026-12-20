@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T13:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_45PM.pdf",
-  "requested_at": "2026-12-20T18:59:59.323824+00:00",
+  "reported_at": "2026-12-20T14:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_00PM.pdf",
+  "requested_at": "2026-12-20T19:15:52.485348+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -19,12 +19,12 @@
             },
             {
               "player_en": "Anthony Davis",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Mid / Upper Back Spasm"
             },
             {
               "player_en": "Tre Johnson",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
             },
             {
@@ -127,7 +127,7 @@
             },
             {
               "player_en": "Jamison Battle",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Low Back Tightness"
             },
             {
@@ -147,12 +147,12 @@
             },
             {
               "player_en": "Jakob Poeltl",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Oblique Strain"
             },
             {
               "player_en": "Jamal Shead",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             }
           ],
