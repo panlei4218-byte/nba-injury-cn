@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_30PM.pdf",
-  "requested_at": "2026-12-20T17:44:28.811574+00:00",
+  "reported_at": "2026-12-20T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_45PM.pdf",
+  "requested_at": "2026-12-20T18:04:26.546932+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -289,12 +289,12 @@
             },
             {
               "player_en": "Davion Mitchell",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Bilateral Hamstring Soreness"
             },
             {
               "player_en": "Andrew Wiggins",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Personal Reasons"
             }
           ],
