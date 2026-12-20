@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_00PM.pdf",
+  "reported_at": "2026-12-19T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -279,17 +279,17 @@
             },
             {
               "player_en": "Josh Giddey",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "约什·吉迪",
-              "reason_zh": "左侧肩部炎症 / 酸痛"
+              "reason_zh": ""
             },
             {
               "player_en": "Tre Jones",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Illness",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "特雷·琼斯",
-              "reason_zh": "生病"
+              "reason_zh": ""
             },
             {
               "player_en": "Drew Peterson",
@@ -300,10 +300,10 @@
             },
             {
               "player_en": "Norman Powell",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Illness",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "诺曼·鲍威尔",
-              "reason_zh": "生病",
+              "reason_zh": "",
               "important": true
             },
             {
@@ -323,10 +323,10 @@
             },
             {
               "player_en": "Patrick Williams",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "帕特里克·威廉姆斯",
-              "reason_zh": "右侧腘绳肌拉伤"
+              "reason_zh": ""
             },
             {
               "player_en": "Caleb Wilson",
@@ -1461,6 +1461,6 @@
       ]
     }
   ],
-  "translations_pending": 0,
-  "website_updated_at": "2026-12-20T00:09:47+00:00"
+  "translations_pending": 1,
+  "website_updated_at": "2026-12-20T00:34:46+00:00"
 }
