@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T15:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_15PM.pdf",
-  "requested_at": "2026-12-20T20:24:08.773771+00:00",
+  "reported_at": "2026-12-20T15:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_30PM.pdf",
+  "requested_at": "2026-12-20T20:39:09.199829+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -233,7 +233,7 @@
             },
             {
               "player_en": "Olivier-Maxence Prosper",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Head Injury"
             },
             {
@@ -775,12 +775,12 @@
             },
             {
               "player_en": "Brandon Ingram",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Head Contusion"
             },
             {
               "player_en": "Isaiah Jackson",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Head Contusion"
             },
             {
@@ -790,7 +790,7 @@
             },
             {
               "player_en": "Yanic Konan Niederhauser",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Toe Injury Management"
             }
           ],
