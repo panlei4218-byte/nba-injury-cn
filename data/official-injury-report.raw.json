@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-19T19:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_30PM.pdf",
-  "requested_at": "2026-12-20T00:54:24.734716+00:00",
+  "reported_at": "2026-12-19T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_00PM.pdf",
+  "requested_at": "2026-12-20T01:09:24.992813+00:00",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -317,12 +317,12 @@
             },
             {
               "player_en": "Adou Thiero",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Orbital Contusion"
             },
             {
               "player_en": "Matisse Thybulle",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
             }
           ],
@@ -1052,8 +1052,34 @@
       "teams": [
         {
           "name_en": "Indiana Pacers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Johnny Furphy",
+              "status_en": "Questionable",
+              "reason_en": "Return to Competition Reconditioning"
+            },
+            {
+              "player_en": "Tyrese Haliburton",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain"
+            },
+            {
+              "player_en": "Quenton Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)"
+            },
+            {
+              "player_en": "Ben Sheppard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Meniscus Surgery"
+            },
+            {
+              "player_en": "Braden Smith",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Shoulder Strain"
+            }
+          ],
           "name_zh": "印第安纳步行者"
         },
         {
