@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_00PM.pdf",
+  "reported_at": "2026-12-19T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -1493,13 +1493,58 @@
         },
         {
           "name_en": "LA Clippers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Bradley Beal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management",
+              "player_zh": "布拉德利·比尔",
+              "reason_zh": "右侧膝盖伤势管理",
+              "important": false
+            },
+            {
+              "player_en": "Aaron Gordon",
+              "status_en": "Out",
+              "reason_en": "Return to Competition Reconditioning",
+              "player_zh": "阿隆·戈登",
+              "reason_zh": "复出前恢复训练"
+            },
+            {
+              "player_en": "Brandon Ingram",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Head Contusion",
+              "player_zh": "布兰登·英格拉姆",
+              "reason_zh": "伤病/疾病 - 头部挫伤"
+            },
+            {
+              "player_en": "Isaiah Jackson",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Head Contusion",
+              "player_zh": "以赛亚·杰克逊",
+              "reason_zh": "伤病/疾病 - 头部挫伤"
+            },
+            {
+              "player_en": "Jordan Miller",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Rotator Cuff Surgery",
+              "player_zh": "乔丹·米勒",
+              "reason_zh": "左侧肩袖手术"
+            },
+            {
+              "player_en": "Yanic Konan Niederhauser",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Toe Injury Management",
+              "player_zh": "亚尼克·科南·尼德豪泽",
+              "reason_zh": "右侧脚趾伤势管理",
+              "important": false
+            }
+          ],
           "name_zh": "洛杉矶快船"
         }
       ]
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-20T01:09:38+00:00"
+  "website_updated_at": "2026-12-20T01:36:26+00:00"
 }
