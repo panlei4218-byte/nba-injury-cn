@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T13:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_15PM.pdf",
-  "requested_at": "2026-12-20T18:29:30.700917+00:00",
+  "reported_at": "2026-12-20T13:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_30PM.pdf",
+  "requested_at": "2026-12-20T18:44:31.557467+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -561,7 +561,7 @@
             },
             {
               "player_en": "Jalen Duren",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness"
             },
             {
@@ -571,7 +571,7 @@
             },
             {
               "player_en": "Isaac Jones",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
