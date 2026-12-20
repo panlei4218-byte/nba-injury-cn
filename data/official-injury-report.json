@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T13:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_30PM.pdf",
+  "reported_at": "2026-12-20T14:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -21,14 +21,14 @@
             },
             {
               "player_en": "Anthony Davis",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Mid / Upper Back Spasm",
               "player_zh": "安东尼·戴维斯",
               "reason_zh": "伤病/疾病 - 中/上背部痉挛"
             },
             {
               "player_en": "Tre Johnson",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise",
               "player_zh": "特雷·约翰逊",
               "reason_zh": "右侧膝盖挫伤 / 骨挫伤"
@@ -167,7 +167,7 @@
             },
             {
               "player_en": "Jamison Battle",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Low Back Tightness",
               "player_zh": "贾米森·巴特尔",
               "reason_zh": "下背部紧绷"
@@ -198,14 +198,14 @@
             },
             {
               "player_en": "Jakob Poeltl",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Oblique Strain",
               "player_zh": "雅各布·珀尔特尔",
               "reason_zh": "伤病/疾病 - 右侧腹斜肌拉伤"
             },
             {
               "player_en": "Jamal Shead",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "贾马尔·谢德",
               "reason_zh": "生病"
@@ -885,7 +885,7 @@
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Abdominal Injury Management",
               "player_zh": "德雷蒙德·格林",
               "reason_zh": "伤病/疾病 - 左侧腹部伤势管理",
@@ -917,7 +917,7 @@
             },
             {
               "player_en": "Gui Santos",
-              "status_en": "Questionable",
+              "status_en": "Probable",
               "reason_en": "Injury/Illness - Right Pelvic Contusion",
               "player_zh": "吉·桑托斯",
               "reason_zh": "伤病/疾病 - 右侧骨盆挫伤"
@@ -1275,5 +1275,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T18:50:29+00:00"
+  "website_updated_at": "2026-12-20T19:16:27+00:00"
 }
