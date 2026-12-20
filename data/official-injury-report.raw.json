@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_30PM.pdf",
-  "requested_at": "2026-12-20T22:49:25.593597+00:00",
+  "reported_at": "2026-12-20T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_45PM.pdf",
+  "requested_at": "2026-12-20T23:04:26.223767+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -431,7 +431,7 @@
           "players": [
             {
               "player_en": "Rafael Castro",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
@@ -807,6 +807,11 @@
           "name_en": "New York Knicks",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Jalen Brunson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Wrist Soreness"
+            },
             {
               "player_en": "Jordan Clarkson",
               "status_en": "Out",
