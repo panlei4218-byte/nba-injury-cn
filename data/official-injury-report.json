@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-19T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_45PM.pdf",
+  "reported_at": "2026-12-19T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-19",
@@ -1095,8 +1095,47 @@
       "teams": [
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Maliq Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "马利克·布朗",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "达龙·福克斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Tobias Harris",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Injury Management",
+              "player_zh": "托拜厄斯·哈里斯",
+              "reason_zh": "左侧小腿伤势管理"
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "凯尔登·约翰逊",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "杰登·昆坦斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         },
         {
@@ -1423,5 +1462,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-19T23:57:55+00:00"
+  "website_updated_at": "2026-12-20T00:09:47+00:00"
 }
