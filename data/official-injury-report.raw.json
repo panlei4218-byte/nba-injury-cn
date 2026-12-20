@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_00PM.pdf",
-  "requested_at": "2026-12-20T22:19:24.188240+00:00",
+  "reported_at": "2026-12-20T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_15PM.pdf",
+  "requested_at": "2026-12-20T22:38:19.522577+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -304,8 +304,8 @@
             },
             {
               "player_en": "Andrew Wiggins",
-              "status_en": "Available",
-              "reason_en": "Personal Reasons"
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Bilateral Back Spasms"
             }
           ],
           "name_zh": "迈阿密热火"
@@ -1005,8 +1005,34 @@
       "teams": [
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture"
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Injury Management"
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery"
+            },
+            {
+              "player_en": "John Tonje",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Chris Youngblood",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "波特兰开拓者"
         },
         {
