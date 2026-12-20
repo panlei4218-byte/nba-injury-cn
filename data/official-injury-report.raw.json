@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_45PM.pdf",
-  "requested_at": "2026-12-20T18:04:26.546932+00:00",
+  "reported_at": "2026-12-20T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_00PM.pdf",
+  "requested_at": "2026-12-20T18:14:30.090563+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -417,8 +417,44 @@
         },
         {
           "name_en": "Atlanta Hawks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Rafael Castro",
+              "status_en": "Doubtful",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Mouhamed Gueye",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Foot Fracture"
+            },
+            {
+              "player_en": "Jalen Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "CJ McCollum",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Asa Newell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Great Toe Surgery"
+            },
+            {
+              "player_en": "Henri Veesaar",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
+            },
+            {
+              "player_en": "Aaron Wiggins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy"
+            }
+          ],
           "name_zh": "亚特兰大老鹰"
         }
       ]
@@ -643,7 +679,7 @@
           "players": [
             {
               "player_en": "Nate Ament",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Lumbar Spine Spasm"
             },
             {
@@ -658,7 +694,7 @@
             },
             {
               "player_en": "Caris LeVert",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Patellar Tendinopathy"
             },
             {
