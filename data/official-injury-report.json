@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_00PM.pdf",
+  "reported_at": "2026-12-20T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -413,10 +413,10 @@
             },
             {
               "player_en": "Andrew Wiggins",
-              "status_en": "Available",
-              "reason_en": "Personal Reasons",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Bilateral Back Spasms",
               "player_zh": "安德鲁·威金斯",
-              "reason_zh": "个人原因"
+              "reason_zh": "伤病/疾病 - 双侧背部痉挛"
             }
           ],
           "name_zh": "迈阿密热火"
@@ -1369,8 +1369,47 @@
       "teams": [
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture",
+              "player_zh": "维特·克雷伊奇",
+              "reason_zh": "左侧脚踝骨折",
+              "important": false
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Injury Management",
+              "player_zh": "达米安·利拉德",
+              "reason_zh": "右侧小腿伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery",
+              "player_zh": "谢登·夏普",
+              "reason_zh": "右侧半月板手术",
+              "important": false
+            },
+            {
+              "player_en": "John Tonje",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "约翰·通杰",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Chris Youngblood",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "克里斯·扬布拉德",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "波特兰开拓者"
         },
         {
@@ -1478,5 +1517,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T22:19:38+00:00"
+  "website_updated_at": "2026-12-20T22:39:16+00:00"
 }
