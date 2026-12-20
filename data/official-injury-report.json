@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_30PM.pdf",
+  "reported_at": "2026-12-20T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -584,7 +584,7 @@
           "players": [
             {
               "player_en": "Rafael Castro",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "拉斐尔·卡斯特罗",
               "reason_zh": "双向合同（发展联盟）",
@@ -1108,6 +1108,14 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Jalen Brunson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Wrist Soreness",
+              "player_zh": "杰伦·布伦森",
+              "reason_zh": "左侧手腕酸痛",
+              "important": true
+            },
+            {
               "player_en": "Jordan Clarkson",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Plantar Fasciitis",
@@ -1549,5 +1557,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T22:49:41+00:00"
+  "website_updated_at": "2026-12-20T23:04:52+00:00"
 }
