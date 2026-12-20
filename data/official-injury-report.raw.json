@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_15PM.pdf",
-  "requested_at": "2026-12-20T22:38:19.522577+00:00",
+  "reported_at": "2026-12-20T17:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_30PM.pdf",
+  "requested_at": "2026-12-20T22:49:25.593597+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -419,7 +419,7 @@
             },
             {
               "player_en": "Jaylin Williams",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Spasms"
             }
           ],
@@ -532,7 +532,7 @@
             },
             {
               "player_en": "Bryce McGowens",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Flu-Like Symptoms"
             },
             {
@@ -547,7 +547,7 @@
             },
             {
               "player_en": "Trendon Watford",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Sprain"
             }
           ],
@@ -805,8 +805,29 @@
       "teams": [
         {
           "name_en": "New York Knicks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jordan Clarkson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Plantar Fasciitis"
+            },
+            {
+              "player_en": "Mohamed Diawara",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Miles McBride",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Athletic Pubalgia"
+            },
+            {
+              "player_en": "Landry Shamet",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Strain"
+            }
+          ],
           "name_zh": "纽约尼克斯"
         },
         {
