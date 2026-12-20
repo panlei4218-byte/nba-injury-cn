@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_04_00PM.pdf",
+  "reported_at": "2026-12-20T16:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_04_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -1149,8 +1149,56 @@
         },
         {
           "name_en": "Orlando Magic",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Paolo Banchero",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right High Ankle Sprain",
+              "player_zh": "保罗·班凯罗",
+              "reason_zh": "右侧高位踝关节扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Goga Bitadze",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ruptured pectoral tendon",
+              "player_zh": "戈加·比塔泽",
+              "reason_zh": "伤病/疾病 - 左侧胸肌腱断裂",
+              "important": false
+            },
+            {
+              "player_en": "Jonathan Isaac",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management",
+              "player_zh": "乔纳森·艾萨克",
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": false
+            },
+            {
+              "player_en": "Izaiyah Nelson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle injury recovery",
+              "player_zh": "伊赛亚·纳尔逊",
+              "reason_zh": "左侧脚踝伤势恢复"
+            },
+            {
+              "player_en": "Noah Penda",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Partially torn hamstring",
+              "player_zh": "诺亚·彭达",
+              "reason_zh": "右侧腘绳肌部分撕裂",
+              "important": false
+            },
+            {
+              "player_en": "Franz Wagner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "弗朗茨·瓦格纳",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            }
+          ],
           "name_zh": "奥兰多魔术"
         }
       ]
@@ -1290,5 +1338,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T21:11:04+00:00"
+  "website_updated_at": "2026-12-20T21:24:26+00:00"
 }
