@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_00PM.pdf",
+  "reported_at": "2026-12-20T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -857,7 +857,7 @@
             },
             {
               "player_en": "Neemias Queta",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise",
               "player_zh": "内米亚斯·奎塔",
               "reason_zh": "右侧膝盖挫伤 / 骨挫伤",
@@ -865,7 +865,7 @@
             },
             {
               "player_en": "Amari Williams",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "阿马里·威廉姆斯",
               "reason_zh": "双向合同（发展联盟）"
@@ -949,6 +949,13 @@
               "status_en": "Out",
               "reason_en": "Injury/Illness - Lumbar Spine Spasm",
               "player_zh": "内特·阿门特",
+              "reason_zh": "伤病/疾病 - 腰椎痉挛"
+            },
+            {
+              "player_en": "Tyler Herro",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm",
+              "player_zh": "泰勒·希罗",
               "reason_zh": "伤病/疾病 - 腰椎痉挛"
             },
             {
@@ -1604,5 +1611,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-20T23:19:39+00:00"
+  "website_updated_at": "2026-12-20T23:34:41+00:00"
 }
