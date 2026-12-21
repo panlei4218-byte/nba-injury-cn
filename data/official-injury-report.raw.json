@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-21T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
-  "requested_at": "2026-12-21T22:45:35.708387+00:00",
+  "reported_at": "2026-12-21T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_45PM.pdf",
+  "requested_at": "2026-12-21T23:00:36.262702+00:00",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -242,13 +242,13 @@
             },
             {
               "player_en": "Nic Claxton",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Right Adductor / Groin Soreness / Tightness"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Noa Essengue",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Pelvic Contusion"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Drew Peterson",
