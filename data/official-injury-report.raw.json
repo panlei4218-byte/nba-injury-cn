@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-21T15:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_45PM.pdf",
-  "requested_at": "2026-12-21T21:00:32.113649+00:00",
+  "reported_at": "2026-12-21T16:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_00PM.pdf",
+  "requested_at": "2026-12-21T21:22:32.912800+00:00",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -638,8 +638,39 @@
       "teams": [
         {
           "name_en": "Indiana Pacers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Johnny Furphy",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Tyrese Haliburton",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain"
+            },
+            {
+              "player_en": "Quenton Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)"
+            },
+            {
+              "player_en": "T.J. McConnell",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management"
+            },
+            {
+              "player_en": "Ben Sheppard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Meniscus Surgery"
+            },
+            {
+              "player_en": "Braden Smith",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness"
+            }
+          ],
           "name_zh": "印第安纳步行者"
         },
         {
@@ -653,7 +684,7 @@
             },
             {
               "player_en": "Adou Thiero",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Orbital Contusion"
             },
             {
