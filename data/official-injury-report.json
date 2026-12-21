@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf",
+  "reported_at": "2026-12-21T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -90,7 +90,7 @@
             },
             {
               "player_en": "Peyton Watson",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Soreness",
               "player_zh": "佩顿·沃特森",
               "reason_zh": "下背部酸痛"
@@ -1271,5 +1271,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-21T23:15:51+00:00"
+  "website_updated_at": "2026-12-21T23:44:44+00:00"
 }
