@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_00PM.pdf",
+  "reported_at": "2026-12-20T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -893,7 +893,7 @@
             },
             {
               "player_en": "Stephen Curry",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Elbow Injury Management",
               "player_zh": "斯蒂芬·库里",
               "reason_zh": "右侧手肘伤势管理"
@@ -908,7 +908,7 @@
             },
             {
               "player_en": "De'Anthony Melton",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Injury Management",
               "player_zh": "德安东尼·梅尔顿",
               "reason_zh": "左侧膝盖伤势管理",
@@ -932,7 +932,7 @@
             },
             {
               "player_en": "Gui Santos",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Pelvic Contusion",
               "player_zh": "吉·桑托斯",
               "reason_zh": "伤病/疾病 - 右侧骨盆挫伤"
@@ -1611,5 +1611,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-21T00:19:45+00:00"
+  "website_updated_at": "2026-12-21T00:34:45+00:00"
 }
