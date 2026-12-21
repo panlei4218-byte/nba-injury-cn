@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-21T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_30PM.pdf",
-  "requested_at": "2026-12-21T17:56:59.923178+00:00",
+  "reported_at": "2026-12-21T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_45PM.pdf",
+  "requested_at": "2026-12-21T18:06:51.349816+00:00",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -105,7 +105,7 @@
             },
             {
               "player_en": "Rayan Rupert",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Personal Reasons"
             }
           ],
@@ -157,8 +157,34 @@
       "teams": [
         {
           "name_en": "Sacramento Kings",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Karaban",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Jonathan Mogbo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Keegan Murray",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Injury Management"
+            },
+            {
+              "player_en": "Sean Pedulla",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Ben Simmons",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
+            }
+          ],
           "name_zh": "萨克拉门托国王"
         },
         {
