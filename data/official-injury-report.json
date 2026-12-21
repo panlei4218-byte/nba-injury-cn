@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T15:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_15PM.pdf",
+  "reported_at": "2026-12-21T15:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -959,8 +959,38 @@
         },
         {
           "name_en": "LA Clippers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Bradley Beal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management",
+              "player_zh": "布拉德利·比尔",
+              "reason_zh": "右侧膝盖伤势管理",
+              "important": false
+            },
+            {
+              "player_en": "Darius Garland",
+              "status_en": "Out",
+              "reason_en": "Rest",
+              "player_zh": "达里厄斯·加兰",
+              "reason_zh": "轮休"
+            },
+            {
+              "player_en": "Isaiah Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "以赛亚·杰克逊",
+              "reason_zh": "生病"
+            },
+            {
+              "player_en": "Jordan Miller",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Rotator Cuff Surgery",
+              "player_zh": "乔丹·米勒",
+              "reason_zh": "左侧肩袖手术"
+            }
+          ],
           "name_zh": "洛杉矶快船"
         }
       ]
@@ -1024,5 +1054,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-21T20:42:31+00:00"
+  "website_updated_at": "2026-12-21T21:00:48+00:00"
 }
