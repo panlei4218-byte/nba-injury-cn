@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_08_00PM.pdf",
-  "requested_at": "2026-12-21T01:19:32.371314+00:00",
+  "reported_at": "2026-12-20T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_08_15PM.pdf",
+  "requested_at": "2026-12-21T01:34:33.409190+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -1039,6 +1039,11 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Jrue Holiday",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness"
+            },
+            {
               "player_en": "Vit Krejci",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Fracture"
@@ -1175,8 +1180,24 @@
         },
         {
           "name_en": "Los Angeles Lakers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Quentin Grimes",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Finger Splint"
+            },
+            {
+              "player_en": "Adou Thiero",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Orbital Contusion"
+            },
+            {
+              "player_en": "Matisse Thybulle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+            }
+          ],
           "name_zh": "洛杉矶湖人"
         }
       ]
