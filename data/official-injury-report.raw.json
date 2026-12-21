@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-21T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_45PM.pdf",
-  "requested_at": "2026-12-21T23:00:36.262702+00:00",
+  "reported_at": "2026-12-21T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf",
+  "requested_at": "2026-12-21T23:15:36.710739+00:00",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -85,7 +85,7 @@
           "players": [
             {
               "player_en": "Dominick Barlow",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -836,14 +836,76 @@
       "teams": [
         {
           "name_en": "Detroit Pistons",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cade Cunningham",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Tendinopathy"
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Injury Management"
+            },
+            {
+              "player_en": "Isaac Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Ugonna Onyenso",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Taurean Prince",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy"
+            }
+          ],
           "name_zh": "底特律活塞"
         },
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Caruso",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee/ Injury Recovery"
+            },
+            {
+              "player_en": "Ajay Mitchell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Torn ACL/ MCL"
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery"
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery"
+            },
+            {
+              "player_en": "Jaylin Williams",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Spasms"
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         }
       ]
