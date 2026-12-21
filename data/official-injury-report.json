@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T12:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_15PM.pdf",
+  "reported_at": "2026-12-21T12:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -55,8 +55,47 @@
         },
         {
           "name_en": "Cleveland Cavaliers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Zack Austin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "扎克·奥斯汀",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Khalifa Diop",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "哈利法·迪奥普",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Nae'Qwan Tomlin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Low Back Stress Reaction",
+              "player_zh": "纳奎万·汤姆林",
+              "reason_zh": "下背部应力反应",
+              "important": false
+            },
+            {
+              "player_en": "Ernest Udeh Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小欧内斯特·乌德",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Peyton Watson",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Soreness",
+              "player_zh": "佩顿·沃特森",
+              "reason_zh": "下背部酸痛"
+            }
+          ],
           "name_zh": "克利夫兰骑士"
         }
       ]
@@ -103,7 +142,7 @@
             },
             {
               "player_en": "Rayan Rupert",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Personal Reasons",
               "player_zh": "拉扬·鲁珀特",
               "reason_zh": "个人原因"
@@ -175,8 +214,47 @@
       "teams": [
         {
           "name_en": "Sacramento Kings",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Karaban",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "亚历克斯·卡拉班",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Jonathan Mogbo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乔纳森·莫格博",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Keegan Murray",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Injury Management",
+              "player_zh": "基根·穆雷",
+              "reason_zh": "左侧脚踝伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Sean Pedulla",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "肖恩·佩杜拉",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Ben Simmons",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+              "player_zh": "本·西蒙斯",
+              "reason_zh": "右侧跟腱修复 / 手术"
+            }
+          ],
           "name_zh": "萨克拉门托国王"
         },
         {
@@ -628,5 +706,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-21T17:45:45+00:00"
+  "website_updated_at": "2026-12-21T18:07:05+00:00"
 }
