@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-21T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_45PM.pdf",
-  "requested_at": "2026-12-21T18:06:51.349816+00:00",
+  "reported_at": "2026-12-21T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_00PM.pdf",
+  "requested_at": "2026-12-21T18:21:17.741298+00:00",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -275,8 +275,29 @@
         },
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tre Donaldson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Vladislav Goldin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Keshad Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Andrew Wiggins",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Spasms"
+            }
+          ],
           "name_zh": "迈阿密热火"
         }
       ]
@@ -363,8 +384,39 @@
         },
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Maliq Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "player_en": "Devin Vassell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hip Tightness"
+            },
+            {
+              "player_en": "Victor Wembanyama",
+              "status_en": "Out",
+              "reason_en": "Rest"
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         }
       ]
