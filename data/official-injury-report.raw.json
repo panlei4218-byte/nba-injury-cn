@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-20T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_45PM.pdf",
-  "requested_at": "2026-12-21T00:04:28.995539+00:00",
+  "reported_at": "2026-12-20T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_00PM.pdf",
+  "requested_at": "2026-12-21T00:19:29.690629+00:00",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -576,7 +576,7 @@
             },
             {
               "player_en": "Javonte Green",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Adductor Strain"
             },
             {
@@ -596,7 +596,7 @@
             },
             {
               "player_en": "Paul Reed",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Ankle Sprain"
             }
           ],
@@ -694,7 +694,7 @@
             },
             {
               "player_en": "Tyler Herro",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Lumbar Spine Spasm"
             },
             {
