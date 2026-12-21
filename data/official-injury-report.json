@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_15PM.pdf",
+  "reported_at": "2026-12-21T17:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -403,7 +403,7 @@
             },
             {
               "player_en": "Andrew Wiggins",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Low Back Spasms",
               "player_zh": "安德鲁·威金斯",
               "reason_zh": "下背部痉挛"
@@ -424,7 +424,7 @@
           "players": [
             {
               "player_en": "Jrue Holiday",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness",
               "player_zh": "朱·霍勒迪",
               "reason_zh": "左侧肩部炎症 / 酸痛",
@@ -1178,5 +1178,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-21T22:36:50+00:00"
+  "website_updated_at": "2026-12-21T22:45:50+00:00"
 }
