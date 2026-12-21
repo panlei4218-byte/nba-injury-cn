@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_45PM.pdf",
+  "reported_at": "2026-12-21T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -111,7 +111,7 @@
           "players": [
             {
               "player_en": "Dominick Barlow",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "多米尼克·巴洛",
               "reason_zh": "生病",
@@ -1145,14 +1145,107 @@
       "teams": [
         {
           "name_en": "Detroit Pistons",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cade Cunningham",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Tendinopathy",
+              "player_zh": "凯德·坎宁安",
+              "reason_zh": "右侧膝盖肌腱病",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Injury Management",
+              "player_zh": "杰伦·杜伦",
+              "reason_zh": "右侧腘绳肌伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Isaac Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "艾萨克·琼斯",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Ugonna Onyenso",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乌戈纳·奥涅恩索",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Taurean Prince",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy",
+              "player_zh": "托里恩·普林斯",
+              "reason_zh": "右侧膝盖关节镜手术",
+              "important": false
+            }
+          ],
           "name_zh": "底特律活塞"
         },
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Alex Caruso",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "亚历克斯·卡鲁索",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee/ Injury Recovery",
+              "player_zh": "切特·霍姆格伦",
+              "reason_zh": "右侧膝盖/ 伤势恢复",
+              "important": true
+            },
+            {
+              "player_en": "Ajay Mitchell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Torn ACL/ MCL",
+              "player_zh": "阿杰·米切尔",
+              "reason_zh": "伤病/疾病 - 左膝前交叉韧带/内侧副韧带撕裂"
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "托马斯·索伯",
+              "reason_zh": "右侧膝盖手术"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "卡森·华莱士",
+              "reason_zh": "左侧肩部手术",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery",
+              "player_zh": "杰伦·威廉姆斯",
+              "reason_zh": "左侧脚踝手术",
+              "important": true
+            },
+            {
+              "player_en": "Jaylin Williams",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Spasms",
+              "player_zh": "杰林·威廉姆斯",
+              "reason_zh": "下背部痉挛"
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         }
       ]
@@ -1178,5 +1271,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-21T23:01:13+00:00"
+  "website_updated_at": "2026-12-21T23:15:51+00:00"
 }
