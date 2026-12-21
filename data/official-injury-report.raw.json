@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-21T14:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_00PM.pdf",
-  "requested_at": "2026-12-21T19:21:20.465194+00:00",
+  "reported_at": "2026-12-21T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
+  "requested_at": "2026-12-21T19:36:20.904877+00:00",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -395,8 +395,44 @@
       "teams": [
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cameron Boozer",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Medial Ankle Sprain"
+            },
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture"
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Quinten Post",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "player_en": "Isaiah Stewart",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Soreness"
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         },
         {
@@ -455,8 +491,34 @@
       "teams": [
         {
           "name_en": "Milwaukee Bucks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tyler Herro",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm"
+            },
+            {
+              "player_en": "Jaime Jaquez Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Synovitis"
+            },
+            {
+              "player_en": "Kyle Kuzma",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Adductor Injury Management"
+            },
+            {
+              "player_en": "Caris LeVert",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendinopathy"
+            },
+            {
+              "player_en": "Myles Turner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right MCL Sprain"
+            }
+          ],
           "name_zh": "密尔沃基雄鹿"
         },
         {
@@ -505,8 +567,29 @@
       "teams": [
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dillon Brooks",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Tendon Strain"
+            },
+            {
+              "player_en": "Collin Gillespie",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Boney Edema"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery"
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         },
         {
