@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-21T13:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_00PM.pdf",
-  "requested_at": "2026-12-21T18:21:17.741298+00:00",
+  "reported_at": "2026-12-21T13:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_15PM.pdf",
+  "requested_at": "2026-12-21T18:36:18.586278+00:00",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -346,8 +346,44 @@
         },
         {
           "name_en": "Brooklyn Nets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Mikel Brown Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Back, Injury Management"
+            },
+            {
+              "player_en": "Egor Demin",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Right Hip Contusion"
+            },
+            {
+              "player_en": "Trey Murphy III",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Bilateral Patellar Tendinopathy"
+            },
+            {
+              "player_en": "Drake Powell",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Ben Saraf",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Day'Ron Sharpe",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Hip Impingement"
+            },
+            {
+              "player_en": "Nolan Traore",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            }
+          ],
           "name_zh": "布鲁克林篮网"
         }
       ]
@@ -365,8 +401,49 @@
         },
         {
           "name_en": "New Orleans Pelicans",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Malik Dia",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "AJ Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bennedict Mathurin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Plantar Fasciitis"
+            },
+            {
+              "player_en": "Karlo Matkovic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis"
+            },
+            {
+              "player_en": "Jaron Pierre Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Michael Porter Jr.",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Julian Reese",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Trendon Watford",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            }
+          ],
           "name_zh": "新奥尔良鹈鹕"
         }
       ]
