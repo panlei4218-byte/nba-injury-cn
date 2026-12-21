@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-20T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_45PM.pdf",
+  "reported_at": "2026-12-20T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_08_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-20",
@@ -1597,8 +1597,40 @@
       "teams": [
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Trevon Brazile",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Thumb Sprain",
+              "player_zh": "特雷冯·布拉齐尔",
+              "reason_zh": "右侧拇指扭伤"
+            },
+            {
+              "player_en": "DaRon Holmes II",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "达龙·霍姆斯二世",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Bryce Hopkins",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "布莱斯·霍普金斯",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·惠特莫尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            }
+          ],
           "name_zh": "丹佛掘金"
         },
         {
@@ -1611,5 +1643,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-21T01:04:47+00:00"
+  "website_updated_at": "2026-12-21T01:19:47+00:00"
 }
