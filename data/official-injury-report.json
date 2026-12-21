@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+  "reported_at": "2026-12-21T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -331,17 +331,17 @@
             },
             {
               "player_en": "Nic Claxton",
-              "status_en": "Probable",
-              "reason_en": "Injury/Illness - Right Adductor / Groin Soreness / Tightness",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "尼克·克拉克斯顿",
-              "reason_zh": "伤病/疾病 - 右侧内收肌/腹股沟酸痛/紧绷"
+              "reason_zh": ""
             },
             {
               "player_en": "Noa Essengue",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Pelvic Contusion",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "诺阿·埃森格",
-              "reason_zh": "伤病/疾病 - 左侧骨盆挫伤"
+              "reason_zh": ""
             },
             {
               "player_en": "Drew Peterson",
@@ -1177,6 +1177,6 @@
       ]
     }
   ],
-  "translations_pending": 0,
-  "website_updated_at": "2026-12-21T22:45:50+00:00"
+  "translations_pending": 1,
+  "website_updated_at": "2026-12-21T23:01:13+00:00"
 }
