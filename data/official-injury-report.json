@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T14:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_00PM.pdf",
+  "reported_at": "2026-12-21T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -541,8 +541,63 @@
       "teams": [
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cameron Boozer",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Medial Ankle Sprain",
+              "player_zh": "卡梅伦·布泽尔",
+              "reason_zh": "伤病/疾病 - 右脚踝内侧扭伤",
+              "important": true
+            },
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture",
+              "player_zh": "GG·杰克逊",
+              "reason_zh": "伤病/疾病 - 左侧第五跖骨骨折",
+              "important": false
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "泰·杰罗姆",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "卡里姆·洛佩斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Quinten Post",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "昆滕·波斯特",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "里奇·桑德斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            },
+            {
+              "player_en": "Isaiah Stewart",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Soreness",
+              "player_zh": "以赛亚·斯图尔特",
+              "reason_zh": "右侧膝盖酸痛"
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         },
         {
@@ -622,8 +677,47 @@
       "teams": [
         {
           "name_en": "Milwaukee Bucks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tyler Herro",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm",
+              "player_zh": "泰勒·希罗",
+              "reason_zh": "伤病/疾病 - 腰椎痉挛"
+            },
+            {
+              "player_en": "Jaime Jaquez Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Synovitis",
+              "player_zh": "小海梅·哈克斯",
+              "reason_zh": "伤病/疾病 - 左踝滑膜炎",
+              "important": true
+            },
+            {
+              "player_en": "Kyle Kuzma",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Adductor Injury Management",
+              "player_zh": "凯尔·库兹马",
+              "reason_zh": "右侧内收肌伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Caris LeVert",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendinopathy",
+              "player_zh": "卡里斯·勒韦尔",
+              "reason_zh": "伤病/疾病 - 左髌腱病"
+            },
+            {
+              "player_en": "Myles Turner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right MCL Sprain",
+              "player_zh": "迈尔斯·特纳",
+              "reason_zh": "右侧内侧副韧带扭伤",
+              "important": true
+            }
+          ],
           "name_zh": "密尔沃基雄鹿"
         },
         {
@@ -688,8 +782,39 @@
       "teams": [
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dillon Brooks",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Tendon Strain",
+              "player_zh": "狄龙·布鲁克斯",
+              "reason_zh": "伤病/疾病 - 左膝肌腱拉伤"
+            },
+            {
+              "player_en": "Collin Gillespie",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "科林·吉莱斯皮",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Boney Edema",
+              "player_zh": "科阿·皮特",
+              "reason_zh": "伤病/疾病 - 左脚踝骨水肿"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "马克·威廉姆斯",
+              "reason_zh": "左侧肩部手术",
+              "important": false
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         },
         {
@@ -899,5 +1024,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-21T19:21:34+00:00"
+  "website_updated_at": "2026-12-21T19:36:35+00:00"
 }
