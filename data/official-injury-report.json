@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T12:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_45PM.pdf",
+  "reported_at": "2026-12-21T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -378,8 +378,37 @@
         },
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tre Donaldson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "特雷·唐纳森",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Vladislav Goldin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "弗拉迪斯拉夫·戈尔丁",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Keshad Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "凯沙德·约翰逊",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Andrew Wiggins",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Spasms",
+              "player_zh": "安德鲁·威金斯",
+              "reason_zh": "下背部痉挛"
+            }
+          ],
           "name_zh": "迈阿密热火"
         }
       ]
@@ -482,8 +511,55 @@
         },
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Maliq Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "马利克·布朗",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "达龙·福克斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "凯尔登·约翰逊",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "杰登·昆坦斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            },
+            {
+              "player_en": "Devin Vassell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hip Tightness",
+              "player_zh": "德文·瓦塞尔",
+              "reason_zh": "右侧髋部紧绷"
+            },
+            {
+              "player_en": "Victor Wembanyama",
+              "status_en": "Out",
+              "reason_en": "Rest",
+              "player_zh": "维克托·文班亚马",
+              "reason_zh": "轮休",
+              "important": true
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         }
       ]
@@ -706,5 +782,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-21T18:07:05+00:00"
+  "website_updated_at": "2026-12-21T18:21:35+00:00"
 }
