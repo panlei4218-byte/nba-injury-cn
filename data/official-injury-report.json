@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T16:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_30PM.pdf",
+  "reported_at": "2026-12-21T16:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -135,7 +135,7 @@
             },
             {
               "player_en": "Caleb Love",
-              "status_en": "Out",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "凯莱布·洛夫",
               "reason_zh": "双向合同（发展联盟）"
@@ -515,7 +515,7 @@
             },
             {
               "player_en": "Day'Ron Sharpe",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hip Impingement",
               "player_zh": "戴龙·夏普",
               "reason_zh": "右侧髋部撞击",
@@ -1139,5 +1139,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-21T21:46:03+00:00"
+  "website_updated_at": "2026-12-21T22:01:47+00:00"
 }
