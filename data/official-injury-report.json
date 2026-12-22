@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_07_45PM.pdf",
+  "reported_at": "2026-12-21T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -1347,13 +1347,75 @@
         },
         {
           "name_en": "Golden State Warriors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jimmy Butler III",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
+              "player_zh": "吉米·巴特勒",
+              "reason_zh": "右侧前交叉韧带修复手术"
+            },
+            {
+              "player_en": "Stephen Curry",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Elbow Injury Management",
+              "player_zh": "斯蒂芬·库里",
+              "reason_zh": "右侧手肘伤势管理"
+            },
+            {
+              "player_en": "Draymond Green",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Abdominal Injury Management",
+              "player_zh": "德雷蒙德·格林",
+              "reason_zh": "伤病/疾病 - 左侧腹部伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Al Horford",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Bilateral Low Back Injury Management",
+              "player_zh": "艾尔·霍福德",
+              "reason_zh": "双侧下背部伤势管理"
+            },
+            {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Injury Management",
+              "player_zh": "德安东尼·梅尔顿",
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Moses Moody",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery",
+              "player_zh": "摩西·穆迪",
+              "reason_zh": "左侧髌腱修复 / 手术",
+              "important": true
+            },
+            {
+              "player_en": "Gary Payton II",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "加里·佩顿二世",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": false
+            },
+            {
+              "player_en": "Kristaps Porzingis",
+              "status_en": "Out",
+              "reason_en": "Not With Team",
+              "player_zh": "克里斯塔普斯·波尔津吉斯",
+              "reason_zh": "未随队",
+              "important": false
+            }
+          ],
           "name_zh": "金州勇士"
         }
       ]
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-22T01:13:46+00:00"
+  "website_updated_at": "2026-12-22T01:31:22+00:00"
 }
