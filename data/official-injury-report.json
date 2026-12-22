@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf",
+  "reported_at": "2026-12-22T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -208,7 +208,7 @@
             },
             {
               "player_en": "Jaylin Williams",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Spasms",
               "player_zh": "杰林·威廉姆斯",
               "reason_zh": "下背部痉挛"
@@ -1189,8 +1189,62 @@
         },
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cedric Coward",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Neck Soreness",
+              "player_zh": "塞德里克·考沃德",
+              "reason_zh": "伤病/疾病 - 颈部酸痛"
+            },
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture",
+              "player_zh": "GG·杰克逊",
+              "reason_zh": "伤病/疾病 - 左侧第五跖骨骨折",
+              "important": false
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "泰·杰罗姆",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "卡里姆·洛佩斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Quinten Post",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "昆滕·波斯特",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "里奇·桑德斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            },
+            {
+              "player_en": "Jaylen Wells",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Neck Soreness",
+              "player_zh": "杰伦·威尔斯",
+              "reason_zh": "伤病/疾病 - 颈部酸痛"
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         }
       ]
@@ -1273,5 +1327,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-22T23:16:16+00:00"
+  "website_updated_at": "2026-12-22T23:31:15+00:00"
 }
