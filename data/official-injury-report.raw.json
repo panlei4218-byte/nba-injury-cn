@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-22T15:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_45PM.pdf",
-  "requested_at": "2026-12-22T21:00:53.813773+00:00",
+  "reported_at": "2026-12-22T16:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_04_00PM.pdf",
+  "requested_at": "2026-12-22T21:15:54.368771+00:00",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -442,8 +442,34 @@
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Devin Carter",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Christopher Cenac Jr.",
+              "status_en": "Questionable",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Dillon Mitchell",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Neemias Queta",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
+            },
+            {
+              "player_en": "Amari Williams",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
