@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-21T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_30PM.pdf",
-  "requested_at": "2026-12-21T23:54:47.171776+00:00",
+  "reported_at": "2026-12-21T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_45PM.pdf",
+  "requested_at": "2026-12-22T00:09:47.585510+00:00",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -576,13 +576,18 @@
             },
             {
               "player_en": "Collin Gillespie",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Sprain"
             },
             {
               "player_en": "Koa Peat",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Boney Edema"
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Mark Williams",
