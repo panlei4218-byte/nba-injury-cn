@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_30PM.pdf",
+  "reported_at": "2026-12-21T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -793,7 +793,7 @@
             },
             {
               "player_en": "Collin Gillespie",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Sprain",
               "player_zh": "科林·吉莱斯皮",
               "reason_zh": "右侧脚踝扭伤",
@@ -805,6 +805,14 @@
               "reason_en": "Injury/Illness - Left Ankle Boney Edema",
               "player_zh": "科阿·皮特",
               "reason_zh": "伤病/疾病 - 左脚踝骨水肿"
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "德鲁·蒂米",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Mark Williams",
@@ -1271,5 +1279,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-21T23:55:01+00:00"
+  "website_updated_at": "2026-12-22T00:10:13+00:00"
 }
