@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-22T14:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_02_30PM.pdf",
-  "requested_at": "2026-12-22T19:38:38.265105+00:00",
+  "reported_at": "2026-12-22T14:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_02_45PM.pdf",
+  "requested_at": "2026-12-22T20:00:50.556080+00:00",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -330,8 +330,24 @@
       "teams": [
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Noa Essengue",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Hip Contusion"
+            },
+            {
+              "player_en": "Jalen Smith",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture"
+            }
+          ],
           "name_zh": "芝加哥公牛"
         },
         {
