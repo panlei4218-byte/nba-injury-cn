@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-22T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf",
-  "requested_at": "2026-12-22T23:15:51.883046+00:00",
+  "reported_at": "2026-12-22T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_15PM.pdf",
+  "requested_at": "2026-12-22T23:30:58.706836+00:00",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -152,7 +152,7 @@
             },
             {
               "player_en": "Jaylin Williams",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Low Back Spasms"
             }
           ],
@@ -881,8 +881,44 @@
         },
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cedric Coward",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Neck Soreness"
+            },
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture"
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            },
+            {
+              "player_en": "Quinten Post",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "player_en": "Jaylen Wells",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Neck Soreness"
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         }
       ]
