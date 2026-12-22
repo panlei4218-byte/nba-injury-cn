@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-21T20:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_45PM.pdf",
+  "reported_at": "2026-12-21T21:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_09_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-21",
@@ -898,7 +898,7 @@
           "players": [
             {
               "player_en": "Johnny Furphy",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Injury Management",
               "player_zh": "约翰尼·弗菲",
               "reason_zh": "左侧膝盖伤势管理",
@@ -921,7 +921,7 @@
             },
             {
               "player_en": "T.J. McConnell",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management",
               "player_zh": "T.J.麦康奈尔",
               "reason_zh": "左侧腘绳肌伤势管理"
@@ -965,7 +965,7 @@
             },
             {
               "player_en": "Matisse Thybulle",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise",
               "player_zh": "马蒂斯·塞布尔",
               "reason_zh": "右侧膝盖挫伤 / 骨挫伤"
@@ -1417,5 +1417,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-22T02:10:08+00:00"
+  "website_updated_at": "2026-12-22T02:48:21+00:00"
 }
