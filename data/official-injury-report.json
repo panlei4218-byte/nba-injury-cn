@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_15PM.pdf",
+  "reported_at": "2026-12-22T17:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -1037,8 +1037,56 @@
         },
         {
           "name_en": "New Orleans Pelicans",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Malik Dia",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "马利克·迪亚",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "AJ Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "AJ·约翰逊",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Bennedict Mathurin",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Plantar Fasciitis",
+              "player_zh": "本内迪克特·马图林",
+              "reason_zh": "左侧足底筋膜炎",
+              "important": false
+            },
+            {
+              "player_en": "Karlo Matkovic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis",
+              "player_zh": "卡尔洛·马特科维奇",
+              "reason_zh": "伤病/疾病 - 左跟腱炎",
+              "important": true
+            },
+            {
+              "player_en": "Jaron Pierre Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小杰伦·皮埃尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Julian Reese",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "朱利安·里斯",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "新奥尔良鹈鹕"
         }
       ]
@@ -1140,5 +1188,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-22T22:31:37+00:00"
+  "website_updated_at": "2026-12-22T23:01:04+00:00"
 }
