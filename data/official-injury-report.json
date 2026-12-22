@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_30PM.pdf",
+  "reported_at": "2026-12-22T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -44,7 +44,7 @@
             },
             {
               "player_en": "Jakob Poeltl",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Oblique Strain",
               "player_zh": "雅各布·珀尔特尔",
               "reason_zh": "伤病/疾病 - 右侧腹斜肌拉伤"
@@ -66,7 +66,7 @@
             },
             {
               "player_en": "Tre Johnson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise",
               "player_zh": "特雷·约翰逊",
               "reason_zh": "右侧膝盖挫伤 / 骨挫伤"
@@ -1012,14 +1012,99 @@
       "teams": [
         {
           "name_en": "Minnesota Timberwolves",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joan Beringer",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Sprain",
+              "player_zh": "琼·贝林格",
+              "reason_zh": "左侧膝盖扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Donte DiVincenzo",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+              "player_zh": "丹特·迪文琴佐",
+              "reason_zh": "右侧跟腱修复 / 手术",
+              "important": true
+            },
+            {
+              "player_en": "Anthony Edwards",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy",
+              "player_zh": "安东尼·爱德华兹",
+              "reason_zh": "右侧膝盖关节镜手术",
+              "important": true
+            },
+            {
+              "player_en": "Isaiah Evans",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "以赛亚·埃文斯",
+              "reason_zh": "下放发展联盟"
+            },
+            {
+              "player_en": "Bones Hyland",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "博恩斯·海兰德",
+              "reason_zh": "右侧脚踝扭伤"
+            },
+            {
+              "player_en": "Terrence Shannon Jr",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Wrist Contusion",
+              "player_zh": "小特伦斯·香农",
+              "reason_zh": "左侧手腕挫伤",
+              "important": true
+            }
+          ],
           "name_zh": "明尼苏达森林狼"
         },
         {
           "name_en": "Milwaukee Bucks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Nate Ament",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm",
+              "player_zh": "内特·阿门特",
+              "reason_zh": "伤病/疾病 - 腰椎痉挛"
+            },
+            {
+              "player_en": "Tyler Herro",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm",
+              "player_zh": "泰勒·希罗",
+              "reason_zh": "伤病/疾病 - 腰椎痉挛"
+            },
+            {
+              "player_en": "Jaime Jaquez Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Synovitis",
+              "player_zh": "小海梅·哈克斯",
+              "reason_zh": "伤病/疾病 - 左踝滑膜炎",
+              "important": true
+            },
+            {
+              "player_en": "Caris LeVert",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendinopathy",
+              "player_zh": "卡里斯·勒韦尔",
+              "reason_zh": "伤病/疾病 - 左髌腱病"
+            },
+            {
+              "player_en": "Myles Turner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right MCL Sprain",
+              "player_zh": "迈尔斯·特纳",
+              "reason_zh": "右侧内侧副韧带扭伤",
+              "important": true
+            }
+          ],
           "name_zh": "密尔沃基雄鹿"
         }
       ]
@@ -1188,5 +1273,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-22T23:01:04+00:00"
+  "website_updated_at": "2026-12-22T23:16:16+00:00"
 }
