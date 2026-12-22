@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T15:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_00PM.pdf",
+  "reported_at": "2026-12-22T15:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -229,7 +229,7 @@
           "players": [
             {
               "player_en": "Tarik Biberovic",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Heel Bursitis",
               "player_zh": "塔里克·比贝罗维奇",
               "reason_zh": "右侧脚跟滑囊炎"
@@ -303,6 +303,14 @@
           "state": "reported",
           "players": [
             {
+              "player_en": "Charles Bassey",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "查尔斯·巴锡",
+              "reason_zh": "生病",
+              "important": true
+            },
+            {
               "player_en": "Jimmy Butler III",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right ACL Repair / Surgery",
@@ -311,14 +319,14 @@
             },
             {
               "player_en": "Stephen Curry",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Elbow Injury Management",
               "player_zh": "斯蒂芬·库里",
               "reason_zh": "右侧手肘伤势管理"
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Abdominal Injury Management",
               "player_zh": "德雷蒙德·格林",
               "reason_zh": "伤病/疾病 - 左侧腹部伤势管理",
@@ -326,7 +334,7 @@
             },
             {
               "player_en": "Al Horford",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Bilateral Low Back Injury Management",
               "player_zh": "艾尔·霍福德",
               "reason_zh": "双侧下背部伤势管理"
@@ -381,8 +389,56 @@
         },
         {
           "name_en": "Orlando Magic",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Paolo Banchero",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right High Ankle Sprain",
+              "player_zh": "保罗·班凯罗",
+              "reason_zh": "右侧高位踝关节扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Goga Bitadze",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ruptured pectoral tendon",
+              "player_zh": "戈加·比塔泽",
+              "reason_zh": "伤病/疾病 - 左侧胸肌腱断裂",
+              "important": false
+            },
+            {
+              "player_en": "Jonathan Isaac",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management",
+              "player_zh": "乔纳森·艾萨克",
+              "reason_zh": "左侧膝盖伤势管理",
+              "important": false
+            },
+            {
+              "player_en": "Izaiyah Nelson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle injury recovery",
+              "player_zh": "伊赛亚·纳尔逊",
+              "reason_zh": "左侧脚踝伤势恢复"
+            },
+            {
+              "player_en": "Noah Penda",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Partially torn hamstring",
+              "player_zh": "诺亚·彭达",
+              "reason_zh": "右侧腘绳肌部分撕裂",
+              "important": false
+            },
+            {
+              "player_en": "Franz Wagner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "弗朗茨·瓦格纳",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            }
+          ],
           "name_zh": "奥兰多魔术"
         }
       ]
@@ -474,8 +530,30 @@
       "teams": [
         {
           "name_en": "Houston Rockets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tari Eason",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Big Toe Inflammation",
+              "player_zh": "塔里·伊森",
+              "reason_zh": "伤病/疾病 - 右脚大脚趾发炎"
+            },
+            {
+              "player_en": "Marcus Smart",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Low Back Tightness",
+              "player_zh": "马库斯·斯马特",
+              "reason_zh": "下背部紧绷"
+            },
+            {
+              "player_en": "Jabari Smith Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "小贾巴里·史密斯",
+              "reason_zh": "右侧脚踝扭伤"
+            }
+          ],
           "name_zh": "休斯顿火箭"
         },
         {
@@ -512,8 +590,33 @@
       "teams": [
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "达龙·福克斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "凯尔登·约翰逊",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "杰登·昆坦斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         },
         {
@@ -678,5 +781,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-22T20:16:07+00:00"
+  "website_updated_at": "2026-12-22T20:37:20+00:00"
 }
