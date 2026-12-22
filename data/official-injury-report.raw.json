@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-22T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_30PM.pdf",
-  "requested_at": "2026-12-22T22:56:05.547113+00:00",
+  "reported_at": "2026-12-22T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf",
+  "requested_at": "2026-12-22T23:15:51.883046+00:00",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -34,7 +34,7 @@
             },
             {
               "player_en": "Jakob Poeltl",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Oblique Strain"
             }
           ],
@@ -51,7 +51,7 @@
             },
             {
               "player_en": "Tre Johnson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
             },
             {
@@ -749,14 +749,71 @@
       "teams": [
         {
           "name_en": "Minnesota Timberwolves",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joan Beringer",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Sprain"
+            },
+            {
+              "player_en": "Donte DiVincenzo",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
+            },
+            {
+              "player_en": "Anthony Edwards",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy"
+            },
+            {
+              "player_en": "Isaiah Evans",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Bones Hyland",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Terrence Shannon Jr",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Wrist Contusion"
+            }
+          ],
           "name_zh": "明尼苏达森林狼"
         },
         {
           "name_en": "Milwaukee Bucks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Nate Ament",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm"
+            },
+            {
+              "player_en": "Tyler Herro",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Lumbar Spine Spasm"
+            },
+            {
+              "player_en": "Jaime Jaquez Jr.",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Synovitis"
+            },
+            {
+              "player_en": "Caris LeVert",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendinopathy"
+            },
+            {
+              "player_en": "Myles Turner",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right MCL Sprain"
+            }
+          ],
           "name_zh": "密尔沃基雄鹿"
         }
       ]
