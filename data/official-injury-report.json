@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T13:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_01_30PM.pdf",
+  "reported_at": "2026-12-22T13:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_01_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -108,6 +108,13 @@
           "name_en": "Detroit Pistons",
           "state": "reported",
           "players": [
+            {
+              "player_en": "John Collins",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness",
+              "player_zh": "约翰·科林斯",
+              "reason_zh": "右侧腘绳肌紧绷 / 酸痛"
+            },
             {
               "player_en": "Cade Cunningham",
               "status_en": "Out",
@@ -648,5 +655,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-22T18:36:41+00:00"
+  "website_updated_at": "2026-12-22T18:51:41+00:00"
 }
