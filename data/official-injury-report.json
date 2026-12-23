@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T13:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_45PM.pdf",
+  "reported_at": "2026-12-23T14:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_02_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -795,7 +795,7 @@
             },
             {
               "player_en": "Tyler Herro",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Lumbar Spine Spasm",
               "player_zh": "泰勒·希罗",
               "reason_zh": "伤病/疾病 - 腰椎痉挛"
@@ -909,8 +909,54 @@
       "teams": [
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Scottie Barnes",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Strain",
+              "player_zh": "斯科蒂·巴恩斯",
+              "reason_zh": "右侧膝盖拉伤"
+            },
+            {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "贾米森·巴特尔",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "杰登·布拉德利",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "特雷斯·杰克逊-戴维斯",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Surgery",
+              "player_zh": "科怀·伦纳德",
+              "reason_zh": "左侧膝盖手术",
+              "important": true
+            },
+            {
+              "player_en": "Jakob Poeltl",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Oblique Strain",
+              "player_zh": "雅各布·珀尔特尔",
+              "reason_zh": "伤病/疾病 - 右侧腹斜肌拉伤"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         },
         {
@@ -965,7 +1011,7 @@
             },
             {
               "player_en": "Jaylen Wells",
-              "status_en": "Doubtful",
+              "status_en": "Questionable",
               "reason_en": "Injury/Illness - Neck Soreness",
               "player_zh": "杰伦·威尔斯",
               "reason_zh": "伤病/疾病 - 颈部酸痛"
@@ -1243,5 +1289,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-23T19:10:28+00:00"
+  "website_updated_at": "2026-12-23T19:25:30+00:00"
 }
