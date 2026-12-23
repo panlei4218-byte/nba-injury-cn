@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T11:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_45AM.pdf",
+  "reported_at": "2026-12-23T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -71,6 +71,13 @@
               "player_zh": "诺亚·彭达",
               "reason_zh": "右侧腘绳肌部分撕裂",
               "important": false
+            },
+            {
+              "player_en": "Jase Richardson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Concussion",
+              "player_zh": "杰斯·理查德森",
+              "reason_zh": "伤病/疾病 - 脑震荡"
             },
             {
               "player_en": "Franz Wagner",
@@ -272,21 +279,21 @@
           "players": [
             {
               "player_en": "Tre Donaldson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "特雷·唐纳森",
               "reason_zh": "双向合同（发展联盟）"
             },
             {
               "player_en": "Vladislav Goldin",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "弗拉迪斯拉夫·戈尔丁",
               "reason_zh": "双向合同（发展联盟）"
             },
             {
               "player_en": "Keshad Johnson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way",
               "player_zh": "凯沙德·约翰逊",
               "reason_zh": "双向合同（发展联盟）"
@@ -365,7 +372,7 @@
             },
             {
               "player_en": "Rayan Rupert",
-              "status_en": "Doubtful",
+              "status_en": "Probable",
               "reason_en": "Personal Reasons",
               "player_zh": "拉扬·鲁珀特",
               "reason_zh": "个人原因"
@@ -673,7 +680,7 @@
             },
             {
               "player_en": "Isaiah Evans",
-              "status_en": "Out",
+              "status_en": "Available",
               "reason_en": "G League - On Assignment",
               "player_zh": "以赛亚·埃文斯",
               "reason_zh": "下放发展联盟"
@@ -687,7 +694,7 @@
             },
             {
               "player_en": "Terrence Shannon Jr",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Wrist Contusion",
               "player_zh": "小特伦斯·香农",
               "reason_zh": "左侧手腕挫伤",
@@ -1032,7 +1039,7 @@
             {
               "player_en": "Domantas Sabonis",
               "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Left Thigh Soreness",
+              "reason_en": "Injury/Illness - Left Thigh Soreness",
               "player_zh": "多曼塔斯·萨博尼斯",
               "reason_zh": "伤病/疾病 - 左大腿酸痛"
             },
@@ -1150,5 +1157,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-23T16:55:24+00:00"
+  "website_updated_at": "2026-12-23T17:33:13+00:00"
 }
