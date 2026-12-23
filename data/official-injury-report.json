@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T11:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_15AM.pdf",
+  "reported_at": "2026-12-23T11:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_30AM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -468,10 +468,10 @@
             },
             {
               "player_en": "Amari Williams",
-              "status_en": "Questionable",
-              "reason_en": "G League - Two-Way",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Wisdom Teeth Extraction",
               "player_zh": "阿马里·威廉姆斯",
-              "reason_zh": "双向合同（发展联盟）"
+              "reason_zh": "伤病/疾病 - 智齿拔除"
             }
           ],
           "name_zh": "波士顿凯尔特人"
@@ -520,7 +520,7 @@
           "players": [
             {
               "player_en": "Day'Ron Sharpe",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Hip Impingement",
               "player_zh": "戴龙·夏普",
               "reason_zh": "右侧髋部撞击",
@@ -1150,5 +1150,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-23T16:25:30+00:00"
+  "website_updated_at": "2026-12-23T16:40:38+00:00"
 }
