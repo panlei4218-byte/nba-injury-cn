@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T18:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_30PM.pdf",
+  "reported_at": "2026-12-23T18:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -973,7 +973,7 @@
             },
             {
               "player_en": "Jamison Battle",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "贾米森·巴特尔",
               "reason_zh": "左侧脚踝扭伤"
@@ -1004,7 +1004,7 @@
             },
             {
               "player_en": "Jakob Poeltl",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Oblique Strain",
               "player_zh": "雅各布·珀尔特尔",
               "reason_zh": "伤病/疾病 - 右侧腹斜肌拉伤"
@@ -1481,5 +1481,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-23T23:44:00+00:00"
+  "website_updated_at": "2026-12-23T23:59:27+00:00"
 }
