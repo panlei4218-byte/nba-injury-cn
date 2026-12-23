@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T11:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_45AM.pdf",
-  "requested_at": "2026-12-23T16:55:10.419836+00:00",
+  "reported_at": "2026-12-23T12:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_15PM.pdf",
+  "requested_at": "2026-12-23T17:32:58.927102+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -53,6 +53,11 @@
               "player_en": "Noah Penda",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Right Partially torn hamstring"
+            },
+            {
+              "player_en": "Jase Richardson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Concussion"
             },
             {
               "player_en": "Franz Wagner",
@@ -207,17 +212,17 @@
           "players": [
             {
               "player_en": "Tre Donaldson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Vladislav Goldin",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Keshad Johnson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
             },
             {
@@ -278,7 +283,7 @@
             },
             {
               "player_en": "Rayan Rupert",
-              "status_en": "Doubtful",
+              "status_en": "Probable",
               "reason_en": "Personal Reasons"
             }
           ],
@@ -505,7 +510,7 @@
             },
             {
               "player_en": "Isaiah Evans",
-              "status_en": "Out",
+              "status_en": "Available",
               "reason_en": "G League - On Assignment"
             },
             {
@@ -515,7 +520,7 @@
             },
             {
               "player_en": "Terrence Shannon Jr",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Wrist Contusion"
             }
           ],
@@ -774,7 +779,7 @@
             {
               "player_en": "Domantas Sabonis",
               "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Left Thigh Soreness"
+              "reason_en": "Injury/Illness - Left Thigh Soreness"
             },
             {
               "player_en": "Ben Simmons",
