@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T21:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_09_15PM.pdf",
+  "reported_at": "2026-12-22T21:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_09_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -236,7 +236,7 @@
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Knee Sprain",
               "player_zh": "塞尔吉奥·德·拉雷亚",
               "reason_zh": "右侧膝盖扭伤",
@@ -260,7 +260,7 @@
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "托比·拉瓦尔",
               "reason_zh": "双向合同（发展联盟）"
@@ -275,7 +275,7 @@
             },
             {
               "player_en": "Naji Marshall",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Shoulder Stinger",
               "player_zh": "纳吉·马歇尔",
               "reason_zh": "伤病/疾病 - 右肩神经刺痛"
@@ -341,7 +341,7 @@
             },
             {
               "player_en": "De'Anthony Melton",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Injury Management",
               "player_zh": "德安东尼·梅尔顿",
               "reason_zh": "左侧膝盖伤势管理",
@@ -1517,5 +1517,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-23T02:25:29+00:00"
+  "website_updated_at": "2026-12-23T02:48:36+00:00"
 }
