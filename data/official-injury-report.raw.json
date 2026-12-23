@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-22T21:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_09_15PM.pdf",
-  "requested_at": "2026-12-23T02:25:15.575289+00:00",
+  "reported_at": "2026-12-22T21:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_09_30PM.pdf",
+  "requested_at": "2026-12-23T02:48:21.844953+00:00",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -176,7 +176,7 @@
             },
             {
               "player_en": "Sergio de Larrea",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Knee Sprain"
             },
             {
@@ -191,7 +191,7 @@
             },
             {
               "player_en": "Tobi Lawal",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way"
             },
             {
@@ -201,7 +201,7 @@
             },
             {
               "player_en": "Naji Marshall",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Shoulder Stinger"
             },
             {
@@ -248,7 +248,7 @@
             },
             {
               "player_en": "De'Anthony Melton",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Knee Injury Management"
             },
             {
