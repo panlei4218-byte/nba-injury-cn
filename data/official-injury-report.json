@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T17:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_45PM.pdf",
+  "reported_at": "2026-12-23T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -170,7 +170,7 @@
             },
             {
               "player_en": "Anthony Davis",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Mid back Soreness",
               "player_zh": "安东尼·戴维斯",
               "reason_zh": "伤病/疾病 - 中背部酸痛"
@@ -253,7 +253,7 @@
           "players": [
             {
               "player_en": "Rafael Castro",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "G League - Two-Way",
               "player_zh": "拉斐尔·卡斯特罗",
               "reason_zh": "双向合同（发展联盟）",
@@ -1481,5 +1481,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-23T23:05:59+00:00"
+  "website_updated_at": "2026-12-23T23:13:58+00:00"
 }
