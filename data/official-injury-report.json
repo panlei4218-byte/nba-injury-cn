@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T13:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_00PM.pdf",
+  "reported_at": "2026-12-23T13:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -448,7 +448,7 @@
             },
             {
               "player_en": "Ja Morant",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Nasal Fracture",
               "player_zh": "贾·莫兰特",
               "reason_zh": "伤病/疾病 - 鼻骨骨折"
@@ -1203,5 +1203,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-23T18:15:29+00:00"
+  "website_updated_at": "2026-12-23T18:33:27+00:00"
 }
