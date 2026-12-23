@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-22T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_45PM.pdf",
-  "requested_at": "2026-12-22T23:55:09.766768+00:00",
+  "reported_at": "2026-12-22T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_00PM.pdf",
+  "requested_at": "2026-12-23T00:10:10.671600+00:00",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -930,8 +930,44 @@
       "teams": [
         {
           "name_en": "Indiana Pacers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Johnny Furphy",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Tyrese Haliburton",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain"
+            },
+            {
+              "player_en": "Quenton Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)"
+            },
+            {
+              "player_en": "T.J. McConnell",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Hamstring Injury Management"
+            },
+            {
+              "player_en": "Ben Sheppard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Meniscus Tear"
+            },
+            {
+              "player_en": "Braden Smith",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Ivica Zubac",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Soreness"
+            }
+          ],
           "name_zh": "印第安纳步行者"
         },
         {
