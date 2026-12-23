@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T20:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_30PM.pdf",
+  "reported_at": "2026-12-22T20:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -357,7 +357,7 @@
             },
             {
               "player_en": "Gary Payton II",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
               "player_zh": "加里·佩顿二世",
               "reason_zh": "左侧脚踝扭伤",
@@ -1517,5 +1517,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-23T01:44:53+00:00"
+  "website_updated_at": "2026-12-23T01:55:28+00:00"
 }
