@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T13:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_45PM.pdf",
-  "requested_at": "2026-12-23T19:10:14.391052+00:00",
+  "reported_at": "2026-12-23T14:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_02_00PM.pdf",
+  "requested_at": "2026-12-23T19:25:15.209236+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -589,7 +589,7 @@
             },
             {
               "player_en": "Tyler Herro",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Lumbar Spine Spasm"
             },
             {
@@ -674,8 +674,39 @@
       "teams": [
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Scottie Barnes",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Strain"
+            },
+            {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Surgery"
+            },
+            {
+              "player_en": "Jakob Poeltl",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Oblique Strain"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         },
         {
@@ -714,7 +745,7 @@
             },
             {
               "player_en": "Jaylen Wells",
-              "status_en": "Doubtful",
+              "status_en": "Questionable",
               "reason_en": "Injury/Illness - Neck Soreness"
             }
           ],
