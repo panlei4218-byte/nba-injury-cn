@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_45PM.pdf",
+  "reported_at": "2026-12-22T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -1385,14 +1385,46 @@
       "teams": [
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Trevon Brazile",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Thumb Sprain",
+              "player_zh": "特雷冯·布拉齐尔",
+              "reason_zh": "右侧拇指扭伤"
+            },
+            {
+              "player_en": "Cam Whitmore",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "卡姆·惠特莫尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            }
+          ],
           "name_zh": "丹佛掘金"
         },
         {
           "name_en": "Los Angeles Lakers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Quentin Grimes",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Finger Splint",
+              "player_zh": "昆汀·格莱姆斯",
+              "reason_zh": "右侧手指夹板固定",
+              "important": true
+            },
+            {
+              "player_en": "Adou Thiero",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Orbital Contusion",
+              "player_zh": "阿杜·蒂耶罗",
+              "reason_zh": "伤病/疾病 - 左侧眼眶挫伤"
+            }
+          ],
           "name_zh": "洛杉矶湖人"
         }
       ]
@@ -1410,13 +1442,43 @@
         },
         {
           "name_en": "LA Clippers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Bradley Beal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management",
+              "player_zh": "布拉德利·比尔",
+              "reason_zh": "右侧膝盖伤势管理",
+              "important": false
+            },
+            {
+              "player_en": "Isaiah Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "以赛亚·杰克逊",
+              "reason_zh": "生病"
+            },
+            {
+              "player_en": "Jordan Miller",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Rotator Cuff Surgery",
+              "player_zh": "乔丹·米勒",
+              "reason_zh": "左侧肩袖手术"
+            },
+            {
+              "player_en": "Keaton Wagler",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Adductor / Groin Soreness / Tightness",
+              "player_zh": "基顿·瓦格勒",
+              "reason_zh": "伤病/疾病 - 左侧内收肌/腹股沟酸痛/紧绷"
+            }
+          ],
           "name_zh": "洛杉矶快船"
         }
       ]
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-23T01:00:34+00:00"
+  "website_updated_at": "2026-12-23T01:10:29+00:00"
 }
