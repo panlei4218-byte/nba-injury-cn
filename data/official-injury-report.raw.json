@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_04_00PM.pdf",
-  "requested_at": "2026-12-23T21:13:37.677396+00:00",
+  "reported_at": "2026-12-23T16:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_04_15PM.pdf",
+  "requested_at": "2026-12-23T21:28:38.729772+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -933,8 +933,13 @@
           "players": [
             {
               "player_en": "Leaky Black",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Soreness"
+            },
+            {
+              "player_en": "Jonathan Mogbo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Keegan Murray",
@@ -942,14 +947,19 @@
               "reason_en": "Injury/Illness - Left Ankle Injury Management"
             },
             {
+              "player_en": "Sean Pedulla",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
               "player_en": "Daeqwon Plowden",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Domantas Sabonis",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Thigh Soreness"
+              "status_en": "Available",
+              "reason_en": "-"
             },
             {
               "player_en": "Ben Simmons",
