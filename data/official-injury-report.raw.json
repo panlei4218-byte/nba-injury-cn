@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_00PM.pdf",
-  "requested_at": "2026-12-23T23:13:42.972529+00:00",
+  "reported_at": "2026-12-23T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
+  "requested_at": "2026-12-23T23:32:25.487603+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -110,7 +110,7 @@
             },
             {
               "player_en": "Peyton Watson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Low Back Soreness"
             }
           ],
@@ -237,7 +237,7 @@
           "players": [
             {
               "player_en": "Noa Essengue",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Hip Contusion"
             },
             {
@@ -247,7 +247,7 @@
             },
             {
               "player_en": "Patrick Williams",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness"
             },
             {
@@ -298,12 +298,12 @@
           "players": [
             {
               "player_en": "Tari Eason",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Big Toe Inflammation"
             },
             {
               "player_en": "Marcus Smart",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Low Back Tightness"
             },
             {
@@ -374,7 +374,7 @@
             },
             {
               "player_en": "Robert Williams III",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Soreness"
             },
             {
