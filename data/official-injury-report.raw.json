@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_30PM.pdf",
-  "requested_at": "2026-12-23T17:43:53.795423+00:00",
+  "reported_at": "2026-12-23T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_00PM.pdf",
+  "requested_at": "2026-12-23T18:14:54.728814+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -85,8 +85,13 @@
             },
             {
               "player_en": "Khalifa Diop",
+              "status_en": "Available",
+              "reason_en": "-"
+            },
+            {
+              "player_en": "Norchad Omier",
               "status_en": "Out",
-              "reason_en": "G League - On Assignment"
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Nae'Qwan Tomlin",
@@ -95,7 +100,7 @@
             },
             {
               "player_en": "Jaylon Tyson",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Injury Management"
             },
             {
@@ -613,7 +618,7 @@
             },
             {
               "player_en": "Karlo Matkovic",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Achilles Tendinitis"
             },
             {
@@ -625,6 +630,11 @@
               "player_en": "Julian Reese",
               "status_en": "Out",
               "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Zion Williamson",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons"
             }
           ],
           "name_zh": "新奥尔良鹈鹕"
