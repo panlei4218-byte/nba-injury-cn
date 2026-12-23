@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-22T20:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_15PM.pdf",
-  "requested_at": "2026-12-23T01:32:07.068150+00:00",
+  "reported_at": "2026-12-22T20:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_30PM.pdf",
+  "requested_at": "2026-12-23T01:42:56.874895+00:00",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -223,7 +223,7 @@
           "players": [
             {
               "player_en": "Charles Bassey",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
