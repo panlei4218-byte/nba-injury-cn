@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T12:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_15PM.pdf",
+  "reported_at": "2026-12-23T12:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -151,8 +151,40 @@
         },
         {
           "name_en": "Washington Wizards",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Justin Champagnie",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery",
+              "player_zh": "贾斯汀·尚帕尼",
+              "reason_zh": "右侧脚部手术",
+              "important": true
+            },
+            {
+              "player_en": "Anthony Davis",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Mid back Soreness",
+              "player_zh": "安东尼·戴维斯",
+              "reason_zh": "伤病/疾病 - 中背部酸痛"
+            },
+            {
+              "player_en": "Tristan Vukcevic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hip Impingement",
+              "player_zh": "特里斯坦·武克切维奇",
+              "reason_zh": "左侧髋部撞击",
+              "important": false
+            },
+            {
+              "player_en": "Jamir Watkins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left ACL Repair / Surgery",
+              "player_zh": "贾米尔·沃特金斯",
+              "reason_zh": "左侧前交叉韧带修复手术",
+              "important": true
+            }
+          ],
           "name_zh": "华盛顿奇才"
         }
       ]
@@ -1157,5 +1189,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-23T17:33:13+00:00"
+  "website_updated_at": "2026-12-23T17:44:10+00:00"
 }
