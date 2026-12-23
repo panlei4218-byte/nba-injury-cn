@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_00PM.pdf",
+  "reported_at": "2026-12-23T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -148,7 +148,7 @@
             },
             {
               "player_en": "Peyton Watson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Low Back Soreness",
               "player_zh": "佩顿·沃特森",
               "reason_zh": "下背部酸痛"
@@ -322,7 +322,7 @@
           "players": [
             {
               "player_en": "Noa Essengue",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Hip Contusion",
               "player_zh": "诺阿·埃森格",
               "reason_zh": "左侧髋部挫伤"
@@ -336,7 +336,7 @@
             },
             {
               "player_en": "Patrick Williams",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness",
               "player_zh": "帕特里克·威廉姆斯",
               "reason_zh": "右侧腘绳肌紧绷 / 酸痛"
@@ -400,14 +400,14 @@
           "players": [
             {
               "player_en": "Tari Eason",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Big Toe Inflammation",
               "player_zh": "塔里·伊森",
               "reason_zh": "伤病/疾病 - 右脚大脚趾发炎"
             },
             {
               "player_en": "Marcus Smart",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Low Back Tightness",
               "player_zh": "马库斯·斯马特",
               "reason_zh": "下背部紧绷"
@@ -503,7 +503,7 @@
             },
             {
               "player_en": "Robert Williams III",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Soreness",
               "player_zh": "罗伯特·威廉姆斯三世",
               "reason_zh": "左侧膝盖酸痛"
@@ -1481,5 +1481,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-23T23:13:58+00:00"
+  "website_updated_at": "2026-12-23T23:32:39+00:00"
 }
