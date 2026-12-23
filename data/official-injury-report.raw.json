@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T18:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
-  "requested_at": "2026-12-23T23:32:25.487603+00:00",
+  "reported_at": "2026-12-23T18:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_30PM.pdf",
+  "requested_at": "2026-12-23T23:43:44.162751+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -391,22 +391,22 @@
           "players": [
             {
               "player_en": "Devin Carter",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Christopher Cenac Jr.",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - On Assignment"
             },
             {
               "player_en": "Dillon Mitchell",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Neemias Queta",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Knee Contusion / Bone Bruise"
             },
             {
