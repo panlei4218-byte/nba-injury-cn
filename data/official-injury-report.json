@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-22T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_00PM.pdf",
+  "reported_at": "2026-12-22T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -1315,8 +1315,46 @@
         },
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Miles Bridges",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Foot/Ankle Sprain",
+              "player_zh": "迈尔斯·布里奇斯",
+              "reason_zh": "左侧脚部/脚踝扭伤"
+            },
+            {
+              "player_en": "Dillon Brooks",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Tendon Strain",
+              "player_zh": "狄龙·布鲁克斯",
+              "reason_zh": "伤病/疾病 - 左膝肌腱拉伤"
+            },
+            {
+              "player_en": "Collin Gillespie",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "科林·吉莱斯皮",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Boney Edema",
+              "player_zh": "科阿·皮特",
+              "reason_zh": "伤病/疾病 - 左脚踝骨水肿"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "马克·威廉姆斯",
+              "reason_zh": "左侧肩部手术",
+              "important": false
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         }
       ]
@@ -1380,5 +1418,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-23T00:10:26+00:00"
+  "website_updated_at": "2026-12-23T00:25:40+00:00"
 }
