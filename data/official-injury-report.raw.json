@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-22T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_00PM.pdf",
-  "requested_at": "2026-12-23T01:10:12.400112+00:00",
+  "reported_at": "2026-12-22T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_15PM.pdf",
+  "requested_at": "2026-12-23T01:32:07.068150+00:00",
   "games": [
     {
       "game_date": "2026-12-22",
@@ -1017,8 +1017,34 @@
         },
         {
           "name_en": "Sacramento Kings",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Leaky Black",
+              "status_en": "Doubtful",
+              "reason_en": "Injury/Illness - Left Ankle Soreness"
+            },
+            {
+              "player_en": "Keegan Murray",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Injury Management"
+            },
+            {
+              "player_en": "Daeqwon Plowden",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness"
+            },
+            {
+              "player_en": "Domantas Sabonis",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Left Thigh Soreness"
+            },
+            {
+              "player_en": "Ben Simmons",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
+            }
+          ],
           "name_zh": "萨克拉门托国王"
         }
       ]
