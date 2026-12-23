@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_04_00PM.pdf",
+  "reported_at": "2026-12-23T16:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_04_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -1269,10 +1269,18 @@
           "players": [
             {
               "player_en": "Leaky Black",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Soreness",
               "player_zh": "利基·布莱克",
               "reason_zh": "左侧脚踝酸痛"
+            },
+            {
+              "player_en": "Jonathan Mogbo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乔纳森·莫格博",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Keegan Murray",
@@ -1283,18 +1291,26 @@
               "important": true
             },
             {
+              "player_en": "Sean Pedulla",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "肖恩·佩杜拉",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
               "player_en": "Daeqwon Plowden",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Shoulder Inflammation / Soreness",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "戴昆·普劳登",
-              "reason_zh": "左侧肩部炎症 / 酸痛"
+              "reason_zh": ""
             },
             {
               "player_en": "Domantas Sabonis",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Left Thigh Soreness",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "多曼塔斯·萨博尼斯",
-              "reason_zh": "伤病/疾病 - 左大腿酸痛"
+              "reason_zh": ""
             },
             {
               "player_en": "Ben Simmons",
@@ -1465,5 +1481,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-23T21:14:13+00:00"
+  "website_updated_at": "2026-12-23T21:28:52+00:00"
 }
