@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T13:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_15PM.pdf",
-  "requested_at": "2026-12-23T18:33:13.758733+00:00",
+  "reported_at": "2026-12-23T13:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_30PM.pdf",
+  "requested_at": "2026-12-23T18:55:38.554098+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -152,8 +152,34 @@
       "teams": [
         {
           "name_en": "Detroit Pistons",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cade Cunningham",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Tendinopathy"
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Injury Management"
+            },
+            {
+              "player_en": "Isaac Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Ugonna Onyenso",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Taurean Prince",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy"
+            }
+          ],
           "name_zh": "底特律活塞"
         },
         {
