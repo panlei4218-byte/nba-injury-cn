@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_15PM.pdf",
+  "reported_at": "2026-12-23T17:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -451,7 +451,7 @@
             },
             {
               "player_en": "Rayan Rupert",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Personal Reasons",
               "player_zh": "拉扬·鲁珀特",
               "reason_zh": "个人原因"
@@ -1481,5 +1481,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-23T22:28:55+00:00"
+  "website_updated_at": "2026-12-23T22:48:38+00:00"
 }
