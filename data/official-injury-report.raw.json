@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T15:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_03_30PM.pdf",
-  "requested_at": "2026-12-23T20:49:26.680010+00:00",
+  "reported_at": "2026-12-23T15:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_03_45PM.pdf",
+  "requested_at": "2026-12-23T20:58:36.958275+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -882,8 +882,49 @@
       "teams": [
         {
           "name_en": "Dallas Mavericks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tarik Biberovic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Heel Bursitis"
+            },
+            {
+              "player_en": "Jett Howard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Sprain"
+            },
+            {
+              "player_en": "Kyrie Irving",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Tobi Lawal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Impingement"
+            },
+            {
+              "player_en": "Dereck Lively II",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery"
+            },
+            {
+              "player_en": "Naji Marshall",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Shoulder Stinger"
+            },
+            {
+              "player_en": "Caleb Martin",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Thumb Splint"
+            },
+            {
+              "player_en": "P.J. Washington",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Fourth Finger Sprain"
+            }
+          ],
           "name_zh": "达拉斯独行侠"
         },
         {
@@ -968,8 +1009,44 @@
       "teams": [
         {
           "name_en": "Golden State Warriors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Charles Bassey",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Jimmy Butler III",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
+            },
+            {
+              "player_en": "Stephen Curry",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Elbow Injury Management"
+            },
+            {
+              "player_en": "Draymond Green",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Abdominal Injury Management"
+            },
+            {
+              "player_en": "De'Anthony Melton",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Moses Moody",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Patellar Tendon Repair / Surgery"
+            },
+            {
+              "player_en": "Kristaps Porzingis",
+              "status_en": "Out",
+              "reason_en": "Not With Team"
+            }
+          ],
           "name_zh": "金州勇士"
         },
         {
