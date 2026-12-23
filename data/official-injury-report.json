@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T12:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_30PM.pdf",
+  "reported_at": "2026-12-23T13:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -110,11 +110,18 @@
             },
             {
               "player_en": "Khalifa Diop",
-              "status_en": "Out",
-              "reason_en": "G League - On Assignment",
+              "status_en": "Available",
+              "reason_en": "-",
               "player_zh": "哈利法·迪奥普",
-              "reason_zh": "下放发展联盟",
+              "reason_zh": "",
               "important": false
+            },
+            {
+              "player_en": "Norchad Omier",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "诺查德·奥米尔",
+              "reason_zh": "双向合同（发展联盟）"
             },
             {
               "player_en": "Nae'Qwan Tomlin",
@@ -126,7 +133,7 @@
             },
             {
               "player_en": "Jaylon Tyson",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Injury Management",
               "player_zh": "杰伦·泰森",
               "reason_zh": "右侧脚踝伤势管理"
@@ -822,7 +829,7 @@
             },
             {
               "player_en": "Karlo Matkovic",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Left Achilles Tendinitis",
               "player_zh": "卡尔洛·马特科维奇",
               "reason_zh": "伤病/疾病 - 左跟腱炎",
@@ -842,6 +849,13 @@
               "reason_en": "G League - Two-Way",
               "player_zh": "朱利安·里斯",
               "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Zion Williamson",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons",
+              "player_zh": "锡安·威廉森",
+              "reason_zh": "个人原因"
             }
           ],
           "name_zh": "新奥尔良鹈鹕"
@@ -1188,6 +1202,6 @@
       ]
     }
   ],
-  "translations_pending": 0,
-  "website_updated_at": "2026-12-23T17:44:10+00:00"
+  "translations_pending": 1,
+  "website_updated_at": "2026-12-23T18:15:29+00:00"
 }
