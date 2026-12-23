@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T11:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_00AM.pdf",
+  "reported_at": "2026-12-23T11:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_15AM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -236,7 +236,7 @@
           "players": [
             {
               "player_en": "Noa Essengue",
-              "status_en": "Questionable",
+              "status_en": "Doubtful",
               "reason_en": "Injury/Illness - Left Hip Contusion",
               "player_zh": "诺阿·埃森格",
               "reason_zh": "左侧髋部挫伤"
@@ -249,8 +249,15 @@
               "reason_zh": "左侧小腿拉伤"
             },
             {
+              "player_en": "Patrick Williams",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness",
+              "player_zh": "帕特里克·威廉姆斯",
+              "reason_zh": "右侧腘绳肌紧绷 / 酸痛"
+            },
+            {
               "player_en": "Caleb Wilson",
-              "status_en": "Doubtful",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Metacarpal Fracture",
               "player_zh": "凯莱布·威尔逊",
               "reason_zh": "右侧掌骨骨折",
@@ -1143,5 +1150,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-23T16:16:10+00:00"
+  "website_updated_at": "2026-12-23T16:25:30+00:00"
 }
