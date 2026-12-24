@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_00PM.pdf",
+  "reported_at": "2026-12-23T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -1018,7 +1018,7 @@
           "players": [
             {
               "player_en": "Cedric Coward",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Neck Soreness",
               "player_zh": "塞德里克·考沃德",
               "reason_zh": "伤病/疾病 - 颈部酸痛"
@@ -1048,6 +1048,13 @@
               "important": false
             },
             {
+              "player_en": "Jahmai Mashack",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "贾迈·马沙克",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
               "player_en": "Quinten Post",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Sprain",
@@ -1064,7 +1071,7 @@
             },
             {
               "player_en": "Jaylen Wells",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Neck Soreness",
               "player_zh": "杰伦·威尔斯",
               "reason_zh": "伤病/疾病 - 颈部酸痛"
@@ -1481,5 +1488,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-24T00:21:01+00:00"
+  "website_updated_at": "2026-12-24T00:29:04+00:00"
 }
