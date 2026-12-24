@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T21:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_30PM.pdf",
-  "requested_at": "2026-12-24T02:53:37.447986+00:00",
+  "reported_at": "2026-12-23T21:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_45PM.pdf",
+  "requested_at": "2026-12-24T03:08:11.297261+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -896,7 +896,7 @@
           "players": [
             {
               "player_en": "Tarik Biberovic",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Heel Bursitis"
             },
             {
@@ -921,7 +921,7 @@
             },
             {
               "player_en": "Naji Marshall",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Shoulder Stinger"
             },
             {
@@ -1033,7 +1033,7 @@
           "players": [
             {
               "player_en": "Charles Bassey",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -1043,12 +1043,12 @@
             },
             {
               "player_en": "Stephen Curry",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Elbow Injury Management"
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Abdominal Injury Management"
             },
             {
