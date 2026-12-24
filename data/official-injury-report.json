@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-24T16:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_00PM.pdf",
+  "reported_at": "2026-12-24T16:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -101,8 +101,33 @@
       "teams": [
         {
           "name_en": "San Antonio Spurs",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "De'Aaron Fox",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "达龙·福克斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Keldon Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "凯尔登·约翰逊",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Jayden Quaintance",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "杰登·昆坦斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            }
+          ],
           "name_zh": "圣安东尼奥马刺"
         },
         {
@@ -115,5 +140,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-24T21:19:43+00:00"
+  "website_updated_at": "2026-12-24T21:46:29+00:00"
 }
