@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-24T16:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_30PM.pdf",
+  "reported_at": "2026-12-24T16:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -132,13 +132,45 @@
         },
         {
           "name_en": "New York Knicks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jordan Clarkson",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Plantar Fasciitis",
+              "player_zh": "乔丹·克拉克森",
+              "reason_zh": "右侧足底筋膜炎",
+              "important": false
+            },
+            {
+              "player_en": "Mohamed Diawara",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain",
+              "player_zh": "穆罕默德·迪亚瓦拉",
+              "reason_zh": "左侧小腿拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Miles McBride",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Athletic Pubalgia",
+              "player_zh": "迈尔斯·麦克布莱德",
+              "reason_zh": "伤病/疾病 - 左侧运动性耻骨痛",
+              "important": true
+            },
+            {
+              "player_en": "Landry Shamet",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Strain",
+              "player_zh": "兰德里·沙梅特",
+              "reason_zh": "右侧小腿拉伤"
+            }
+          ],
           "name_zh": "纽约尼克斯"
         }
       ]
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-24T21:46:29+00:00"
+  "website_updated_at": "2026-12-24T22:11:42+00:00"
 }
