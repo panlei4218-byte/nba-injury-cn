@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T19:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_00PM.pdf",
-  "requested_at": "2026-12-24T00:14:25.146437+00:00",
+  "reported_at": "2026-12-23T19:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_15PM.pdf",
+  "requested_at": "2026-12-24T00:28:46.719455+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -751,7 +751,7 @@
           "players": [
             {
               "player_en": "Cedric Coward",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Neck Soreness"
             },
             {
@@ -770,6 +770,11 @@
               "reason_en": "Injury/Illness - Right Hamstring Strain"
             },
             {
+              "player_en": "Jahmai Mashack",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
               "player_en": "Quinten Post",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Sprain"
@@ -781,7 +786,7 @@
             },
             {
               "player_en": "Jaylen Wells",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Neck Soreness"
             }
           ],
