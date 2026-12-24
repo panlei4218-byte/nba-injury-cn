@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-24T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_45PM.pdf",
-  "requested_at": "2026-12-24T22:11:29.216707+00:00",
+  "reported_at": "2026-12-24T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_05_15PM.pdf",
+  "requested_at": "2026-12-24T22:25:31.250037+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -60,8 +60,39 @@
       "teams": [
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee/ Injury Recovery"
+            },
+            {
+              "player_en": "Ajay Mitchell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee/ Torn ACL- MCL"
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery"
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery"
+            },
+            {
+              "player_en": "Jaylin Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness"
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         },
         {
