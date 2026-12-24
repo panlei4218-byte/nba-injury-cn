@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_00PM.pdf",
-  "requested_at": "2026-12-24T01:13:46.035557+00:00",
+  "reported_at": "2026-12-23T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_15PM.pdf",
+  "requested_at": "2026-12-24T01:28:46.354098+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -852,7 +852,7 @@
           "players": [
             {
               "player_en": "Miles Bridges",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Foot/Ankle Sprain"
             },
             {
@@ -862,13 +862,18 @@
             },
             {
               "player_en": "Collin Gillespie",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Sprain"
             },
             {
               "player_en": "Koa Peat",
               "status_en": "Out",
               "reason_en": "Injury/Illness - Left Ankle Boney Edema"
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Mark Williams",
@@ -1009,7 +1014,7 @@
             },
             {
               "player_en": "Adou Thiero",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Orbital Contusion"
             }
           ],
