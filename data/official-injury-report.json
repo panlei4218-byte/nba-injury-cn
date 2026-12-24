@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T20:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_00PM.pdf",
+  "reported_at": "2026-12-23T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -1158,7 +1158,7 @@
           "players": [
             {
               "player_en": "Miles Bridges",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Foot/Ankle Sprain",
               "player_zh": "迈尔斯·布里奇斯",
               "reason_zh": "左侧脚部/脚踝扭伤"
@@ -1172,7 +1172,7 @@
             },
             {
               "player_en": "Collin Gillespie",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Ankle Sprain",
               "player_zh": "科林·吉莱斯皮",
               "reason_zh": "右侧脚踝扭伤",
@@ -1184,6 +1184,14 @@
               "reason_en": "Injury/Illness - Left Ankle Boney Edema",
               "player_zh": "科阿·皮特",
               "reason_zh": "伤病/疾病 - 左脚踝骨水肿"
+            },
+            {
+              "player_en": "Drew Timme",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "德鲁·蒂米",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
             },
             {
               "player_en": "Mark Williams",
@@ -1372,7 +1380,7 @@
             },
             {
               "player_en": "Adou Thiero",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Orbital Contusion",
               "player_zh": "阿杜·蒂耶罗",
               "reason_zh": "伤病/疾病 - 左侧眼眶挫伤"
@@ -1488,5 +1496,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-24T01:14:01+00:00"
+  "website_updated_at": "2026-12-24T01:29:03+00:00"
 }
