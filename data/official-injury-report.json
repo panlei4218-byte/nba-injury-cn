@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-24T15:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_03_15PM.pdf",
+  "reported_at": "2026-12-24T15:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_03_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -9,8 +9,16 @@
       "teams": [
         {
           "name_en": "Miami Heat",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Andrew Wiggins",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Low Back Spasms",
+              "player_zh": "安德鲁·威金斯",
+              "reason_zh": "下背部痉挛"
+            }
+          ],
           "name_zh": "迈阿密热火"
         },
         {
@@ -107,5 +115,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-24T20:22:24+00:00"
+  "website_updated_at": "2026-12-24T21:01:13+00:00"
 }
