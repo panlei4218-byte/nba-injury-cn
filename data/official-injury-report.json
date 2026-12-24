@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-24T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_04_45PM.pdf",
+  "reported_at": "2026-12-24T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_05_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -63,8 +63,54 @@
       "teams": [
         {
           "name_en": "Oklahoma City Thunder",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Chet Holmgren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee/ Injury Recovery",
+              "player_zh": "切特·霍姆格伦",
+              "reason_zh": "右侧膝盖/ 伤势恢复",
+              "important": true
+            },
+            {
+              "player_en": "Ajay Mitchell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee/ Torn ACL- MCL",
+              "player_zh": "阿杰·米切尔",
+              "reason_zh": "伤病/疾病 - 左膝/前交叉韧带撕裂-内侧副韧带"
+            },
+            {
+              "player_en": "Thomas Sorber",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "托马斯·索伯",
+              "reason_zh": "右侧膝盖手术"
+            },
+            {
+              "player_en": "Cason Wallace",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "卡森·华莱士",
+              "reason_zh": "左侧肩部手术",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Surgery",
+              "player_zh": "杰伦·威廉姆斯",
+              "reason_zh": "左侧脚踝手术",
+              "important": true
+            },
+            {
+              "player_en": "Jaylin Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "杰林·威廉姆斯",
+              "reason_zh": "生病"
+            }
+          ],
           "name_zh": "俄克拉荷马城雷霆"
         },
         {
@@ -172,5 +218,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-24T22:11:42+00:00"
+  "website_updated_at": "2026-12-24T22:25:47+00:00"
 }
