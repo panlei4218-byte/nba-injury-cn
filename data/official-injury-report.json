@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-24T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_05_30PM.pdf",
+  "reported_at": "2026-12-24T18:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_06_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -115,8 +115,55 @@
         },
         {
           "name_en": "Minnesota Timberwolves",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Joan Beringer",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Sprain",
+              "player_zh": "琼·贝林格",
+              "reason_zh": "左侧膝盖扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Donte DiVincenzo",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
+              "player_zh": "丹特·迪文琴佐",
+              "reason_zh": "右侧跟腱修复 / 手术",
+              "important": true
+            },
+            {
+              "player_en": "Anthony Edwards",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy",
+              "player_zh": "安东尼·爱德华兹",
+              "reason_zh": "右侧膝盖关节镜手术",
+              "important": true
+            },
+            {
+              "player_en": "Bones Hyland",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "博恩斯·海兰德",
+              "reason_zh": "右侧脚踝扭伤"
+            },
+            {
+              "player_en": "Jonathan Kuminga",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Foot / Heel Injury Management",
+              "player_zh": "乔纳森·库明加",
+              "reason_zh": "右侧脚部 / 脚跟伤势管理"
+            },
+            {
+              "player_en": "Terrence Shannon Jr",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Wrist Contusion",
+              "player_zh": "小特伦斯·香农",
+              "reason_zh": "左侧手腕挫伤",
+              "important": true
+            }
+          ],
           "name_zh": "明尼苏达森林狼"
         }
       ]
@@ -218,5 +265,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-24T22:40:46+00:00"
+  "website_updated_at": "2026-12-24T23:10:45+00:00"
 }
