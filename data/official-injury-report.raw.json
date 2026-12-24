@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-24T14:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_02_30PM.pdf",
-  "requested_at": "2026-12-24T19:53:18.266583+00:00",
+  "reported_at": "2026-12-24T15:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_03_15PM.pdf",
+  "requested_at": "2026-12-24T20:20:51.144164+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -16,8 +16,14 @@
         },
         {
           "name_en": "Boston Celtics",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Amari Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Wisdom Teeth Extraction"
+            }
+          ],
           "name_zh": "波士顿凯尔特人"
         }
       ]
