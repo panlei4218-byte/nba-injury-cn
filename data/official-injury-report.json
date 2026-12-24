@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-23T21:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_30PM.pdf",
+  "reported_at": "2026-12-23T21:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -1217,7 +1217,7 @@
           "players": [
             {
               "player_en": "Tarik Biberovic",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Heel Bursitis",
               "player_zh": "塔里克·比贝罗维奇",
               "reason_zh": "右侧脚跟滑囊炎"
@@ -1255,7 +1255,7 @@
             },
             {
               "player_en": "Naji Marshall",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Shoulder Stinger",
               "player_zh": "纳吉·马歇尔",
               "reason_zh": "伤病/疾病 - 右肩神经刺痛"
@@ -1401,7 +1401,7 @@
           "players": [
             {
               "player_en": "Charles Bassey",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness",
               "player_zh": "查尔斯·巴锡",
               "reason_zh": "生病",
@@ -1416,14 +1416,14 @@
             },
             {
               "player_en": "Stephen Curry",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Elbow Injury Management",
               "player_zh": "斯蒂芬·库里",
               "reason_zh": "右侧手肘伤势管理"
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Abdominal Injury Management",
               "player_zh": "德雷蒙德·格林",
               "reason_zh": "伤病/疾病 - 左侧腹部伤势管理",
@@ -1496,5 +1496,5 @@
     }
   ],
   "translations_pending": 1,
-  "website_updated_at": "2026-12-24T02:58:34+00:00"
+  "website_updated_at": "2026-12-24T03:08:27+00:00"
 }
