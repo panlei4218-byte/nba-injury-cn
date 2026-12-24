@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T23:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_15PM.pdf",
-  "requested_at": "2026-12-24T04:38:17.616100+00:00",
+  "reported_at": "2026-12-23T23:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_30PM.pdf",
+  "requested_at": "2026-12-24T04:53:13.835058+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -803,6 +803,11 @@
           "name_en": "Indiana Pacers",
           "state": "reported",
           "players": [
+            {
+              "player_en": "Kobe Brown",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
             {
               "player_en": "Johnny Furphy",
               "status_en": "Available",
