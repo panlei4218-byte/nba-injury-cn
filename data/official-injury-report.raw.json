@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-23T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_45PM.pdf",
-  "requested_at": "2026-12-24T00:58:46.228501+00:00",
+  "reported_at": "2026-12-23T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_00PM.pdf",
+  "requested_at": "2026-12-24T01:13:46.035557+00:00",
   "games": [
     {
       "game_date": "2026-12-23",
@@ -805,7 +805,7 @@
           "players": [
             {
               "player_en": "Johnny Furphy",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Knee Injury Management"
             },
             {
@@ -820,12 +820,12 @@
             },
             {
               "player_en": "T.J. McConnell",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Hamstring Injury Management"
             },
             {
               "player_en": "Kelly Oubre Jr.",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Illness"
             },
             {
@@ -835,12 +835,12 @@
             },
             {
               "player_en": "Braden Smith",
-              "status_en": "Questionable",
-              "reason_en": "Injury/Illness - Illness"
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
             },
             {
               "player_en": "Ivica Zubac",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Ankle Soreness"
             }
           ],
