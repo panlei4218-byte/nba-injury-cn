@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-25T17:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_00PM.pdf",
+  "reported_at": "2026-12-25T17:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -500,8 +500,38 @@
       "teams": [
         {
           "name_en": "Charlotte Hornets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Grayson Allen",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Knee Inflammation",
+              "player_zh": "格雷森·阿伦",
+              "reason_zh": "右侧膝盖炎症"
+            },
+            {
+              "player_en": "Moussa Diabate",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Concussion-Like Symptoms",
+              "player_zh": "穆萨·迪亚巴特",
+              "reason_zh": "伤病/疾病 - 类似脑震荡症状"
+            },
+            {
+              "player_en": "Kon Knueppel",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain",
+              "player_zh": "康·克努佩尔",
+              "reason_zh": "左侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Coby White",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Groin Strain",
+              "player_zh": "科比·怀特",
+              "reason_zh": "伤病/疾病 - 左侧腹股沟拉伤"
+            }
+          ],
           "name_zh": "夏洛特黄蜂"
         },
         {
@@ -594,8 +624,56 @@
       "teams": [
         {
           "name_en": "New Orleans Pelicans",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Malik Dia",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "马利克·迪亚",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "AJ Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "AJ·约翰逊",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Bennedict Mathurin",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Plantar Fasciitis",
+              "player_zh": "本内迪克特·马图林",
+              "reason_zh": "左侧足底筋膜炎",
+              "important": false
+            },
+            {
+              "player_en": "Karlo Matkovic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis",
+              "player_zh": "卡尔洛·马特科维奇",
+              "reason_zh": "伤病/疾病 - 左跟腱炎",
+              "important": true
+            },
+            {
+              "player_en": "Jaron Pierre Jr.",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "小杰伦·皮埃尔",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Julian Reese",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "朱利安·里斯",
+              "reason_zh": "双向合同（发展联盟）"
+            }
+          ],
           "name_zh": "新奥尔良鹈鹕"
         },
         {
@@ -847,5 +925,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-25T22:13:48+00:00"
+  "website_updated_at": "2026-12-25T22:28:31+00:00"
 }
