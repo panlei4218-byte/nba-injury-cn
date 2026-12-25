@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
-  "requested_at": "2026-12-25T23:13:18.465776+00:00",
+  "reported_at": "2026-12-25T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_15PM.pdf",
+  "requested_at": "2026-12-25T23:36:06.523028+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -143,7 +143,7 @@
             },
             {
               "player_en": "Donte DiVincenzo",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery"
             },
             {
@@ -694,8 +694,29 @@
       "teams": [
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dillon Brooks",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Tendon Strain"
+            },
+            {
+              "player_en": "Collin Gillespie",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Boney Edema"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery"
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         },
         {
