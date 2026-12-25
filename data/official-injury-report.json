@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-25T09:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_09_00AM.pdf",
+  "reported_at": "2026-12-25T09:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_09_15AM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -354,7 +354,7 @@
           "players": [
             {
               "player_en": "Jordan Clarkson",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Plantar Fasciitis",
               "player_zh": "乔丹·克拉克森",
               "reason_zh": "右侧足底筋膜炎",
@@ -542,5 +542,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-25T14:22:06+00:00"
+  "website_updated_at": "2026-12-25T14:31:09+00:00"
 }
