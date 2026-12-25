@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-24T23:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_11_45PM.pdf",
-  "requested_at": "2026-12-25T05:03:54.236008+00:00",
+  "reported_at": "2026-12-25T00:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_12_00AM.pdf",
+  "requested_at": "2026-12-25T05:18:55.512938+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -290,6 +290,158 @@
             }
           ],
           "name_zh": "纽约尼克斯"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-26",
+      "matchup": "POR@WAS",
+      "time_et": "01:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Portland Trail Blazers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "波特兰开拓者"
+        },
+        {
+          "name_en": "Washington Wizards",
+          "state": "pending",
+          "players": [],
+          "name_zh": "华盛顿奇才"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-26",
+      "matchup": "CHA@ATL",
+      "time_et": "03:30 (ET)",
+      "teams": [
+        {
+          "name_en": "Charlotte Hornets",
+          "state": "pending",
+          "players": [],
+          "name_zh": "夏洛特黄蜂"
+        },
+        {
+          "name_en": "Atlanta Hawks",
+          "state": "pending",
+          "players": [],
+          "name_zh": "亚特兰大老鹰"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-26",
+      "matchup": "IND@UTA",
+      "time_et": "05:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Indiana Pacers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "印第安纳步行者"
+        },
+        {
+          "name_en": "Utah Jazz",
+          "state": "pending",
+          "players": [],
+          "name_zh": "犹他爵士"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-26",
+      "matchup": "NOP@BKN",
+      "time_et": "06:00 (ET)",
+      "teams": [
+        {
+          "name_en": "New Orleans Pelicans",
+          "state": "pending",
+          "players": [],
+          "name_zh": "新奥尔良鹈鹕"
+        },
+        {
+          "name_en": "Brooklyn Nets",
+          "state": "pending",
+          "players": [],
+          "name_zh": "布鲁克林篮网"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-26",
+      "matchup": "TOR@ORL",
+      "time_et": "07:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Toronto Raptors",
+          "state": "pending",
+          "players": [],
+          "name_zh": "多伦多猛龙"
+        },
+        {
+          "name_en": "Orlando Magic",
+          "state": "pending",
+          "players": [],
+          "name_zh": "奥兰多魔术"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-26",
+      "matchup": "DET@CHI",
+      "time_et": "08:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Detroit Pistons",
+          "state": "pending",
+          "players": [],
+          "name_zh": "底特律活塞"
+        },
+        {
+          "name_en": "Chicago Bulls",
+          "state": "pending",
+          "players": [],
+          "name_zh": "芝加哥公牛"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-26",
+      "matchup": "PHX@DAL",
+      "time_et": "08:00 (ET)",
+      "teams": [
+        {
+          "name_en": "Phoenix Suns",
+          "state": "pending",
+          "players": [],
+          "name_zh": "菲尼克斯太阳"
+        },
+        {
+          "name_en": "Dallas Mavericks",
+          "state": "pending",
+          "players": [],
+          "name_zh": "达拉斯独行侠"
+        }
+      ]
+    },
+    {
+      "game_date": "2026-12-26",
+      "matchup": "MEM@LAC",
+      "time_et": "10:30 (ET)",
+      "teams": [
+        {
+          "name_en": "Memphis Grizzlies",
+          "state": "pending",
+          "players": [],
+          "name_zh": "孟菲斯灰熊"
+        },
+        {
+          "name_en": "LA Clippers",
+          "state": "pending",
+          "players": [],
+          "name_zh": "洛杉矶快船"
         }
       ]
     }
