@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T17:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_15PM.pdf",
-  "requested_at": "2026-12-25T22:28:16.848196+00:00",
+  "reported_at": "2026-12-25T17:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_30PM.pdf",
+  "requested_at": "2026-12-25T22:46:14.152009+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -674,8 +674,49 @@
         },
         {
           "name_en": "Dallas Mavericks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tarik Biberovic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Heel Bursitis"
+            },
+            {
+              "player_en": "Jett Howard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Sprain"
+            },
+            {
+              "player_en": "Kyrie Irving",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Injury Management"
+            },
+            {
+              "player_en": "Tobi Lawal",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Impingement"
+            },
+            {
+              "player_en": "Dereck Lively II",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery"
+            },
+            {
+              "player_en": "Naji Marshall",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Shoulder Stinger"
+            },
+            {
+              "player_en": "Caleb Martin",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Thumb Splint"
+            },
+            {
+              "player_en": "P.J. Washington",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Fourth Finger Sprain"
+            }
+          ],
           "name_zh": "达拉斯独行侠"
         }
       ]
