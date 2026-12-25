@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-24T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_07_45PM.pdf",
+  "reported_at": "2026-12-24T20:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_08_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -44,14 +44,69 @@
       "teams": [
         {
           "name_en": "Philadelphia 76ers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Adem Bona",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness",
+              "player_zh": "阿德姆·博纳",
+              "reason_zh": "右侧腘绳肌紧绷 / 酸痛"
+            },
+            {
+              "player_en": "Joel Embiid",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain/Bone Bruise",
+              "player_zh": "乔尔·恩比德",
+              "reason_zh": "左侧脚踝扭伤/骨挫伤",
+              "important": true
+            },
+            {
+              "player_en": "Ariel Hukporti",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Achilles Tendon Rupture / Tear",
+              "player_zh": "阿里尔·胡克波尔蒂",
+              "reason_zh": "右侧跟腱断裂 / 撕裂",
+              "important": false
+            },
+            {
+              "player_en": "LeBron James",
+              "status_en": "Probable",
+              "reason_en": "Injury/Illness - Low Back/Sciatica Management",
+              "player_zh": "勒布朗·詹姆斯",
+              "reason_zh": "伤病/疾病 - 下背部/坐骨神经痛管理"
+            }
+          ],
           "name_zh": "费城76人"
         },
         {
           "name_en": "Los Angeles Lakers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Luka Doncic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Quadriceps Contusion",
+              "player_zh": "卢卡·东契奇",
+              "reason_zh": "伤病/疾病 - 右侧股四头肌挫伤",
+              "important": true
+            },
+            {
+              "player_en": "Quentin Grimes",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Right Finger Splint",
+              "player_zh": "昆汀·格莱姆斯",
+              "reason_zh": "右侧手指夹板固定",
+              "important": true
+            },
+            {
+              "player_en": "Adou Thiero",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Face Mask",
+              "player_zh": "阿杜·蒂耶罗",
+              "reason_zh": "佩戴面罩"
+            }
+          ],
           "name_zh": "洛杉矶湖人"
         }
       ]
@@ -335,5 +390,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-25T01:03:30+00:00"
+  "website_updated_at": "2026-12-25T01:29:27+00:00"
 }
