@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T16:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_30PM.pdf",
-  "requested_at": "2026-12-25T21:43:15.299674+00:00",
+  "reported_at": "2026-12-25T16:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_45PM.pdf",
+  "requested_at": "2026-12-25T21:58:15.644057+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -311,8 +311,34 @@
         },
         {
           "name_en": "Washington Wizards",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Justin Champagnie",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery"
+            },
+            {
+              "player_en": "Anthony Davis",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Mid back soreness"
+            },
+            {
+              "player_en": "Kyshawn George",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Groin Soreness"
+            },
+            {
+              "player_en": "Tristan Vukcevic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hip Impingement"
+            },
+            {
+              "player_en": "Jamir Watkins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left ACL Repair / Surgery"
+            }
+          ],
           "name_zh": "华盛顿奇才"
         }
       ]
@@ -381,8 +407,39 @@
       "teams": [
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Scottie Barnes",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Hyperextension"
+            },
+            {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Surgery"
+            },
+            {
+              "player_en": "Jakob Poeltl",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Oblique Strain"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         },
         {
