@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T15:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_15PM.pdf",
-  "requested_at": "2026-12-25T20:28:12.486842+00:00",
+  "reported_at": "2026-12-25T15:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_30PM.pdf",
+  "requested_at": "2026-12-25T20:43:12.947324+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -189,6 +189,11 @@
               "player_en": "DeMar DeRozan",
               "status_en": "Out",
               "reason_en": "Personal Reasons"
+            },
+            {
+              "player_en": "Rui Hachimura",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness"
             },
             {
               "player_en": "Spencer Jones",
