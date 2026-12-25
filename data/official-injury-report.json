@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-25T18:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_00PM.pdf",
+  "reported_at": "2026-12-25T18:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_15PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -182,7 +182,7 @@
             },
             {
               "player_en": "Donte DiVincenzo",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Achilles Tendon Repair / Surgery",
               "player_zh": "丹特·迪文琴佐",
               "reason_zh": "右侧跟腱修复 / 手术",
@@ -932,8 +932,39 @@
       "teams": [
         {
           "name_en": "Phoenix Suns",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Dillon Brooks",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Tendon Strain",
+              "player_zh": "狄龙·布鲁克斯",
+              "reason_zh": "伤病/疾病 - 左膝肌腱拉伤"
+            },
+            {
+              "player_en": "Collin Gillespie",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Ankle Sprain",
+              "player_zh": "科林·吉莱斯皮",
+              "reason_zh": "右侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Koa Peat",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Boney Edema",
+              "player_zh": "科阿·皮特",
+              "reason_zh": "伤病/疾病 - 左脚踝骨水肿"
+            },
+            {
+              "player_en": "Mark Williams",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Shoulder Surgery",
+              "player_zh": "马克·威廉姆斯",
+              "reason_zh": "左侧肩部手术",
+              "important": false
+            }
+          ],
           "name_zh": "菲尼克斯太阳"
         },
         {
@@ -1026,5 +1057,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-25T23:13:35+00:00"
+  "website_updated_at": "2026-12-25T23:36:19+00:00"
 }
