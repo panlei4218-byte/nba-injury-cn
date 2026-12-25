@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-24T19:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_07_30PM.pdf",
+  "reported_at": "2026-12-24T19:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_07_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -175,8 +175,31 @@
       "teams": [
         {
           "name_en": "Denver Nuggets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Trevon Brazile",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Thumb Sprain",
+              "player_zh": "特雷冯·布拉齐尔",
+              "reason_zh": "右侧拇指扭伤"
+            },
+            {
+              "player_en": "DeMar DeRozan",
+              "status_en": "Out",
+              "reason_en": "Personal Reasons",
+              "player_zh": "德玛尔·德罗赞",
+              "reason_zh": "个人原因"
+            },
+            {
+              "player_en": "Spencer Jones",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Thumb Sprain",
+              "player_zh": "斯宾塞·琼斯",
+              "reason_zh": "左侧拇指扭伤",
+              "important": false
+            }
+          ],
           "name_zh": "丹佛掘金"
         },
         {
@@ -312,5 +335,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-25T00:47:05+00:00"
+  "website_updated_at": "2026-12-25T01:03:30+00:00"
 }
