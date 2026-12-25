@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T14:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_00PM.pdf",
-  "requested_at": "2026-12-25T19:13:10.365472+00:00",
+  "reported_at": "2026-12-25T14:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_15PM.pdf",
+  "requested_at": "2026-12-25T19:28:10.634543+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -158,7 +158,7 @@
             },
             {
               "player_en": "Jonathan Kuminga",
-              "status_en": "Questionable",
+              "status_en": "Out",
               "reason_en": "Injury/Illness - Right Foot / Heel Injury Management"
             },
             {
