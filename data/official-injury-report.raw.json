@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T16:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_45PM.pdf",
-  "requested_at": "2026-12-25T21:58:15.644057+00:00",
+  "reported_at": "2026-12-25T17:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_00PM.pdf",
+  "requested_at": "2026-12-25T22:13:16.001904+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -305,8 +305,34 @@
       "teams": [
         {
           "name_en": "Portland Trail Blazers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Vit Krejci",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Fracture"
+            },
+            {
+              "player_en": "Damian Lillard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Calf Injury Management"
+            },
+            {
+              "player_en": "Ja Morant",
+              "status_en": "Available",
+              "reason_en": "Injury/Illness - Face Mask"
+            },
+            {
+              "player_en": "Shaedon Sharpe",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Meniscus Surgery"
+            },
+            {
+              "player_en": "Chris Youngblood",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            }
+          ],
           "name_zh": "波特兰开拓者"
         },
         {
@@ -356,8 +382,44 @@
         },
         {
           "name_en": "Atlanta Hawks",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Rafael Castro",
+              "status_en": "Questionable",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Mouhamed Gueye",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Foot Fracture"
+            },
+            {
+              "player_en": "Jalen Johnson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "CJ McCollum",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Asa Newell",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Great Toe Surgery"
+            },
+            {
+              "player_en": "Henri Veesaar",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right ACL Repair / Surgery"
+            },
+            {
+              "player_en": "Aaron Wiggins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Achilles Tendinitis / Tendinopathy"
+            }
+          ],
           "name_zh": "亚特兰大老鹰"
         }
       ]
@@ -394,8 +456,29 @@
         },
         {
           "name_en": "Brooklyn Nets",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Chaney Johnson",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Drake Powell",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Ben Saraf",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment"
+            },
+            {
+              "player_en": "Nolan Traore",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain"
+            }
+          ],
           "name_zh": "布鲁克林篮网"
         }
       ]
@@ -412,7 +495,7 @@
             {
               "player_en": "Scottie Barnes",
               "status_en": "Out",
-              "reason_en": "Injury/Illness - Right Knee Hyperextension"
+              "reason_en": "Injury/Illness - Right Knee Strain"
             },
             {
               "player_en": "Jamison Battle",
@@ -499,8 +582,29 @@
         },
         {
           "name_en": "Chicago Bulls",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Noa Essengue",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Hip Contusion"
+            },
+            {
+              "player_en": "Jalen Smith",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Calf Strain"
+            },
+            {
+              "player_en": "Patrick Williams",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Hamstring Tightness / Soreness"
+            },
+            {
+              "player_en": "Caleb Wilson",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Metacarpal Fracture"
+            }
+          ],
           "name_zh": "芝加哥公牛"
         }
       ]
