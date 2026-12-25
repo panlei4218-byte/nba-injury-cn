@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-25T16:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_30PM.pdf",
+  "reported_at": "2026-12-25T16:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -408,8 +408,48 @@
         },
         {
           "name_en": "Washington Wizards",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Justin Champagnie",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Foot Surgery",
+              "player_zh": "贾斯汀·尚帕尼",
+              "reason_zh": "右侧脚部手术",
+              "important": true
+            },
+            {
+              "player_en": "Anthony Davis",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Mid back soreness",
+              "player_zh": "安东尼·戴维斯",
+              "reason_zh": "伤病/疾病 - 中背部酸痛"
+            },
+            {
+              "player_en": "Kyshawn George",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Groin Soreness",
+              "player_zh": "基肖恩·乔治",
+              "reason_zh": "伤病/疾病 - 右侧腹股沟酸痛",
+              "important": true
+            },
+            {
+              "player_en": "Tristan Vukcevic",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hip Impingement",
+              "player_zh": "特里斯坦·武克切维奇",
+              "reason_zh": "左侧髋部撞击",
+              "important": false
+            },
+            {
+              "player_en": "Jamir Watkins",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left ACL Repair / Surgery",
+              "player_zh": "贾米尔·沃特金斯",
+              "reason_zh": "左侧前交叉韧带修复手术",
+              "important": true
+            }
+          ],
           "name_zh": "华盛顿奇才"
         }
       ]
@@ -478,8 +518,54 @@
       "teams": [
         {
           "name_en": "Toronto Raptors",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Scottie Barnes",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Hyperextension",
+              "player_zh": "斯科蒂·巴恩斯",
+              "reason_zh": "伤病/疾病 - 右膝过伸"
+            },
+            {
+              "player_en": "Jamison Battle",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "贾米森·巴特尔",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Jaden Bradley",
+              "status_en": "Out",
+              "reason_en": "G League - On Assignment",
+              "player_zh": "杰登·布拉德利",
+              "reason_zh": "下放发展联盟",
+              "important": false
+            },
+            {
+              "player_en": "Trayce Jackson-Davis",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "特雷斯·杰克逊-戴维斯",
+              "reason_zh": "左侧脚踝扭伤",
+              "important": true
+            },
+            {
+              "player_en": "Kawhi Leonard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Knee Surgery",
+              "player_zh": "科怀·伦纳德",
+              "reason_zh": "左侧膝盖手术",
+              "important": true
+            },
+            {
+              "player_en": "Jakob Poeltl",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Oblique Strain",
+              "player_zh": "雅各布·珀尔特尔",
+              "reason_zh": "伤病/疾病 - 右侧腹斜肌拉伤"
+            }
+          ],
           "name_zh": "多伦多猛龙"
         },
         {
@@ -604,5 +690,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-25T21:43:28+00:00"
+  "website_updated_at": "2026-12-25T21:58:31+00:00"
 }
