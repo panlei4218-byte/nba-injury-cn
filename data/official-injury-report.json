@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-25T15:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_15PM.pdf",
+  "reported_at": "2026-12-25T15:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_30PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -245,6 +245,13 @@
               "reason_en": "Personal Reasons",
               "player_zh": "德玛尔·德罗赞",
               "reason_zh": "个人原因"
+            },
+            {
+              "player_en": "Rui Hachimura",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness",
+              "player_zh": "八村塁",
+              "reason_zh": "生病"
             },
             {
               "player_en": "Spencer Jones",
@@ -542,5 +549,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-25T20:28:25+00:00"
+  "website_updated_at": "2026-12-25T20:43:26+00:00"
 }
