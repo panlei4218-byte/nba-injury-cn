@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-25T17:30:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_30PM.pdf",
+  "reported_at": "2026-12-25T17:45:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_45PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -843,8 +843,48 @@
       "teams": [
         {
           "name_en": "Detroit Pistons",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Cade Cunningham",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Tendinopathy",
+              "player_zh": "凯德·坎宁安",
+              "reason_zh": "右侧膝盖肌腱病",
+              "important": true
+            },
+            {
+              "player_en": "Jalen Duren",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Injury Management",
+              "player_zh": "杰伦·杜伦",
+              "reason_zh": "右侧腘绳肌伤势管理",
+              "important": true
+            },
+            {
+              "player_en": "Isaac Jones",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "艾萨克·琼斯",
+              "reason_zh": "双向合同（发展联盟）"
+            },
+            {
+              "player_en": "Ugonna Onyenso",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way",
+              "player_zh": "乌戈纳·奥涅恩索",
+              "reason_zh": "双向合同（发展联盟）",
+              "important": false
+            },
+            {
+              "player_en": "Taurean Prince",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Arthroscopy",
+              "player_zh": "托里恩·普林斯",
+              "reason_zh": "右侧膝盖关节镜手术",
+              "important": false
+            }
+          ],
           "name_zh": "底特律活塞"
         },
         {
@@ -986,5 +1026,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-25T22:46:29+00:00"
+  "website_updated_at": "2026-12-25T22:58:42+00:00"
 }
