@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T20:15:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_15PM.pdf",
-  "requested_at": "2026-12-26T01:28:23.365232+00:00",
+  "reported_at": "2026-12-25T20:30:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf",
+  "requested_at": "2026-12-26T01:43:23.606676+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -859,8 +859,29 @@
         },
         {
           "name_en": "LA Clippers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Bradley Beal",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Injury Management"
+            },
+            {
+              "player_en": "Darius Garland",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain"
+            },
+            {
+              "player_en": "Isaiah Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Illness"
+            },
+            {
+              "player_en": "Jordan Miller",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Rotator Cuff Surgery"
+            }
+          ],
           "name_zh": "洛杉矶快船"
         }
       ]
