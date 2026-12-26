@@ -1,6 +1,6 @@
 {
-  "reported_at": "2026-12-25T19:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_07_45PM.pdf",
+  "reported_at": "2026-12-25T20:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_00PM.pdf",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -1122,8 +1122,48 @@
       "teams": [
         {
           "name_en": "Memphis Grizzlies",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "GG Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture",
+              "player_zh": "GG·杰克逊",
+              "reason_zh": "伤病/疾病 - 左侧第五跖骨骨折",
+              "important": false
+            },
+            {
+              "player_en": "Ty Jerome",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "泰·杰罗姆",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": true
+            },
+            {
+              "player_en": "Karim Lopez",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Hamstring Strain",
+              "player_zh": "卡里姆·洛佩斯",
+              "reason_zh": "右侧腘绳肌拉伤",
+              "important": false
+            },
+            {
+              "player_en": "Quinten Post",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Ankle Sprain",
+              "player_zh": "昆滕·波斯特",
+              "reason_zh": "左侧脚踝扭伤"
+            },
+            {
+              "player_en": "Richie Saunders",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Knee Surgery",
+              "player_zh": "里奇·桑德斯",
+              "reason_zh": "右侧膝盖手术",
+              "important": false
+            }
+          ],
           "name_zh": "孟菲斯灰熊"
         },
         {
@@ -1136,5 +1176,5 @@
     }
   ],
   "translations_pending": 0,
-  "website_updated_at": "2026-12-26T00:58:35+00:00"
+  "website_updated_at": "2026-12-26T01:13:39+00:00"
 }
