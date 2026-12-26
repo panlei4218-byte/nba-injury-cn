@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T18:45:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_45PM.pdf",
-  "requested_at": "2026-12-25T23:58:19.271591+00:00",
+  "reported_at": "2026-12-25T19:00:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_07_00PM.pdf",
+  "requested_at": "2026-12-26T00:13:19.607363+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -452,14 +452,66 @@
       "teams": [
         {
           "name_en": "Indiana Pacers",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Tyrese Haliburton",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Hamstring Strain"
+            },
+            {
+              "player_en": "Quenton Jackson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left 5th Metatarsal Fracture (Jones Fracture)"
+            },
+            {
+              "player_en": "Ben Sheppard",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Left Meniscus Tear"
+            }
+          ],
           "name_zh": "印第安纳步行者"
         },
         {
           "name_en": "Utah Jazz",
-          "state": "pending",
-          "players": [],
+          "state": "reported",
+          "players": [
+            {
+              "player_en": "Jonas Aidoo",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Kobe Bufkin",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Josh Green",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Ankle Sprain"
+            },
+            {
+              "player_en": "Harrison Ingram",
+              "status_en": "Out",
+              "reason_en": "G League - Two-Way"
+            },
+            {
+              "player_en": "Lauri Markkanen",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Left Calf Contusion"
+            },
+            {
+              "player_en": "Jusuf Nurkic",
+              "status_en": "Questionable",
+              "reason_en": "Injury/Illness - Right Foot injury management"
+            },
+            {
+              "player_en": "Darryn Peterson",
+              "status_en": "Out",
+              "reason_en": "Injury/Illness - Right Adductor Strain"
+            }
+          ],
           "name_zh": "犹他爵士"
         }
       ]
