@@ -1,7 +1,7 @@
 {
-  "reported_at": "2026-12-25T21:00:00-05:00",
-  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_09_00PM.pdf",
-  "requested_at": "2026-12-26T02:13:23.883345+00:00",
+  "reported_at": "2026-12-25T21:15:00-05:00",
+  "pdf_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_09_15PM.pdf",
+  "requested_at": "2026-12-26T02:28:24.550150+00:00",
   "games": [
     {
       "game_date": "2026-12-25",
@@ -214,12 +214,12 @@
             },
             {
               "player_en": "Stephen Curry",
-              "status_en": "Questionable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Right Elbow Injury Management"
             },
             {
               "player_en": "Draymond Green",
-              "status_en": "Probable",
+              "status_en": "Available",
               "reason_en": "Injury/Illness - Left Abdominal Injury Management"
             },
             {
